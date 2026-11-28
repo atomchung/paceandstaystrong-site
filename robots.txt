@@ -1,0 +1,5 @@
+# Every crawler may read the whole site, AI search and AI assistant crawlers included.
+User-agent: *
+Allow: /
+
+Sitemap: https://paceandstaystrong.com/sitemap.xml

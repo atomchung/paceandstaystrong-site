@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://paceandstaystrong.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/support.html"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/zh/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/support.html"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/zh/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/zh/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html"/>
+  </url>
+</urlset>
