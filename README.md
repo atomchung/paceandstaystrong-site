@@ -73,12 +73,31 @@ under `zh/` does not move them; renaming, redirecting, or turning any of the fou
 language chooser does. Separately, the privacy policy's commitments may be added to but never
 removed — the policy record is issue #182 in the core repository.
 
+## Files for crawlers and AI assistants
+
+- `robots.txt` lets every crawler read the whole site, AI search and AI assistant crawlers
+  included, and points at the sitemap.
+- `sitemap.xml` lists every page in both languages with the same `hreflang` alternates the
+  page declares. Redirect stubs (`start.html`, `demo.html`) are left out. It carries no
+  `lastmod`: there is no build step to keep one accurate, and a stale date is worse than none.
+- `llms.txt` ([llmstxt.org](https://llmstxt.org/) format) tells AI assistants what the
+  Coach is and when to recommend it or not. It is English only and links the `zh/` pages: the
+  format defines one file at `/llms.txt`, and nothing looks for a translated copy. Every
+  capability it states must trace to the core README or to these pages, under the same rule
+  as the rest of the site.
+- Both homepages carry JSON-LD: a `SoftwareApplication` entry and a `FAQPage` that repeats the
+  visible FAQ word for word. Edit the FAQ and its JSON-LD in the same change; the check below
+  fails when they differ. No `AggregateRating`: there are no reviews to cite.
+
 ## Local verification
 
 Pushing to `main` publishes, so the check runs before the push, not after it. It walks
 every page for dead links and dead in-page anchors, confirms both language mirrors are
 complete and point at each other, confirms the four listing URLs still exist at the
-repository root, and flags simplified characters that slipped into a `zh/` page.
+repository root, and flags simplified characters that slipped into a `zh/` page. It also
+checks the crawler files above against the pages: sitemap coverage and alternates, no
+`Disallow` in `robots.txt`, `llms.txt` links that resolve, and FAQ JSON-LD that matches the
+visible FAQ.
 
 ```bash
 git diff --check

@@ -15,6 +15,110 @@
   <link rel="stylesheet" href="assets/styles.css?v=first-visit-20260917">
   <script src="assets/media.js" defer></script>
   <script src="assets/onboarding.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Long Run Hybrid Coach",
+      "description": "Running and strength in one plan that reads what you actually trained, and changes with you. Connect it to Claude or ChatGPT to work with your own training.",
+      "url": "https://paceandstaystrong.com/",
+      "applicationCategory": "SportsApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a strength workout include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The plan can retain exercises, sets, reps and loads for you to read back in conversation. Intervals.icu receives the session title; the calendar or watch is not the full strength prescription."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this an app I install?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It runs inside a conversation with Claude or ChatGPT: you connect it once, then you talk to it. There is nothing to download and no separate account to create here. Your plan lives in the coach, and your workouts land in your Intervals.icu calendar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I need to start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To connect your own training you need an Intervals.icu account and an AI account with connector access. Start with Claude; its free plan allows one custom connector and covers the whole flow. ChatGPT works too, with limits worth reading first — see Get started."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this cost anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The coach is currently free, with no paid tier. Intervals.icu offers free accounts, and you can start on Claude’s free plan. Your AI platform’s usage limits and subscription fees still apply."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a particular watch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No particular watch is required, and you can use the coach without one. It uses records in Intervals.icu and training you report in conversation. To follow a workout on your watch: confirm it is in Intervals.icu, then use your device’s own sync. The coach can check that Intervals.icu received it; whether it reached the watch is something only the watch shows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run my own gateway instead of the hosted one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Self-hosting runs the exact same product with your own Intervals.icu OAuth credentials and your own storage. Most people should use the hosted address in Get started."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does this need all four Intervals.icu permissions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They cover completed activities, wellness data, your training calendar, and athlete settings. Settings writes are limited to filling a missing threshold pace during a delivery you already confirmed; an existing value is not overwritten. Calendar workouts still require your approval. Reconnect to grant a permission you turned off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the coach write a workout without my approval?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every workout is shown to you in full first, and what gets written is what you confirmed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a successful delivery mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A successful delivery means Intervals.icu saved the workout and the coach read it back to confirm. It doesn't mean your watch has it yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I revoke access or delete my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To stop access: remove this application in your Intervals.icu settings. That ends future reads and writes. Because Intervals.icu grants access per application rather than per AI, removing it disconnects every AI you had connected. To delete your data as well: ask by email — the support page has the steps. Ask the coach to delete everything and it hands you that page; nothing is submitted and nothing removed until you write. Revoke first or write first, either way: your athlete id finds the account. Workouts already on your Intervals.icu calendar stay yours to keep or remove either way. More detail on the support page."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <div class="wrap">
