@@ -71,7 +71,7 @@
           "name": "Do I need a particular watch?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No particular watch is required, and you can use the coach without one. It uses records in Intervals.icu and training you report in conversation. To follow a workout on your watch: confirm it is in Intervals.icu, then use your device’s own sync. The coach can check that Intervals.icu received it; whether it reached the watch is something only the watch shows."
+            "text": "No particular watch is required, and you can use the coach without one. It uses records in Intervals.icu and training you report in conversation. To follow a workout on your watch: confirm it is in Intervals.icu, then use your device’s own sync; for Garmin, that is step 3 of Get started. The coach can check that Intervals.icu received it; whether it reached the watch is something only the watch shows."
           }
         },
         {
@@ -168,41 +168,52 @@
 
       <section id="setup" aria-labelledby="setup-title">
         <span class="page-kicker">Your first conversation</span>
-        <h2 id="setup-title">Four steps, about five minutes.</h2>
-        <p class="section-copy">You need an <a href="https://intervals.icu">Intervals.icu account</a> — a brand-new empty one is fine — and a desktop browser for this first setup.</p>
+        <h2 id="setup-title">From no accounts to your first plan, in six steps.</h2>
+        <p class="section-copy">Use a desktop browser for this first setup. If your Intervals.icu account already receives your watch’s activities, start at <a href="#client-options">step 4</a>.</p>
         <ol class="steps setup-steps" role="list">
-          <li class="step" id="client-options"><strong>Start in Claude.</strong>
-            <p>Claude’s free plan allows one custom connector, which is all this needs. Open <a href="https://claude.ai/customize/connectors">Claude’s connector settings</a>.</p>
-            <details class="setup-detail"><summary>I use ChatGPT</summary>
-              <p>ChatGPT’s plugin directory has a Plugin version of this coach, with no address to paste. You need an Intervals.icu account that your watch already syncs its training to.</p>
-              <ol>
-                <li>Open <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Long Run Hybrid Coach’s install page</a> and choose Install plugin. If you are not signed in to ChatGPT, it asks you to sign in first.</li>
-                <li>When it connects, sign in to your own Intervals.icu account and approve the activity-reading, calendar-management and sport-settings permissions.</li>
-                <li>In a ChatGPT conversation, send the message in step 4.</li>
-              </ol>
-              <p>The Plugin version reads only your completed training from Intervals.icu, not the recovery data held there. Its plan is separate from the full version’s — the one you add with the address in step 2 — and nothing is shared between the two.</p>
-              <p>To use the full version in ChatGPT, a personal plan can add it too: on ChatGPT Pro, Plugins → “+” → paste the same server URL and choose OAuth. From there it reads your training and works through a plan with you, preview included. Saving that plan, recording what you trained and sending workouts is the half that can fall short — OpenAI currently lists full MCP write as a beta on Business, Enterprise and Edu, and <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">its setup page</a> is where that answer is kept up to date. For the whole flow today, start with Claude.</p></details>
+          <li class="step" id="intervals-account"><strong>Create an Intervals.icu account.</strong>
+            <p>Open <a href="https://intervals.icu/signup">Intervals.icu’s sign-up page</a> (Create a free account on the login page leads there too), fill in the required fields and choose Sign up. A free account is all this needs.</p>
+            <p>FTP is a cycling power figure; if you only run, leave it as it is. For Max heart rate, Estimate it for me works it out from your year of birth, and I know mine lets you enter your own. Intervals.icu then emails you to confirm your address.</p>
           </li>
-          <li class="step"><strong>Add Long Run Hybrid Coach.</strong>
-            <p>In Claude: Customize → Connectors → “+” → Add custom connector. Name it Long Run Hybrid Coach, and paste this address into the server URL field.</p>
+          <li class="step" id="connect-device"><strong>Connect Garmin inside Intervals.icu, so your training comes in.</strong>
+            <p>Go to <a href="https://intervals.icu/settings/connections">Settings → Connections</a>, choose the Garmin Connect tile, sign in to your Garmin account and allow access. If Intervals.icu offers to link accounts straight after sign-up, linking Garmin there does the same.</p>
+            <p>Once connected, check that Download activities and Download wellness data are ticked. To bring in earlier training, choose Download Old Data and pick a start date: Garmin supplies at most the last year, and only once, so pick the date you want the first time.</p>
+            <details class="setup-detail"><summary>I don’t use Garmin</summary><p>The same page has tiles for COROS, Polar, Suunto, Wahoo, Amazfit, Huawei Health, Strava and others; connect the one you use. With no watch, or to skip this for now, the coach can start from what you tell it in the conversation, and can import CSV, Apple Health export or .fit files.</p></details>
+          </li>
+          <li class="step" id="send-to-watch"><strong>Let workouts reach your Garmin watch.</strong>
+            <p>In the same Garmin section, tick Upload planned workouts and leave the type as All workout types. Intervals.icu then uploads the next week of workouts on its calendar to Garmin Connect, and they appear on your watch once it syncs with Garmin Connect.</p>
+          </li>
+          <li class="step" id="client-options"><strong>Add Long Run Hybrid Coach in Claude.</strong>
+            <p>Claude’s free plan allows one custom connector, which is all this needs. Open <a href="https://claude.ai/customize/connectors">Claude’s connector settings</a> (currently Plugins in the sidebar) and choose Add → Add custom connector. Name it Long Run Hybrid Coach, paste this address into MCP server URL, and choose Continue.</p>
             <div class="connector-address">
               <span>Connection address</span>
               <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
               <button type="button" class="copy-button" data-copy="connection-url" aria-label="Copy connection address" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span>
             </div>
-            <details class="setup-detail"><summary>Is there anything else to fill in?</summary><p>No. There is no API key and no OAuth credential to enter — the address is the whole of it. On a team account, an administrator may have to enable custom connectors before the option appears.</p></details>
+            <p>Claude then shows the connection settings it detected: under Authentication choose Sign in now, under OAuth client choose Register automatically, leave Request headers empty, and choose Add.</p>
+            <details class="setup-detail"><summary>Is there anything else to fill in?</summary><p>No. There is no API key and no OAuth credential to enter — the address is the whole of it. Do not choose Use Claude’s published identity under OAuth client: this coach currently accepts only Register automatically. On a team account, an administrator may have to enable custom connectors before the option appears.</p></details>
+            <details class="setup-detail"><summary>I use ChatGPT</summary>
+              <p>ChatGPT’s plugin directory has a Plugin version of this coach, with no address to paste. Do steps 1 to 3 first, so your watch’s training reaches Intervals.icu.</p>
+              <ol>
+                <li>Open <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Long Run Hybrid Coach’s install page</a> and choose Install plugin. If you are not signed in to ChatGPT, it asks you to sign in first.</li>
+                <li>When it connects, sign in to your own Intervals.icu account and approve the activity-reading, calendar-management and sport-settings permissions.</li>
+                <li>In a ChatGPT conversation, send the message in step 6.</li>
+              </ol>
+              <p>The Plugin version reads only your completed training from Intervals.icu, not the recovery data held there. Its plan is separate from the full version’s — the one you add with the address in step 4 — and nothing is shared between the two.</p>
+              <p>To use the full version in ChatGPT, a personal plan can add it too: on ChatGPT Pro, Plugins → “+” → paste the same server URL and choose OAuth. From there it reads your training and works through a plan with you, preview included. Saving that plan, recording what you trained and sending workouts is the half that can fall short — OpenAI currently lists full MCP write as a beta on Business, Enterprise and Edu, and <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">its setup page</a> is where that answer is kept up to date. For the whole flow today, start with Claude.</p></details>
           </li>
-          <li class="step"><strong>Sign in to Intervals.icu and approve access.</strong>
-            <p>Choose Connect, sign in with your own account, then review the four permissions and approve. They arrive already selected. <a href="#permissions">What the four permissions cover</a>. If you unticked one, reconnect and grant it.</p>
+          <li class="step" id="authorize"><strong>Sign in to Intervals.icu and approve four permissions.</strong>
+            <p>Claude takes you to Intervals.icu to sign in; if it does not, choose Connect beside the connector. Sign in with the account from step 1, and the page lists the four permissions Long Run Hybrid Coach asks for: activities, wellness (sleep, weight, resting HR and so on), calendar (planned workouts), and athlete settings. All four arrive already selected; choose Authorize. <a href="#permissions">What the four permissions cover</a>. If you unticked one, reconnect and grant it.</p>
           </li>
-          <li class="step"><strong>Go back to the conversation and start.</strong>
-            <p>Turn Long Run Hybrid Coach on in the conversation’s connector or tools menu — in Claude, “+” beside the message box → Connectors — then send this:</p>
+          <li class="step" id="first-message"><strong>Go back to the conversation and send your first message.</strong>
+            <p>Start a new conversation, choose “+” beside the message box → Plugins, turn on Long Run Hybrid Coach, then send this:</p>
             <div class="first-message"><p id="first-prompt">Read my recent training, then ask about my goals and available time each week. Help me plan running and strength.</p><button type="button" class="copy-button" data-copy="first-prompt" aria-label="Copy first message" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span></div>
           </li>
         </ol>
         <p class="setup-success"><strong>How do I know it worked?</strong> The coach should report the training it could read, or clearly say the account has no data yet. If you only get general advice, ask it to check whether it used the connector.</p>
-        <details class="setup-detail empty-account" id="empty-account"><summary>Can I start with a new or empty Intervals.icu account?</summary><p>Yes. Tell the coach how you have been training, how much time you have and what you want to achieve. You do not need to fill in your history first.</p><p>Later, connect a supported device or app in Intervals.icu Settings. How much history imports depends on the source. Once activities appear in Intervals.icu, ask the coach to read them again.</p></details>
-        <p class="fine">Stuck? <a href="support.html#connection-help">Try the connection checklist</a>. For current menus and plan availability, see <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude</a> and <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">ChatGPT</a> (checked 18 September 2026).</p>
+        <p class="setup-success"><strong>How do workouts reach my watch?</strong> The coach first shows you a plan preview and saves it only once you confirm. Any workout bound for your Intervals.icu calendar is shown in full first and written only after you agree; the setting from step 3 then uploads it to Garmin Connect, and it appears when your watch syncs. The coach can check that Intervals.icu received it; whether the watch has it, only the watch can show.</p>
+        <details class="setup-detail empty-account" id="empty-account"><summary>Can I start with a new or empty Intervals.icu account?</summary><p>Yes. Tell the coach how you have been training, how much time you have and what you want to achieve. You do not need to fill in your history first.</p><p>Later, connect your device in Intervals.icu as in <a href="#connect-device">step 2</a>. How much history imports depends on the source. Once activities appear in Intervals.icu, ask the coach to read them again.</p></details>
+        <p class="fine">Stuck? <a href="support.html#connection-help">Try the connection checklist</a>. For current menus and plan availability, see <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude</a> and <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">ChatGPT</a>. Intervals.icu and Claude screen names checked 1 December 2026.</p>
       </section>
 
       <section id="films" aria-labelledby="films-title">
@@ -276,7 +287,7 @@
           <details>
             <summary>Do I need a particular watch?</summary>
             <p>No particular watch is required, and you can use the coach without one. It uses records in Intervals.icu and training you report in conversation.</p>
-            <p>To follow a workout on your watch: confirm it is in Intervals.icu, then use your device’s own sync. The coach can check that Intervals.icu received it; whether it reached the watch is something only the watch shows.</p>
+            <p>To follow a workout on your watch: confirm it is in Intervals.icu, then use your device’s own sync; for Garmin, that is <a href="#send-to-watch">step 3 of Get started</a>. The coach can check that Intervals.icu received it; whether it reached the watch is something only the watch shows.</p>
           </details>
           <details>
             <summary>Can I run my own gateway instead of the hosted one?</summary>
