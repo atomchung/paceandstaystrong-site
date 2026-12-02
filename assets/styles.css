@@ -266,7 +266,7 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
 @media (max-width: 360px) {
   .cover-nav .site-nav { gap: .45rem; }
   .cover-nav .nav-links { gap: .5rem; }
-  .cover-nav .brand { gap: .3rem; }
+  .cover-nav .brand-stripes { display: none; }
   .cover-nav .brand span { font-size: 1.05rem; }
   .cover-nav a { white-space: nowrap; }
   .hero .button { font-size: .94rem; padding-inline: 1rem; }
