@@ -126,26 +126,19 @@ avoids both a takeover window and an outage, is
 `docs/ops/point-the-website-at-the-apex-domain.md` in the core repository.
 
 
-## Public films
+## Public demo film
 
-The homepage in both languages includes the 42-second story and three ten-second
-stories in `assets/films/`. Web copies are H.264/AAC at 720 × 1280 with fast-start
-metadata. The original illustrated masters, audio and editable sources are retained
-in the local GTM archive, outside this public repository. `assets/films/manifest.json`
-records the versioned public files, sizes and hashes.
-
-The four clips have Mandarin audio and independent English / Traditional Chinese
-WebVTT captions. Each page selects its matching caption language and provides a text
-transcript. These are not English voiceovers. Native controls use `preload="none"`,
-no autoplay, and poster images; `assets/media.js` pauses other clips when one starts.
-Keep versioned filenames when replacing a clip so cached copies cannot hide an edit.
-
-The site uses the existing GitHub Pages deployment. No paid video host was added.
+Both homepages play the same 30-second animated story of a runner and Big Eye
+training for a sub-three-hour marathon. The H.264/AAC master, poster, English and
+Traditional Chinese captions, and file digest are in `assets/films/`. Training
+results in the story are fictional. The pages include a localized transcript
+and use native playback controls. The hero play link starts playback on request.
+The illustration stills used in the coaching section come from this film.
 
 ## First-use guidance
 
-Both homepages lead from the product story to the everyday coaching routine, setup,
-films and FAQ. Keep platform eligibility visible before setup; link to current
+Both homepages lead from the product story to the everyday coaching routine, the demo film,
+setup and FAQ. Keep platform eligibility visible before setup; link to current
 provider documentation rather than promising access on every AI subscription.
 An empty Intervals.icu account is supported: history is useful, not a prerequisite.
 

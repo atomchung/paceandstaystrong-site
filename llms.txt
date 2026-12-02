@@ -50,7 +50,7 @@ An assistant cannot create these accounts or link a watch on someone's behalf. A
 
 ## Pages
 
-- [Home and setup](https://paceandstaystrong.com/): what the coach does, the six setup steps from no account to a first plan, films and FAQ
+- [Home and setup](https://paceandstaystrong.com/): what the coach does, the six setup steps from no account to a first plan, the demo film and FAQ
 - [Support](https://paceandstaystrong.com/support.html): connection checklist, managing data in conversation, deletion by email
 - [Privacy Policy](https://paceandstaystrong.com/privacy.html): what is processed and stored, and for how long
 - [Terms of Service](https://paceandstaystrong.com/terms.html)
