@@ -8,12 +8,13 @@
   "files": [
     {
       "id": "big-eye-marathon",
-      "video": "big-eye-marathon-v2.zh-TW.mp4",
-      "bytes": 11385944,
+      "video": "big-eye-marathon-v3-2.zh-TW.mp4",
+      "bytes": 11432730,
       "duration_seconds": 30,
-      "sha256": "99873b5df9da1fc650f16cfe9494465732b066efcb90e24bc2d99dd2fa61852e"
+      "sha256": "915046cfc89eb0b54e8fd5c295c393ffd9b111420d1adf3f93bf6aac2930af3f",
+      "picture_language": "Traditional Chinese"
     }
   ],
-  "video_bytes_total": 11385944,
+  "video_bytes_total": 11432730,
   "audio_language": "Mandarin Chinese (Taiwan)"
 }
