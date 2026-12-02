@@ -438,6 +438,8 @@ footer { padding: 34px 0 56px; border-top: 1px solid var(--line); color: var(--i
 
 /* Native players retain keyboard, caption, fullscreen and mobile playback controls. */
 .hero-film { width: min(100%, 330px); margin: 0 auto; scroll-margin-top: 24px; }
+.marathon-film.hero-film { width: min(100%, 800px); }
+.marathon-film .film-player { aspect-ratio: 16 / 9; }
 .hero-film figcaption { margin: 0 0 14px; }
 .hero-film figcaption strong { display: block; margin-top: 5px; font-size: 1.06rem; }
 .film-player { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border: 1px solid var(--line); border-radius: 20px; background: #142029; box-shadow: 0 14px 32px #0b315914; }
