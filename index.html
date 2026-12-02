@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pace &amp; Stay Strong — Running and strength for the long run</title>
-  <meta name="description" content="Running and strength in one plan that reads what you actually trained, and changes with you. Connect it to Claude or ChatGPT to work with your own training.">
+  <meta name="description" content="Running and strength in one plan that reads what you actually trained, and changes with you. Connect your AI agent to Intervals.icu through MCP to plan your next session.">
   <meta property="og:title" content="Pace &amp; Stay Strong — an adaptive AI coach for runners who lift">
-  <meta property="og:description" content="Running and strength in one plan that reads what you actually trained, and changes with you. Connect it to Claude or ChatGPT to work with your own training.">
+  <meta property="og:description" content="Running and strength in one plan that reads what you actually trained, and changes with you. Connect your AI agent to Intervals.icu through MCP to plan your next session.">
   <meta property="og:url" content="https://paceandstaystrong.com/">
   <meta property="og:image" content="https://paceandstaystrong.com/assets/cast/social.jpg">
   <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/">
   <link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/">
   <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/">
   <link rel="icon" href="assets/cast/icon.png" type="image/png">
-  <link rel="stylesheet" href="assets/styles.css?v=track-full">
+  <link rel="stylesheet" href="assets/styles.css?v=agent-copy">
   <script src="assets/media.js?v=big-eye-2" defer></script>
   <script src="assets/onboarding.js?v=guide" defer></script>
   <script type="application/ld+json">
@@ -23,7 +23,7 @@
     {
       "@type": "SoftwareApplication",
       "name": "Long Run Hybrid Coach",
-      "description": "Running and strength in one plan that reads what you actually trained, and changes with you. Connect it to Claude or ChatGPT to work with your own training.",
+      "description": "Running and strength in one plan that reads what you actually trained, and changes with you. Connect your AI agent to Intervals.icu through MCP to plan your next session.",
       "url": "https://paceandstaystrong.com/",
       "applicationCategory": "SportsApplication",
       "offers": {
@@ -40,7 +40,7 @@
           "name": "Is this an app I install?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It runs inside a conversation with Claude or ChatGPT: you connect it once, then you talk to it. There is nothing to download and no separate account to create here. Your plan lives in the coach, and your workouts land in your Intervals.icu calendar."
+            "text": "No. It works in your AI agent. Connect the coach once, then ask it about your training. There is nothing to download and no separate account to create here. Your plan lives in the coach, and your workouts land in your Intervals.icu calendar."
           }
         },
         {
@@ -137,7 +137,8 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <h1 id="hero-title">Run &amp; lift.<br><em>One plan.</em></h1>
-          <p class="lede">Plan your runs and strength sessions together in Claude or ChatGPT. Miss a workout? Your coach adjusts the week around what you’ve done.</p>
+          <p class="lede">Plan your runs and strength sessions together in your AI agent. Your plan adapts as you train.</p>
+          <p class="agent-list"><span>Claude</span> · <span>ChatGPT</span> · <span>Gemini</span> · <span>Grok Bot</span> · <span>Muse (experimental)</span></p>
           <div class="actions"><a class="button" href="#setup">Connect the coach</a></div>
         </div>
       </div>
@@ -163,7 +164,7 @@
 
     <section id="how-it-works" class="how wrap" aria-labelledby="how-title">
       <div class="section-heading"><span class="eyebrow">The coach</span><h2 id="how-title">Your week, in training.</h2>
-      <p id="one-plan">Bring your running and lifting into one conversation in Claude or ChatGPT.</p></div>
+      <p id="one-plan">Read your training log, plan the week and adjust your next session in one conversation.</p></div>
       <div class="coach-grid">
         <article class="coach-card"><div class="film-still"><img src="assets/cast/training-watch.webp" width="700" height="368" alt="" loading="lazy"></div><div><h3>Read the training log</h3><p>Start with the sessions in your Intervals.icu account. Tell the coach about sets and reps or a run your watch missed.</p></div></article>
         <article class="coach-card"><div class="film-still"><img src="assets/cast/training-strength.webp" width="700" height="368" alt="" loading="lazy"></div><div><h3>Plan the week together</h3><p>See how a hard run and a heavy leg session fit around each other. Review the plan before you approve it.</p></div></article>
@@ -176,7 +177,7 @@
         <img class="journal-scene" src="assets/scenes/training-journal.webp?v=trackside" width="1024" height="683" loading="lazy" alt="">
         <div class="setup-intro">
           <h2 id="setup-title">Connect your training coach.</h2>
-          <p class="section-copy">Long Run Hybrid Coach is the running and strength coach from Pace &amp; Stay Strong. Connect your Intervals.icu account on desktop to plan your first week in conversation.</p>
+          <p class="section-copy">Long Run Hybrid Coach is the MCP server from Pace &amp; Stay Strong. Add its URL to your AI agent and authorize Intervals.icu. Your agent can then read your training log and help you plan the week.</p>
           <details class="setup-guide">
             <summary>Set up the coach in six steps</summary>
             <div class="setup-content">
@@ -194,15 +195,20 @@
                 <li class="step" id="send-to-watch"><strong>Let workouts reach your Garmin watch.</strong>
                   <p>In the same Garmin section, tick Upload planned workouts and leave the type as All workout types. Intervals.icu then uploads the next week of workouts on its calendar to Garmin Connect, and they appear on your watch once it syncs with Garmin Connect.</p>
                 </li>
-                <li class="step" id="client-options"><strong>Add Long Run Hybrid Coach in Claude.</strong>
+                <li class="step" id="client-options"><strong>Connect your AI agent to the coach.</strong>
                   <p>Claude’s free plan allows one custom connector, which is all this needs. Open <a href="https://claude.ai/customize/connectors">Claude’s connector settings</a> (currently Plugins in the sidebar) and choose Add → Add custom connector. Name it Long Run Hybrid Coach, paste this address into MCP server URL, and choose Continue.</p>
                   <div class="connector-address">
-                    <span>Connection address</span>
+                    <span>MCP server URL</span>
                     <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
                     <button type="button" class="copy-button" data-copy="connection-url" aria-label="Copy connection address" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span>
                   </div>
                   <p>Claude then shows the connection settings it detected: under Authentication choose Sign in now, under OAuth client choose Register automatically, leave Request headers empty, and choose Add.</p>
                   <details class="setup-detail"><summary>Is there anything else to fill in?</summary><p>No. There is no API key and no OAuth credential to enter — the address is the whole of it. Do not choose Use Claude’s published identity under OAuth client: this coach currently accepts only Register automatically. On a team account, an administrator may have to enable custom connectors before the option appears.</p></details>
+                  <details class="setup-detail" id="other-agents"><summary>I use Gemini, Grok Bot or Muse</summary>
+                    <p><strong>Gemini.</strong> Add the MCP server URL as a custom app in Connected Apps on the web. Google currently offers this in English to adults in the US using a personal account with History on. <a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini setup guide</a>.</p>
+                    <p><strong>Grok Bot.</strong> Add the URL as a custom MCP server and sign in to Intervals.icu. We’ve verified that Grok Bot can read the coach’s plan state and check permissions. <a href="https://docs.x.ai/grok-bot/computer-and-apps">Grok Bot connection guide</a>.</p>
+                    <p><strong>Muse (experimental).</strong> Ask Muse to create a custom connector using the MCP server URL above. Connecting an Intervals.icu account and reading its training log through Muse still need testing. <a href="https://www.meta.com/en-gb/help/superintelligence/1687253048996149/">Muse connector guide</a>.</p>
+                  </details>
                   <details class="setup-detail"><summary>I use ChatGPT</summary>
                     <p>ChatGPT’s plugin directory has a Plugin version of this coach, with no address to paste. Do steps 1 to 3 first, so your watch’s training reaches Intervals.icu.</p>
                     <ol>
@@ -217,7 +223,7 @@
                   <p>Claude takes you to Intervals.icu to sign in; if it does not, choose Connect beside the connector. Sign in with the account from step 1, and the page lists the four permissions Long Run Hybrid Coach asks for: activities, wellness (sleep, weight, resting HR and so on), calendar (planned workouts), and athlete settings. All four arrive already selected; choose Authorize. <a href="#permissions">What the four permissions cover</a>. If you unticked one, reconnect and grant it.</p>
                 </li>
                 <li class="step" id="first-message"><strong>Go back to the conversation and send your first message.</strong>
-                  <p>Start a new conversation, choose “+” beside the message box → Plugins, turn on Long Run Hybrid Coach, then send this:</p>
+                  <p>Start a conversation with the coach enabled. In Claude, choose “+” beside the message box → Plugins → Long Run Hybrid Coach. Then send this message.</p>
                   <div class="first-message"><p id="first-prompt">Read my recent training and put together a running and strength plan for me.</p><button type="button" class="copy-button" data-copy="first-prompt" aria-label="Copy first message" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span></div>
                 </li>
               </ol>
@@ -238,7 +244,7 @@
           <div class="faq-list">
             <details>
               <summary>Is this an app I install?</summary>
-              <p>No. It runs inside a conversation with Claude or ChatGPT: you connect it once, then you talk to it. There is nothing to download and no separate account to create here. Your plan lives in the coach, and your workouts land in your Intervals.icu calendar.</p>
+              <p>No. It works in your AI agent. Connect the coach once, then ask it about your training. There is nothing to download and no separate account to create here. Your plan lives in the coach, and your workouts land in your Intervals.icu calendar.</p>
             </details>
             <details>
               <summary>What do I need to start?</summary>

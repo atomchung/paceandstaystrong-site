@@ -98,6 +98,8 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .lede { margin: 1.55rem 0 0; max-width: 46ch; color: var(--soft); font-size: clamp(1rem, 1.3vw, 1.16rem); line-height: 1.55; }
 .lede:lang(zh-Hant) { max-width: 26em; }
 .actions { gap: 1.25rem; flex-wrap: wrap; margin: 1.6rem 0 0; }
+.agent-list { margin: .65rem 0 0; color: #35443e; font-size: .86rem; font-weight: 600; line-height: 1.45; }
+.agent-list span { white-space: nowrap; }
 .hero .button { background: var(--coral); }
 .hero .button:hover { background: #923520; }
 .feature { margin-top: clamp(1.6rem, 3.1vw, 3rem); display: grid; grid-template-columns: .78fr 1.22fr; background: var(--night); color: var(--paper); border-radius: 10px; overflow: hidden; }
@@ -262,6 +264,12 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
   .doc-banner img { width: 64px; }
 }
 @media (max-width: 360px) {
+  .cover-nav .site-nav { gap: .45rem; }
+  .cover-nav .nav-links { gap: .5rem; }
+  .cover-nav .brand { gap: .3rem; }
+  .cover-nav .brand span { font-size: 1.05rem; }
+  .cover-nav a { white-space: nowrap; }
+  .hero .button { font-size: .94rem; padding-inline: 1rem; }
   .wrap { width: calc(100% - 28px); }
   .screen-caption { flex-wrap: wrap; gap: .6rem; }
   .screen-caption details { max-width: 100%; }
