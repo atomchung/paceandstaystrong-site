@@ -128,17 +128,11 @@ avoids both a takeover window and an outage, is
 
 ## Public films
 
-The homepage in both languages includes the 42-second story and three ten-second
-stories in `assets/films/`. Web copies are H.264/AAC at 720 × 1280 with fast-start
-metadata. The original illustrated masters, audio and editable sources are retained
-in the local GTM archive, outside this public repository. `assets/films/manifest.json`
-records the versioned public files, sizes and hashes.
-
-The four clips have Mandarin audio and independent English / Traditional Chinese
-WebVTT captions. Each page selects its matching caption language and provides a text
-transcript. These are not English voiceovers. Native controls use `preload="none"`,
-no autoplay, and poster images; `assets/media.js` pauses other clips when one starts.
-Keep versioned filenames when replacing a clip so cached copies cannot hide an edit.
+Both homepages feature the same 30-second Big Eye marathon film. The versioned
+1280 × 720 H.264/AAC file has Taiwanese Mandarin dialogue, English and Traditional
+Chinese WebVTT captions and a matching transcript. The film manifest records file
+sizes and SHA-256 hashes. When replacing a master, update the versioned files,
+both players and transcripts, and compare the deployed file hash with the master.
 
 The site uses the existing GitHub Pages deployment. No paid video host was added.
 
