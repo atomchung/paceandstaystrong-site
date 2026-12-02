@@ -23,7 +23,6 @@ for (const button of document.querySelectorAll('[data-copy]')) {
 function revealLinkedDetails(hash) {
   const target = document.getElementById(hash.slice(1));
   if (!target) return;
-  if (target.id === 'setup') target.querySelector('.setup-guide').open = true;
   for (let panel = target.closest('details'); panel; panel = panel.parentElement.closest('details')) {
     panel.open = true;
   }

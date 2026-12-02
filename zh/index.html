@@ -13,9 +13,9 @@
   <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/">
   <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/">
   <link rel="icon" href="../assets/cast/icon.png" type="image/png">
-  <link rel="stylesheet" href="../assets/styles.css?v=agent-copy">
+  <link rel="stylesheet" href="../assets/styles.css?v=track-and-watch">
   <script src="../assets/media.js?v=big-eye-2" defer></script>
-  <script src="../assets/onboarding.js?v=guide" defer></script>
+  <script src="../assets/onboarding.js?v=quick-connect" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,13 +127,14 @@
     <a class="brand" href="index.html" aria-label="Pace &amp; Stay Strong"><i class="brand-stripes" aria-hidden="true"></i><span>PACE <em>&amp;</em><br>STAY STRONG</span></a>
     <div class="nav-links">
       <a href="#how-it-works">訓練流程</a>
-      <a href="#films" data-play-feature>影片</a>
+      <a href="#films" data-play-feature>示範</a>
       <a href="#what-you-connect">常見問題</a>
     </div>
     <div class="nav-tools"><a class="nav-lang" href="../index.html" hreflang="en" lang="en">English</a></div>
   </nav></header>
   <main id="main" class="homepage">
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <h1 id="hero-title">跑步＋重訓<br><em>同一份計畫。</em></h1>
@@ -141,24 +142,6 @@
           <p class="agent-list"><span>Claude</span> · <span>ChatGPT</span> · <span>Gemini</span> · <span>Grok Bot</span> · <span>Muse（實驗性）</span></p>
           <div class="actions"><a class="button" href="#setup">連接教練</a></div>
         </div>
-      </div>
-    </section>
-
-    <section class="feature wrap" id="films" aria-labelledby="feature-title">
-      <div class="feature-copy">
-        <span class="eyebrow">Demo 影片 · 00:30</span>
-        <h2 id="feature-title">大眼，<wbr><span class="keep-phrase">陪我拚破三。</span></h2>
-        <p>離三小時還差八分鐘。跑者抬起手腕，找大眼一起拚下一場。牠先陪她輕鬆跑，再把長跑、間歇和壺鈴深蹲排進課表。</p>
-      </div>
-      <div class="feature-screen" id="full-story">
-        <video id="feature-player" class="film-player" controls playsinline preload="none" poster="../assets/films/big-eye-marathon-v2.jpg" width="1280" height="720" aria-labelledby="feature-title">
-          <source src="../assets/films/big-eye-marathon-v2.zh-TW.mp4" type="video/mp4">
-          <track kind="captions" src="../assets/films/big-eye-marathon-v2.en.vtt" srclang="en" label="English">
-          <track kind="captions" src="../assets/films/big-eye-marathon-v2.zh-Hant.vtt" srclang="zh-Hant" label="繁體中文" default>
-          <a href="../assets/films/big-eye-marathon-v2.zh-TW.mp4">下載影片</a>
-        </video>
-        <div class="screen-caption"><span>中文配音 · 繁體字幕</span><details><summary>文字稿</summary>
-          <p>全馬 3:08:00 完賽，她抬腕問「大眼，陪我拚一次破三吧。」大眼回她「好。今天先輕鬆跑，讓腿緩一緩。」從河岸恢復跑、長距離慢跑、間歇跑，一路練到壺鈴深蹲。比賽日清晨，她綁好鞋帶，招呼大眼出門。她以 2:59:48 衝線，問「我今天跑得怎麼樣？」大眼陪她看分段，後半馬比前半馬快了 52 秒。</p></details></div>
       </div>
     </section>
 
@@ -170,6 +153,34 @@
         <article class="coach-card"><div class="film-still"><img src="../assets/cast/training-strength.webp" width="700" height="368" alt="" loading="lazy"></div><div><h3>把兩種訓練排在一起</h3><p>讓教練把強度跑和大重量腿訓放進同一張課表，看看哪兩天需要錯開，再決定是否採用。</p></div></article>
         <article class="coach-card"><div class="film-still"><img src="../assets/cast/training-review.webp" width="700" height="368" alt="" loading="lazy"></div><div><h3>調整下一堂課</h3><p>週四臨時沒空？告訴教練哪裡有變，它就能根據你已經練完的部分，重新安排下一堂。</p></div></article>
       </div>
+
+      <section class="feature" id="films" aria-labelledby="feature-title">
+        <div class="feature-copy">
+          <span class="eyebrow">訓練範例 · 30 秒</span>
+          <h3 id="feature-title">備戰馬拉松，重訓怎麼排？</h3>
+          <p>短片裡，跑者想挑戰全馬破三。看看教練怎麼把恢復跑、長跑和壺鈴深蹲排進她的訓練，賽後再一起看前後半馬的配速。</p>
+        </div>
+        <div class="feature-screen" id="full-story">
+          <video id="feature-player" class="film-player" controls playsinline preload="none" poster="../assets/films/big-eye-marathon-v2.jpg" width="1280" height="720" aria-labelledby="feature-title">
+            <source src="../assets/films/big-eye-marathon-v2.zh-TW.mp4" type="video/mp4">
+            <track kind="captions" src="../assets/films/big-eye-marathon-v2.en.vtt" srclang="en" label="English">
+            <track kind="captions" src="../assets/films/big-eye-marathon-v2.zh-Hant.vtt" srclang="zh-Hant" label="繁體中文" default>
+            <a href="../assets/films/big-eye-marathon-v2.zh-TW.mp4">下載影片</a>
+          </video>
+          <div class="screen-caption"><span>中文配音 · 繁體字幕</span><details><summary>文字稿</summary>
+            <p>全馬 3:08:00 完賽，她抬腕問「大眼，陪我拚一次破三吧。」大眼回她「好。今天先輕鬆跑，讓腿緩一緩。」從河岸恢復跑、長距離慢跑、間歇跑，一路練到壺鈴深蹲。比賽日清晨，她綁好鞋帶，招呼大眼出門。她以 2:59:48 衝線，問「我今天跑得怎麼樣？」大眼陪她看分段，後半馬比前半馬快了 52 秒。</p></details></div>
+        </div>
+      </section>
+
+      <aside class="wrist-story" id="pacepal-run" aria-labelledby="wrist-title">
+        <figure class="wrist-shot"><img src="../assets/pacepal/forerunner-570-run.webp" width="620" height="767" loading="lazy" alt="心率區間弧亮起藍色，心率 126、配速 6:40、時間 59:51、距離 4.70，下方有小怪在山徑奔跑。"><figcaption>Forerunner 570 · Connect IQ 模擬器</figcaption></figure>
+        <div class="wrist-copy">
+          <span class="eyebrow">在 Garmin 上跑步 · PacePal Run</span>
+          <h3 id="wrist-title">「剛剛這趟後半段有慢下來嗎？」</h3>
+          <p>跑步時抬腕看心率區間、配速、時間與距離，小怪也跟著你的跑速變換動作。這個 Garmin 資料欄位可以單獨使用；配對完整版 Coach 後，停錶就能在 AI 對話裡問這個問題。</p>
+          <a class="story-link" href="pacepal-run.html">看看 PacePal Run <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
     </section>
 
     <section class="wrap" id="setup" aria-labelledby="setup-title">
@@ -178,10 +189,15 @@
         <div class="setup-intro">
           <h2 id="setup-title">連接你的訓練教練</h2>
           <p class="section-copy">Long Run Hybrid Coach 是 Pace &amp; Stay Strong 的 MCP 伺服器。把網址加進你的 AI 助理，再授權連接 Intervals.icu，助理就能讀取訓練紀錄，和你一起安排本週課表。</p>
+          <div class="connector-address">
+            <span>MCP 伺服器網址</span>
+            <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
+            <button type="button" class="copy-button" data-copy="connection-url" aria-label="複製連接網址" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span>
+          </div>
           <details class="setup-guide">
             <summary>連接教練的六個步驟</summary>
             <div class="setup-content">
-              <p class="section-copy">如果你的 Intervals.icu 帳號已經在接收手錶的紀錄，從<a href="#client-options">第四步</a>開始。</p>
+              <p class="section-copy">Intervals.icu 已經有活動紀錄，可以直接從<a href="#client-options">第四步</a>開始。沒有 Garmin 也能用，先完成第一步建立帳號，再跳到第四步，在對話裡告訴教練你最近怎麼練。</p>
               <p class="fine">Intervals.icu 依瀏覽器語言顯示介面，中文介面是簡體字；右上角的地球圖示可以換成 English。下面寫英文介面的名稱，括號裡是中文介面對應的字。</p>
               <ol class="steps setup-steps" role="list">
                 <li class="step" id="intervals-account"><strong>建立 Intervals.icu 帳號。</strong>
@@ -197,12 +213,7 @@
                   <p>在同一個 Garmin 區塊勾選 Upload planned workouts（上傳計劃中的訓練課程），類型保留 All workout types（全部訓練課程類型）。Intervals.icu 會把日曆上接下來一週的課上傳到 Garmin Connect，手錶和 Garmin Connect 同步後，課就會出現在手錶上。</p>
                 </li>
                 <li class="step" id="client-options"><strong>把教練連到你的 AI 助理。</strong>
-                  <p>Claude 免費方案可以加一個自訂連接器，這樣就夠了。開啟 <a href="https://claude.ai/customize/connectors">Claude 的連接器設定</a>（目前在左側欄的 Plugins），按 Add → Add custom connector。Name 填 Long Run Hybrid Coach，MCP server URL 貼上這一串，按 Continue。</p>
-                  <div class="connector-address">
-                    <span>MCP 伺服器網址</span>
-                    <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
-                    <button type="button" class="copy-button" data-copy="connection-url" aria-label="複製連接網址" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span>
-                  </div>
+                  <p>Claude 免費方案可以加一個自訂連接器，這樣就夠了。開啟 <a href="https://claude.ai/customize/connectors">Claude 的連接器設定</a>（目前在左側欄的 Plugins），按 Add → Add custom connector。Name 填 Long Run Hybrid Coach，在 MCP server URL 貼上<a href="#connection-url">上方的伺服器網址</a>，按 Continue。</p>
                   <p>接著 Claude 會列出它偵測到的連線設定：Authentication 選 Sign in now，OAuth client 選 Register automatically，Request headers 留空，按 Add。</p>
                   <details class="setup-detail"><summary>還要填別的嗎？</summary><p>不用。沒有 API key，也不需要填 OAuth 憑證，就只有這串網址。OAuth client 不要選 Use Claude’s published identity：這個教練目前只接受 Register automatically。團隊帳號可能要管理員先開放自訂連接器，選項才會出現。</p></details>
                   <details class="setup-detail" id="other-agents"><summary>我用 Gemini、Grok Bot 或 Muse</summary>
@@ -217,7 +228,7 @@
                       <li>連接時登入你自己的 Intervals.icu 帳號，同意活動讀取、日曆管理與運動設定三項權限。</li>
                       <li>在 ChatGPT 的對話裡，送出第六步的那句話。</li>
                     </ol>
-                    <p>Plugin 版從 Intervals.icu 只讀你完成的訓練，不讀那裡的恢復資料。它的計畫和完整版（用第四步的連接網址加入的那個）各自獨立，不互通。</p>
+                    <p>Plugin 版從 Intervals.icu 只讀你完成的訓練，不讀那裡的恢復資料。它的計畫和完整版（用上方的 MCP 伺服器網址加入的那個）各自獨立，不互通。</p>
                     <p>要在 ChatGPT 用完整版，個人方案也可以加：ChatGPT Pro 進「外掛程式」→「＋」→ 貼上同一串伺服器網址，驗證選 OAuth。加好之後它會讀你的訓練，跟你把計畫討論到完整預覽。可能卡住的是寫入那一半——儲存計畫、記錄你練了什麼、傳送課表：OpenAI 目前把完整 MCP 寫入列為 Business、Enterprise、Edu 的 beta，<a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">官方設定說明</a>也是這個答案會更新的地方。想一次跑完整個流程，目前請用 Claude。</p></details>
                 </li>
                 <li class="step" id="authorize"><strong>登入 Intervals.icu，同意四項權限。</strong>

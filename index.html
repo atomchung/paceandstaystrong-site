@@ -13,9 +13,9 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/">
   <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/">
   <link rel="icon" href="assets/cast/icon.png" type="image/png">
-  <link rel="stylesheet" href="assets/styles.css?v=agent-copy">
+  <link rel="stylesheet" href="assets/styles.css?v=track-and-watch">
   <script src="assets/media.js?v=big-eye-2" defer></script>
-  <script src="assets/onboarding.js?v=guide" defer></script>
+  <script src="assets/onboarding.js?v=quick-connect" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -127,13 +127,14 @@
     <a class="brand" href="index.html" aria-label="Pace &amp; Stay Strong"><i class="brand-stripes" aria-hidden="true"></i><span>PACE <em>&amp;</em><br>STAY STRONG</span></a>
     <div class="nav-links">
       <a href="#how-it-works">The coach</a>
-      <a href="#films" data-play-feature>Film</a>
+      <a href="#films" data-play-feature>Demo</a>
       <a href="#what-you-connect">FAQ</a>
     </div>
     <div class="nav-tools"><a class="nav-lang" href="zh/index.html" hreflang="zh-Hant" lang="zh-Hant">中文</a></div>
   </nav></header>
   <main id="main" class="homepage">
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <h1 id="hero-title">Run &amp; lift.<br><em>One plan.</em></h1>
@@ -141,24 +142,6 @@
           <p class="agent-list"><span>Claude</span> · <span>ChatGPT</span> · <span>Gemini</span> · <span>Grok Bot</span> · <span>Muse (experimental)</span></p>
           <div class="actions"><a class="button" href="#setup">Connect the coach</a></div>
         </div>
-      </div>
-    </section>
-
-    <section class="feature wrap" id="films" aria-labelledby="feature-title">
-      <div class="feature-copy">
-        <span class="eyebrow">Demo film · 00:30</span>
-        <h2 id="feature-title">Chasing a sub-three.</h2>
-        <p>Eight minutes shy of a three-hour marathon, a runner asks Big Eye for help. First comes a recovery run. Then come the long runs, intervals and kettlebell squats.</p>
-      </div>
-      <div class="feature-screen" id="full-story">
-        <video id="feature-player" class="film-player" controls playsinline preload="none" poster="assets/films/big-eye-marathon-v2.jpg" width="1280" height="720" aria-labelledby="feature-title">
-          <source src="assets/films/big-eye-marathon-v2.zh-TW.mp4" type="video/mp4">
-          <track kind="captions" src="assets/films/big-eye-marathon-v2.en.vtt" srclang="en" label="English" default>
-          <track kind="captions" src="assets/films/big-eye-marathon-v2.zh-Hant.vtt" srclang="zh-Hant" label="繁體中文">
-          <a href="assets/films/big-eye-marathon-v2.zh-TW.mp4">Download the film</a>
-        </video>
-        <div class="screen-caption"><span>Mandarin audio · English captions</span><details><summary>Transcript</summary>
-          <p>After a 3:08:00 marathon, the runner asks Big Eye to help her break three hours. “Let’s start with an easy run and give your legs a breather.” Big Eye joins her on the river path. Long runs, intervals and kettlebell squats follow. On race morning she ties her shoes and calls, “Big Eye, let’s go.” She finishes in 2:59:48. Looking at the splits, Big Eye shows her that her second half was 52 seconds faster.</p></details></div>
       </div>
     </section>
 
@@ -170,6 +153,34 @@
         <article class="coach-card"><div class="film-still"><img src="assets/cast/training-strength.webp" width="700" height="368" alt="" loading="lazy"></div><div><h3>Plan the week together</h3><p>See how a hard run and a heavy leg session fit around each other. Review the plan before you approve it.</p></div></article>
         <article class="coach-card"><div class="film-still"><img src="assets/cast/training-review.webp" width="700" height="368" alt="" loading="lazy"></div><div><h3>Adjust the next session</h3><p>Missed Thursday? Tell the coach what changed. It can move the next session around the work you have already done.</p></div></article>
       </div>
+
+      <section class="feature" id="films" aria-labelledby="feature-title">
+        <div class="feature-copy">
+          <span class="eyebrow">Training example · 30 sec</span>
+          <h3 id="feature-title">Where does strength fit in marathon training?</h3>
+          <p>In this short film, a runner wants to break three hours. See how her coach pairs long runs with kettlebell squats and helps her make sense of her splits after the race.</p>
+        </div>
+        <div class="feature-screen" id="full-story">
+          <video id="feature-player" class="film-player" controls playsinline preload="none" poster="assets/films/big-eye-marathon-v2.jpg" width="1280" height="720" aria-labelledby="feature-title">
+            <source src="assets/films/big-eye-marathon-v2.zh-TW.mp4" type="video/mp4">
+            <track kind="captions" src="assets/films/big-eye-marathon-v2.en.vtt" srclang="en" label="English" default>
+            <track kind="captions" src="assets/films/big-eye-marathon-v2.zh-Hant.vtt" srclang="zh-Hant" label="繁體中文">
+            <a href="assets/films/big-eye-marathon-v2.zh-TW.mp4">Download the film</a>
+          </video>
+          <div class="screen-caption"><span>Mandarin audio · English captions</span><details><summary>Transcript</summary>
+            <p>After a 3:08:00 marathon, the runner asks Big Eye to help her break three hours. “Let’s start with an easy run and give your legs a breather.” Big Eye joins her on the river path. Long runs, intervals and kettlebell squats follow. On race morning she ties her shoes and calls, “Big Eye, let’s go.” She finishes in 2:59:48. Looking at the splits, Big Eye shows her that her second half was 52 seconds faster.</p></details></div>
+        </div>
+      </section>
+
+      <aside class="wrist-story" id="pacepal-run" aria-labelledby="wrist-title">
+        <figure class="wrist-shot"><img src="assets/pacepal/forerunner-570-run.webp" width="620" height="767" loading="lazy" alt="PacePal Run shows a blue heart-rate zone arc, 126 bpm, 6:40 pace, 59:51 elapsed and 4.70 distance, above the running monster."><figcaption>Forerunner 570 · Connect IQ simulator</figcaption></figure>
+        <div class="wrist-copy">
+          <span class="eyebrow">On your Garmin · PacePal Run</span>
+          <h3 id="wrist-title">“Did I slow down in the second half?”</h3>
+          <p>During a run, glance at your heart-rate zone, pace, time and distance while a little monster moves with your speed. Pair this optional Garmin data field with the full Coach and you can ask that question in your AI chat as soon as you stop.</p>
+          <a class="story-link" href="pacepal-run.html">Explore PacePal Run <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
     </section>
 
     <section class="wrap" id="setup" aria-labelledby="setup-title">
@@ -178,10 +189,15 @@
         <div class="setup-intro">
           <h2 id="setup-title">Connect your training coach.</h2>
           <p class="section-copy">Long Run Hybrid Coach is the MCP server from Pace &amp; Stay Strong. Add its URL to your AI agent and authorize Intervals.icu. Your agent can then read your training log and help you plan the week.</p>
+          <div class="connector-address">
+            <span>MCP server URL</span>
+            <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
+            <button type="button" class="copy-button" data-copy="connection-url" aria-label="Copy connection address" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span>
+          </div>
           <details class="setup-guide">
             <summary>Set up the coach in six steps</summary>
             <div class="setup-content">
-              <p class="section-copy">If your Intervals.icu account already receives your watch’s activities, start at <a href="#client-options">step 4</a>.</p>
+              <p class="section-copy">Already syncing activities to Intervals.icu? Go to <a href="#client-options">step 4</a>. Without a Garmin, create your account in step 1 and go straight to step 4. You can describe your training in the conversation.</p>
               <ol class="steps setup-steps" role="list">
                 <li class="step" id="intervals-account"><strong>Create an Intervals.icu account.</strong>
                   <p>Open <a href="https://intervals.icu/signup">Intervals.icu’s sign-up page</a> (Create a free account on the login page leads there too), fill in the required fields and choose Sign up. A free account is all this needs.</p>
@@ -196,12 +212,7 @@
                   <p>In the same Garmin section, tick Upload planned workouts and leave the type as All workout types. Intervals.icu then uploads the next week of workouts on its calendar to Garmin Connect, and they appear on your watch once it syncs with Garmin Connect.</p>
                 </li>
                 <li class="step" id="client-options"><strong>Connect your AI agent to the coach.</strong>
-                  <p>Claude’s free plan allows one custom connector, which is all this needs. Open <a href="https://claude.ai/customize/connectors">Claude’s connector settings</a> (currently Plugins in the sidebar) and choose Add → Add custom connector. Name it Long Run Hybrid Coach, paste this address into MCP server URL, and choose Continue.</p>
-                  <div class="connector-address">
-                    <span>MCP server URL</span>
-                    <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
-                    <button type="button" class="copy-button" data-copy="connection-url" aria-label="Copy connection address" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span>
-                  </div>
+                  <p>Claude’s free plan allows one custom connector, which is all this needs. Open <a href="https://claude.ai/customize/connectors">Claude’s connector settings</a> (currently Plugins in the sidebar) and choose Add → Add custom connector. Name it Long Run Hybrid Coach, paste the <a href="#connection-url">server URL above</a> into MCP server URL, and choose Continue.</p>
                   <p>Claude then shows the connection settings it detected: under Authentication choose Sign in now, under OAuth client choose Register automatically, leave Request headers empty, and choose Add.</p>
                   <details class="setup-detail"><summary>Is there anything else to fill in?</summary><p>No. There is no API key and no OAuth credential to enter — the address is the whole of it. Do not choose Use Claude’s published identity under OAuth client: this coach currently accepts only Register automatically. On a team account, an administrator may have to enable custom connectors before the option appears.</p></details>
                   <details class="setup-detail" id="other-agents"><summary>I use Gemini, Grok Bot or Muse</summary>
@@ -216,7 +227,7 @@
                       <li>When it connects, sign in to your own Intervals.icu account and approve the activity-reading, calendar-management and sport-settings permissions.</li>
                       <li>In a ChatGPT conversation, send the message in step 6.</li>
                     </ol>
-                    <p>The Plugin version reads only your completed training from Intervals.icu, not the recovery data held there. Its plan is separate from the full version’s — the one you add with the address in step 4 — and nothing is shared between the two.</p>
+                    <p>The Plugin version reads only your completed training from Intervals.icu, not the recovery data held there. Its plan is separate from the full version’s — the one you add with the MCP server URL above — and nothing is shared between the two.</p>
                     <p>To use the full version in ChatGPT, a personal plan can add it too: on ChatGPT Pro, Plugins → “+” → paste the same server URL and choose OAuth. From there it reads your training and works through a plan with you, preview included. Saving that plan, recording what you trained and sending workouts is the half that can fall short — OpenAI currently lists full MCP write as a beta on Business, Enterprise and Edu, and <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">its setup page</a> is where that answer is kept up to date. For the whole flow today, start with Claude.</p></details>
                 </li>
                 <li class="step" id="authorize"><strong>Sign in to Intervals.icu and approve four permissions.</strong>
