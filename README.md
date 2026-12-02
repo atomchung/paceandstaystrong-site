@@ -128,12 +128,14 @@ avoids both a takeover window and an outage, is
 
 ## Public demo film
 
-Both homepages play the same 30-second animated story of a runner and Big Eye
-training for a sub-three-hour marathon. The H.264/AAC master, poster, English and
-Traditional Chinese captions, and file digest are in `assets/films/`. Training
-results in the story are fictional. The pages include a localized transcript
-and use native playback controls. The hero play link starts playback on request.
-The illustration stills used in the coaching section come from this film.
+Both homepages use the same 30-second Big Eye marathon film. Its runner and results
+are fictional. The versioned 1280 × 720 H.264/AAC file, poster and English and
+Traditional Chinese WebVTT captions live in `assets/films/`. The film has Taiwanese
+Mandarin dialogue, localized transcripts and native playback controls.
+
+When replacing the master, update both players, transcripts, captions and the
+manifest. Compare the deployed video’s SHA-256 with the master. The film is hosted
+on GitHub Pages with the site.
 
 ## First-use guidance
 
