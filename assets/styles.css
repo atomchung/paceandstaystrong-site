@@ -98,8 +98,6 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .lede { margin: 1.55rem 0 0; max-width: 46ch; color: var(--soft); font-size: clamp(1rem, 1.3vw, 1.16rem); line-height: 1.55; }
 .lede:lang(zh-Hant) { max-width: 26em; }
 .actions { gap: 1.25rem; flex-wrap: wrap; margin: 1.6rem 0 0; }
-.agent-list { margin: .65rem 0 0; color: #35443e; font-size: .86rem; font-weight: 600; line-height: 1.45; }
-.agent-list span { white-space: nowrap; }
 .hero .button { background: var(--coral); }
 .hero .button:hover { background: #923520; }
 .feature {
@@ -414,4 +412,30 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
   .wrist-shot img { width: 7.5rem; }
   .wrist-shot figcaption { max-width: 9em; text-align: start; font-size: .8rem; }
   .wrist-copy { padding: 1.15rem; }
+}
+
+.agent-guide-link { display: inline-block; font-weight: 650; color: #34523c; text-underline-offset: .2em; padding-block: .25rem; }
+.agent-page { max-width: 50rem; padding-block: clamp(2.5rem, 6vw, 5rem); }
+.agent-page > h1 { font-size: clamp(3rem, 6vw, 5rem); }
+.agent-page > h1:lang(zh-Hant) { font-size: clamp(2.2rem, 4.5vw, 3.8rem); }
+.agent-page > p { margin: 1rem 0 1.4rem; color: var(--soft); }
+.agent-options { margin-block: 2rem 1.4rem; border-top: 1px solid var(--rule); }
+.agent-option { border-bottom: 1px solid var(--rule); }
+.agent-option > summary { display: grid; grid-template-columns: minmax(6rem,.35fr) 1fr auto; align-items: baseline; gap: 1rem; padding: 1.2rem .25rem; list-style: none; }
+.agent-option > summary::-webkit-details-marker { display: none; }
+.agent-option > summary strong { font-size: 1.18rem; }
+.agent-option > summary span { color: var(--soft); }
+.agent-option > summary::after { content: ""; width: .48rem; height: .48rem; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); margin-inline-end: .45rem; }
+.agent-option[open] > summary::after { transform: rotate(225deg); }
+.agent-option > summary:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.agent-instructions { padding: 0 .25rem 1.25rem; max-width: 68ch; }
+.agent-instructions :last-child { margin-bottom: 0; }
+.agent-instructions h3 { font-size: 1.06rem; margin: 1rem 0 .5rem; }
+.agent-instructions ol { padding-inline-start: 1.5rem; }
+.agent-instructions li { margin-bottom: .6rem; }
+.agent-instructions a { color: #34523c; }
+@media (max-width: 550px) {
+  .agent-option > summary { grid-template-columns: 1fr auto; row-gap: .25rem; }
+  .agent-option > summary span { grid-area: 2 / 1 / 3 / 3; }
+  .agent-option > summary::after { grid-area: 1 / 2; }
 }

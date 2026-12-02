@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/">
   <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/">
   <link rel="icon" href="../assets/cast/icon.png" type="image/png">
-  <link rel="stylesheet" href="../assets/styles.css?v=track-and-watch">
+  <link rel="stylesheet" href="../assets/styles.css?v=agent-guide">
   <script src="../assets/media.js?v=big-eye-2" defer></script>
   <script src="../assets/onboarding.js?v=quick-connect" defer></script>
   <script type="application/ld+json">
@@ -48,7 +48,7 @@
           "name": "開始之前需要準備什麼？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "要讓它讀你自己的訓練，你需要一個 Intervals.icu 帳號，以及支援連接器的 AI 帳號。第一次建議用 Claude；免費方案可加入一個自訂連接器，整套流程都能跑。ChatGPT 也可以，但有限制要先看過——見開始使用。"
+            "text": "你需要一個 Intervals.icu 帳號和能使用連接器的 AI 帳號。可以到支援的 Agent查看你的帳號能使用哪些功能。"
           }
         },
         {
@@ -56,7 +56,7 @@
           "name": "這個要錢嗎？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "教練目前免費，沒有付費方案。Intervals.icu 可免費註冊，Claude 也可用免費方案開始；AI 平台本身的使用額度與訂閱費另計。"
+            "text": "教練目前免費，Intervals.icu 也能免費註冊。AI 平台本身的使用額度與訂閱費依你的方案而定。"
           }
         },
         {
@@ -138,8 +138,7 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <h1 id="hero-title">跑步＋重訓<br><em>同一份計畫。</em></h1>
-          <p class="lede">在你的 AI 助理裡，把跑步和重訓排進同一週，再依實際完成的訓練調整。</p>
-          <p class="agent-list"><span>Claude</span> · <span>ChatGPT</span> · <span>Gemini</span> · <span>Grok Bot</span> · <span>Muse（實驗性）</span></p>
+          <p class="lede">昨天練腿，今天怎麼跑？讓你的 AI 助理看過訓練紀錄，再和你一起排下一堂。</p>
           <div class="actions"><a class="button" href="#setup">連接教練</a></div>
         </div>
       </div>
@@ -194,6 +193,7 @@
             <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
             <button type="button" class="copy-button" data-copy="connection-url" aria-label="複製連接網址" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span>
           </div>
+          <a class="agent-guide-link" id="other-agents" href="agents.html">支援的 Agent <span aria-hidden="true">→</span></a>
           <details class="setup-guide">
             <summary>連接教練的六個步驟</summary>
             <div class="setup-content">
@@ -213,36 +213,20 @@
                   <p>在同一個 Garmin 區塊勾選 Upload planned workouts（上傳計劃中的訓練課程），類型保留 All workout types（全部訓練課程類型）。Intervals.icu 會把日曆上接下來一週的課上傳到 Garmin Connect，手錶和 Garmin Connect 同步後，課就會出現在手錶上。</p>
                 </li>
                 <li class="step" id="client-options"><strong>把教練連到你的 AI 助理。</strong>
-                  <p>Claude 免費方案可以加一個自訂連接器，這樣就夠了。開啟 <a href="https://claude.ai/customize/connectors">Claude 的連接器設定</a>（目前在左側欄的 Plugins），按 Add → Add custom connector。Name 填 Long Run Hybrid Coach，在 MCP server URL 貼上<a href="#connection-url">上方的伺服器網址</a>，按 Continue。</p>
-                  <p>接著 Claude 會列出它偵測到的連線設定：Authentication 選 Sign in now，OAuth client 選 Register automatically，Request headers 留空，按 Add。</p>
-                  <details class="setup-detail"><summary>還要填別的嗎？</summary><p>不用。沒有 API key，也不需要填 OAuth 憑證，就只有這串網址。OAuth client 不要選 Use Claude’s published identity：這個教練目前只接受 Register automatically。團隊帳號可能要管理員先開放自訂連接器，選項才會出現。</p></details>
-                  <details class="setup-detail" id="other-agents"><summary>我用 Gemini、Grok Bot 或 Muse</summary>
-                    <p><strong>Gemini</strong>　到網頁版的 Connected Apps 加入自訂應用程式，貼上 MCP 伺服器網址。Google 目前開放給使用英文介面、已開啟記錄的美國成年個人帳號。<a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini 設定說明</a></p>
-                    <p><strong>Grok Bot</strong>　加入自訂 MCP 伺服器，貼上網址並登入 Intervals.icu。我們已確認 Grok Bot 能讀取教練的計畫狀態並查看授權範圍。<a href="https://docs.x.ai/grok-bot/computer-and-apps">Grok Bot 連接說明</a></p>
-                    <p><strong>Muse（實驗性）</strong>　把上方的 MCP 伺服器網址給 Muse，請它建立自訂連接器。透過 Muse 登入 Intervals.icu 並讀取訓練紀錄的流程仍待驗證。<a href="https://www.meta.com/en-gb/help/superintelligence/1687253048996149/">Muse 連接器說明</a></p>
-                  </details>
-                  <details class="setup-detail"><summary>我用 ChatGPT</summary>
-                    <p>ChatGPT 的外掛程式目錄上有這個教練的 Plugin 版，不用貼網址。先完成第一到第三步，讓手錶的訓練紀錄同步進 Intervals.icu。</p>
-                    <ol>
-                      <li>開啟 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Long Run Hybrid Coach 的安裝頁</a>，按「安裝外掛程式」。還沒登入 ChatGPT 的話，會先請你登入。</li>
-                      <li>連接時登入你自己的 Intervals.icu 帳號，同意活動讀取、日曆管理與運動設定三項權限。</li>
-                      <li>在 ChatGPT 的對話裡，送出第六步的那句話。</li>
-                    </ol>
-                    <p>Plugin 版從 Intervals.icu 只讀你完成的訓練，不讀那裡的恢復資料。它的計畫和完整版（用上方的 MCP 伺服器網址加入的那個）各自獨立，不互通。</p>
-                    <p>要在 ChatGPT 用完整版，個人方案也可以加：ChatGPT Pro 進「外掛程式」→「＋」→ 貼上同一串伺服器網址，驗證選 OAuth。加好之後它會讀你的訓練，跟你把計畫討論到完整預覽。可能卡住的是寫入那一半——儲存計畫、記錄你練了什麼、傳送課表：OpenAI 目前把完整 MCP 寫入列為 Business、Enterprise、Edu 的 beta，<a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">官方設定說明</a>也是這個答案會更新的地方。想一次跑完整個流程，目前請用 Claude。</p></details>
+                  <p>把<a href="#connection-url">MCP 伺服器網址</a>加進你的 Agent，建立遠端連接器。各平台的設定位置與可用功能請見<a href="agents.html">支援的 Agent</a>。</p>
                 </li>
                 <li class="step" id="authorize"><strong>登入 Intervals.icu，同意四項權限。</strong>
-                  <p>Claude 會帶你到 Intervals.icu 登入；沒有自動跳出的話，在連接器旁按 Connect。用第一步的帳號登入後，畫面會列出 Long Run Hybrid Coach 要求的四項權限：活動、健康數據（睡眠、體重、靜息心率等）、日曆（計劃中的訓練）、運動員設定。四項預設已經勾好，按 Authorize（授權）。<a href="#permissions">四項權限各自涵蓋什麼</a>。若取消掉其中一項，重新連接補上即可。</p>
+                  <p>開啟剛加入的連接器，跟著提示登入 Intervals.icu。用第一步的帳號登入後，畫面會列出 Long Run Hybrid Coach 要求的四項權限：活動、健康數據（睡眠、體重、靜息心率等）、日曆（計劃中的訓練）、運動員設定。四項預設已經勾好，按 Authorize（授權）。<a href="#permissions">四項權限各自涵蓋什麼</a>。若取消掉其中一項，重新連接補上即可。</p>
                 </li>
                 <li class="step" id="first-message"><strong>回到對話，送出第一句。</strong>
-                  <p>開一個對話並啟用教練。在 Claude 裡，按輸入框旁的「＋」→ Plugins → Long Run Hybrid Coach，再送出下面這句話。</p>
+                  <p>開一個新對話，啟用 Long Run Hybrid Coach，再送出下面這句話。</p>
                   <div class="first-message"><p id="first-prompt">先讀我最近的訓練，幫我排一份跑步和重訓課表。</p><button type="button" class="copy-button" data-copy="first-prompt" aria-label="複製第一句對話" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span></div>
                 </li>
               </ol>
               <p class="setup-success"><strong>怎麼知道有連上？</strong>教練應該會回報它讀到的訓練紀錄，或明確說帳號目前還沒有資料。如果只得到一般建議，請它確認有沒有用到連接器。</p>
               <p class="setup-success"><strong>課表怎麼到手錶？</strong>教練先給你看計畫預覽，你確認後才儲存。要寫進 Intervals.icu 日曆的課，會先完整顯示給你看，你同意後才寫入；之後由第三步的設定上傳到 Garmin Connect，手錶同步後出現。教練能核對 Intervals.icu 有沒有收到，手錶有沒有拿到只有手錶上看得到。</p>
               <details class="setup-detail empty-account" id="empty-account"><summary>Intervals.icu 是新帳號、沒有資料，也能用嗎？</summary><p>可以。先告訴教練你最近怎麼練、每週有多少時間和想達成什麼，不必先補齊歷史資料。</p><p>之後照<a href="#connect-device">第二步</a>在 Intervals.icu 連接裝置。歷史資料能補多少取決於來源；確認紀錄出現在 Intervals.icu 後，再請教練重新讀取。</p></details>
-              <p class="fine">設定有卡住？<a href="support.html#connection-help">先看連接問題排查</a>。平台入口與方案以官方說明為準：<a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude</a> · <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">ChatGPT</a>。Intervals.icu 與 Claude 的畫面名稱在 2026-12-01 核對。</p>
+              <p class="fine">設定有卡住？<a href="support.html#connection-help">先看連接問題排查</a>。</p>
             </div>
           </details>
         </div>
@@ -260,11 +244,11 @@
             </details>
             <details>
               <summary>開始之前需要準備什麼？</summary>
-              <p>要讓它讀你自己的訓練，你需要一個 <a href="https://intervals.icu">Intervals.icu 帳號</a>，以及支援連接器的 AI 帳號。第一次建議用 Claude；免費方案可加入一個自訂連接器，整套流程都能跑。ChatGPT 也可以，但有限制要先看過——見<a href="#client-options">開始使用</a>。</p>
+              <p>你需要一個 <a href="https://intervals.icu">Intervals.icu 帳號</a>和能使用連接器的 AI 帳號。可以到<a href="agents.html">支援的 Agent</a>查看你的帳號能使用哪些功能。</p>
             </details>
             <details>
               <summary>這個要錢嗎？</summary>
-              <p>教練目前免費，沒有付費方案。Intervals.icu 可免費註冊，Claude 也可用免費方案開始；AI 平台本身的使用額度與訂閱費另計。</p>
+              <p>教練目前免費，Intervals.icu 也能免費註冊。AI 平台本身的使用額度與訂閱費依你的方案而定。</p>
             </details>
             <details>
               <summary>一定要用特定的手錶嗎？</summary>

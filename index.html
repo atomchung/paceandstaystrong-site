@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/">
   <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/">
   <link rel="icon" href="assets/cast/icon.png" type="image/png">
-  <link rel="stylesheet" href="assets/styles.css?v=track-and-watch">
+  <link rel="stylesheet" href="assets/styles.css?v=agent-guide">
   <script src="assets/media.js?v=big-eye-2" defer></script>
   <script src="assets/onboarding.js?v=quick-connect" defer></script>
   <script type="application/ld+json">
@@ -48,7 +48,7 @@
           "name": "What do I need to start?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "To connect your own training you need an Intervals.icu account and an AI account with connector access. Start with Claude; its free plan allows one custom connector and covers the whole flow. ChatGPT works too, with limits worth reading first — see Get started."
+            "text": "You need an Intervals.icu account and an AI account with connector access. Check Supported agents for the options on your plan."
           }
         },
         {
@@ -56,7 +56,7 @@
           "name": "Does this cost anything?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The coach is currently free, with no paid tier. Intervals.icu offers free accounts, and you can start on Claude’s free plan. Your AI platform’s usage limits and subscription fees still apply."
+            "text": "The coach is currently free, and Intervals.icu offers free accounts. Your AI platform’s usage limits and subscription fees still apply."
           }
         },
         {
@@ -138,8 +138,7 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <h1 id="hero-title">Run &amp; lift.<br><em>One plan.</em></h1>
-          <p class="lede">Plan your runs and strength sessions together in your AI agent. Your plan adapts as you train.</p>
-          <p class="agent-list"><span>Claude</span> · <span>ChatGPT</span> · <span>Gemini</span> · <span>Grok Bot</span> · <span>Muse (experimental)</span></p>
+          <p class="lede">Leg day yesterday. How hard should you run today? Plan your next session in your AI agent using your training log.</p>
           <div class="actions"><a class="button" href="#setup">Connect the coach</a></div>
         </div>
       </div>
@@ -194,6 +193,7 @@
             <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
             <button type="button" class="copy-button" data-copy="connection-url" aria-label="Copy connection address" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span>
           </div>
+          <a class="agent-guide-link" id="other-agents" href="agents.html">Supported agents <span aria-hidden="true">→</span></a>
           <details class="setup-guide">
             <summary>Set up the coach in six steps</summary>
             <div class="setup-content">
@@ -212,36 +212,20 @@
                   <p>In the same Garmin section, tick Upload planned workouts and leave the type as All workout types. Intervals.icu then uploads the next week of workouts on its calendar to Garmin Connect, and they appear on your watch once it syncs with Garmin Connect.</p>
                 </li>
                 <li class="step" id="client-options"><strong>Connect your AI agent to the coach.</strong>
-                  <p>Claude’s free plan allows one custom connector, which is all this needs. Open <a href="https://claude.ai/customize/connectors">Claude’s connector settings</a> (currently Plugins in the sidebar) and choose Add → Add custom connector. Name it Long Run Hybrid Coach, paste the <a href="#connection-url">server URL above</a> into MCP server URL, and choose Continue.</p>
-                  <p>Claude then shows the connection settings it detected: under Authentication choose Sign in now, under OAuth client choose Register automatically, leave Request headers empty, and choose Add.</p>
-                  <details class="setup-detail"><summary>Is there anything else to fill in?</summary><p>No. There is no API key and no OAuth credential to enter — the address is the whole of it. Do not choose Use Claude’s published identity under OAuth client: this coach currently accepts only Register automatically. On a team account, an administrator may have to enable custom connectors before the option appears.</p></details>
-                  <details class="setup-detail" id="other-agents"><summary>I use Gemini, Grok Bot or Muse</summary>
-                    <p><strong>Gemini.</strong> Add the MCP server URL as a custom app in Connected Apps on the web. Google currently offers this in English to adults in the US using a personal account with History on. <a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini setup guide</a>.</p>
-                    <p><strong>Grok Bot.</strong> Add the URL as a custom MCP server and sign in to Intervals.icu. We’ve verified that Grok Bot can read the coach’s plan state and check permissions. <a href="https://docs.x.ai/grok-bot/computer-and-apps">Grok Bot connection guide</a>.</p>
-                    <p><strong>Muse (experimental).</strong> Ask Muse to create a custom connector using the MCP server URL above. Connecting an Intervals.icu account and reading its training log through Muse still need testing. <a href="https://www.meta.com/en-gb/help/superintelligence/1687253048996149/">Muse connector guide</a>.</p>
-                  </details>
-                  <details class="setup-detail"><summary>I use ChatGPT</summary>
-                    <p>ChatGPT’s plugin directory has a Plugin version of this coach, with no address to paste. Do steps 1 to 3 first, so your watch’s training reaches Intervals.icu.</p>
-                    <ol>
-                      <li>Open <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Long Run Hybrid Coach’s install page</a> and choose Install plugin. If you are not signed in to ChatGPT, it asks you to sign in first.</li>
-                      <li>When it connects, sign in to your own Intervals.icu account and approve the activity-reading, calendar-management and sport-settings permissions.</li>
-                      <li>In a ChatGPT conversation, send the message in step 6.</li>
-                    </ol>
-                    <p>The Plugin version reads only your completed training from Intervals.icu, not the recovery data held there. Its plan is separate from the full version’s — the one you add with the MCP server URL above — and nothing is shared between the two.</p>
-                    <p>To use the full version in ChatGPT, a personal plan can add it too: on ChatGPT Pro, Plugins → “+” → paste the same server URL and choose OAuth. From there it reads your training and works through a plan with you, preview included. Saving that plan, recording what you trained and sending workouts is the half that can fall short — OpenAI currently lists full MCP write as a beta on Business, Enterprise and Edu, and <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">its setup page</a> is where that answer is kept up to date. For the whole flow today, start with Claude.</p></details>
+                  <p>Add the <a href="#connection-url">MCP server URL</a> to your agent as a remote connector. For the menus and permissions in your agent, see <a href="agents.html">Supported agents</a>.</p>
                 </li>
                 <li class="step" id="authorize"><strong>Sign in to Intervals.icu and approve four permissions.</strong>
-                  <p>Claude takes you to Intervals.icu to sign in; if it does not, choose Connect beside the connector. Sign in with the account from step 1, and the page lists the four permissions Long Run Hybrid Coach asks for: activities, wellness (sleep, weight, resting HR and so on), calendar (planned workouts), and athlete settings. All four arrive already selected; choose Authorize. <a href="#permissions">What the four permissions cover</a>. If you unticked one, reconnect and grant it.</p>
+                  <p>Open the connector to sign in to Intervals.icu. Sign in with the account from step 1, and the page lists the four permissions Long Run Hybrid Coach asks for: activities, wellness (sleep, weight, resting HR and so on), calendar (planned workouts), and athlete settings. All four arrive already selected; choose Authorize. <a href="#permissions">What the four permissions cover</a>. If you unticked one, reconnect and grant it.</p>
                 </li>
                 <li class="step" id="first-message"><strong>Go back to the conversation and send your first message.</strong>
-                  <p>Start a conversation with the coach enabled. In Claude, choose “+” beside the message box → Plugins → Long Run Hybrid Coach. Then send this message.</p>
+                  <p>Start a conversation with Long Run Hybrid Coach enabled and send this message.</p>
                   <div class="first-message"><p id="first-prompt">Read my recent training and put together a running and strength plan for me.</p><button type="button" class="copy-button" data-copy="first-prompt" aria-label="Copy first message" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span></div>
                 </li>
               </ol>
               <p class="setup-success"><strong>How do I know it worked?</strong> The coach should report the training it could read, or clearly say the account has no data yet. If you only get general advice, ask it to check whether it used the connector.</p>
               <p class="setup-success"><strong>How do workouts reach my watch?</strong> The coach first shows you a plan preview and saves it only once you confirm. Any workout bound for your Intervals.icu calendar is shown in full first and written only after you agree; the setting from step 3 then uploads it to Garmin Connect, and it appears when your watch syncs. The coach can check that Intervals.icu received it; whether the watch has it, only the watch can show.</p>
               <details class="setup-detail empty-account" id="empty-account"><summary>Can I start with a new or empty Intervals.icu account?</summary><p>Yes. Tell the coach how you have been training, how much time you have and what you want to achieve. You do not need to fill in your history first.</p><p>Later, connect your device in Intervals.icu as in <a href="#connect-device">step 2</a>. How much history imports depends on the source. Once activities appear in Intervals.icu, ask the coach to read them again.</p></details>
-              <p class="fine">Stuck? <a href="support.html#connection-help">Try the connection checklist</a>. For current menus and plan availability, see <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude</a> and <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">ChatGPT</a>. Intervals.icu and Claude screen names checked 1 December 2026.</p>
+              <p class="fine">Stuck? <a href="support.html#connection-help">Try the connection checklist</a>.</p>
             </div>
           </details>
         </div>
@@ -259,11 +243,11 @@
             </details>
             <details>
               <summary>What do I need to start?</summary>
-              <p>To connect your own training you need an <a href="https://intervals.icu">Intervals.icu account</a> and an AI account with connector access. Start with Claude; its free plan allows one custom connector and covers the whole flow. ChatGPT works too, with limits worth reading first — see <a href="#client-options">Get started</a>.</p>
+              <p>You need an <a href="https://intervals.icu">Intervals.icu account</a> and an AI account with connector access. Check <a href="agents.html">Supported agents</a> for the options on your plan.</p>
             </details>
             <details>
               <summary>Does this cost anything?</summary>
-              <p>The coach is currently free, with no paid tier. Intervals.icu offers free accounts, and you can start on Claude’s free plan. Your AI platform’s usage limits and subscription fees still apply.</p>
+              <p>The coach is currently free, and Intervals.icu offers free accounts. Your AI platform’s usage limits and subscription fees still apply.</p>
             </details>
             <details>
               <summary>Do I need a particular watch?</summary>

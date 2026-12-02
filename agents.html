@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supported agents — Long Run Hybrid Coach</title>
+  <meta name="description" content="Choose how to connect Long Run Hybrid Coach in your AI agent. Compare setup, account requirements and what each connection can do.">
+  <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html">
+  <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html">
+  <link rel="icon" href="assets/cast/icon.png" type="image/png">
+  <link rel="stylesheet" href="assets/styles.css?v=agent-guide">
+  <script src="assets/onboarding.js?v=quick-connect" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead watch-nav"><nav class="site-nav wrap" aria-label="Primary navigation">
+    <a class="brand" href="index.html" aria-label="Pace &amp; Stay Strong"><i class="brand-stripes" aria-hidden="true"></i><span>PACE <em>&amp;</em><br>STAY STRONG</span></a>
+    <div class="nav-links">
+      <a href="index.html#how-it-works">The coach</a>
+      <a href="index.html#what-you-connect">FAQ</a>
+    </div>
+    <div class="nav-tools"><a class="nav-lang" href="zh/agents.html" hreflang="zh-Hant" lang="zh-Hant">中文</a></div>
+  </nav></header>
+  <main id="main" class="wrap agent-page">
+    <h1>Supported agents</h1>
+    <p>Select your agent to see how to connect Long Run Hybrid Coach and what your account can do.</p>
+    <div class="connector-address">
+      <span>MCP server URL</span>
+      <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
+      <button type="button" class="copy-button" data-copy="connection-url" aria-label="Copy connection address" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+    <div class="agent-options">
+        <details class="agent-option" id="claude">
+          <summary><strong>Claude</strong><span>Plan your week and send approved workouts to Intervals.icu with a free account.</span></summary>
+          <div class="agent-instructions">
+            <ol>
+              <li>Open <a href="https://claude.ai/customize/connectors">Claude’s connector settings</a>. Choose <strong>Add → Add custom connector</strong>. Name it Long Run Hybrid Coach, paste the server URL above and choose Continue.</li>
+              <li>For Authentication, choose <strong>Sign in now</strong>. For OAuth client, choose <strong>Register automatically</strong>. Leave Request headers empty, then choose Add and authorize Intervals.icu. If sign-in doesn’t open, choose Connect beside the connector.</li>
+              <li>Start a chat. Select <strong>+ → Plugins → Long Run Hybrid Coach</strong> beside the message box.</li>
+            </ol>
+            <p>A free account allows one custom connector. Team accounts may need an administrator to enable it. <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude’s connector guide</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="chatgpt">
+          <summary><strong>ChatGPT</strong><span>Choose the directory Plugin or the full Coach. Each keeps its own plan.</span></summary>
+          <div class="agent-instructions">
+            <h3>Directory Plugin</h3>
+            <p>Open the <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Coach install page</a>, choose Install plugin, then sign in to Intervals.icu and approve activity, calendar and sport-settings access. Start a chat with the plugin enabled. This version reads completed workouts. Recovery data and PacePal Run pairing are available in the full Coach.</p>
+            <h3>Full Coach via MCP</h3>
+            <p>On the web, add the server URL in Plugins and choose OAuth. A Pro account can read training and preview a plan. Saving a plan or sending workouts needs write access, which OpenAI offers on eligible Business, Enterprise and Edu workspaces. <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">ChatGPT account and workspace requirements</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="gemini">
+          <summary><strong>Gemini</strong><span>Connect a custom app on the web with an eligible US personal account.</span></summary>
+          <div class="agent-instructions">
+            <p>In the Gemini web app, open Connected Apps and add the MCP server URL as a custom app. Google currently requires a personal account, age 18 or older, English as the interface language and History turned on. <a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini setup guide</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="grok">
+          <summary><strong>Grok Bot</strong><span>Reading the current plan and checking Intervals.icu permissions have been verified.</span></summary>
+          <div class="agent-instructions">
+            <p>Add the URL as a custom MCP server in Grok Bot, sign in to Intervals.icu and ask Grok to read your current plan. <a href="https://docs.x.ai/grok-bot/computer-and-apps">Grok Bot connection guide</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="muse">
+          <summary><strong>Muse</strong><span>Ask Muse to create a custom connector in chat.</span></summary>
+          <div class="agent-instructions">
+            <p>Give Muse the MCP server URL and ask it to create a connector for Long Run Hybrid Coach. We have yet to verify signing in to Intervals.icu and reading a training log through Muse. <a href="https://www.meta.com/en-gb/help/superintelligence/1687253048996149/">Muse connector guide</a></p>
+          </div>
+        </details>
+    </div>
+    <a class="story-link" href="index.html#first-message">Send your first coaching message <span aria-hidden="true">→</span></a>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div>Pace &amp; Stay Strong · Independent project</div>
+      <div><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="https://github.com/atomchung/long-run-hybrid-coach">Source</a> · <a href="zh/agents.html" hreflang="zh-Hant" lang="zh-Hant">中文</a></div>
+    </div>
+    <div class="wrap"><p class="fine"><strong>The hosted version is live.</strong> This is an early independent project. Availability may change, and what it can do depends on the AI product and plan you use.</p><p class="fine">Long Run Hybrid Coach is an independent project and is not affiliated with, endorsed by, or sponsored by Garmin, Intervals.icu, Apple, or any other device or platform provider. Garmin and Intervals.icu are trademarks of their respective owners.</p></div>
+  </footer>
+</body>
+</html>

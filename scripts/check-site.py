@@ -30,7 +30,7 @@ SITE = "https://paceandstaystrong.com/"
 # Registered with an app platform under review. These paths cannot move.
 LISTING_PATHS = ("index.html", "privacy.html", "terms.html", "support.html")
 
-MIRRORED = ("index.html", "start.html", "privacy.html", "terms.html", "support.html", "demo.html", "pacepal-run.html")
+MIRRORED = ("index.html", "start.html", "privacy.html", "terms.html", "support.html", "demo.html", "pacepal-run.html", "agents.html")
 
 # Published demo URLs remain as redirects to the connected product.
 DEMO_PAGES = ("demo.html", "zh/demo.html")

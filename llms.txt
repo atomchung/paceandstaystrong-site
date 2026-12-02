@@ -51,6 +51,7 @@ An assistant cannot create these accounts or link a watch on someone's behalf. A
 ## Pages
 
 - [Home and setup](https://paceandstaystrong.com/): what the coach does, the six setup steps from no account to a first plan, the demo film and FAQ
+- [Supported agents](https://paceandstaystrong.com/agents.html) · [支援的 Agent](https://paceandstaystrong.com/zh/agents.html): connection routes, account requirements and verified capabilities by platform.
 - [PacePal Run](https://paceandstaystrong.com/pacepal-run.html) · [繁體中文](https://paceandstaystrong.com/zh/pacepal-run.html): Optional Garmin running data field. It works on its own and can be paired with the full Coach for a post-run recap.
 - [Support](https://paceandstaystrong.com/support.html): connection checklist, managing data in conversation, deletion by email
 - [Privacy Policy](https://paceandstaystrong.com/privacy.html): what is processed and stored, and for how long

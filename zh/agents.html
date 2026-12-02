@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>支援的 Agent — Long Run Hybrid Coach</title>
+  <meta name="description" content="選擇你使用的 AI Agent，查看 Long Run Hybrid Coach 的連接方式、帳號條件，以及能讀取或儲存哪些訓練資料。">
+  <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html">
+  <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html">
+  <link rel="icon" href="../assets/cast/icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/styles.css?v=agent-guide">
+  <script src="../assets/onboarding.js?v=quick-connect" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="masthead watch-nav"><nav class="site-nav wrap" aria-label="主要導覽">
+    <a class="brand" href="index.html" aria-label="Pace &amp; Stay Strong"><i class="brand-stripes" aria-hidden="true"></i><span>PACE <em>&amp;</em><br>STAY STRONG</span></a>
+    <div class="nav-links">
+      <a href="index.html#how-it-works">訓練流程</a>
+      <a href="index.html#what-you-connect">常見問題</a>
+    </div>
+    <div class="nav-tools"><a class="nav-lang" href="../agents.html" hreflang="en" lang="en">English</a></div>
+  </nav></header>
+  <main id="main" class="wrap agent-page">
+    <h1>支援的 Agent</h1>
+    <p>選擇你使用的 Agent，查看怎麼連接 Long Run Hybrid Coach，以及你的帳號能用哪些功能。</p>
+    <div class="connector-address">
+      <span>MCP 伺服器網址</span>
+      <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
+      <button type="button" class="copy-button" data-copy="connection-url" aria-label="複製連接網址" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+    <div class="agent-options">
+        <details class="agent-option" id="claude">
+          <summary><strong>Claude</strong><span>免費帳號可讀取訓練紀錄、安排一週課表，並將確認的訓練送到 Intervals.icu。</span></summary>
+          <div class="agent-instructions">
+            <ol>
+              <li>開啟 <a href="https://claude.ai/customize/connectors">Claude 連接器設定</a>，選 <strong>Add → Add custom connector</strong>。名稱填 Long Run Hybrid Coach，貼上本頁的伺服器網址，按 Continue。</li>
+              <li>Authentication 選 <strong>Sign in now</strong>，OAuth client 選 <strong>Register automatically</strong>，Request headers 留空。按 Add 後登入並授權 Intervals.icu。如果登入頁沒有跳出，在連接器旁按 Connect。</li>
+              <li>開啟對話，在輸入框旁選 <strong>＋ → Plugins → Long Run Hybrid Coach</strong>。</li>
+            </ol>
+            <p>免費帳號可加入一個自訂連接器。團隊帳號可能需要管理員先開放這項功能。<a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude 連接器說明</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="chatgpt">
+          <summary><strong>ChatGPT</strong><span>可從目錄安裝 Plugin，或用 MCP 連接完整版。兩者各自保存課表。</span></summary>
+          <div class="agent-instructions">
+            <h3>目錄 Plugin</h3>
+            <p>開啟<a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">教練的安裝頁</a>，選「安裝外掛程式」，登入 Intervals.icu 並同意活動、日曆與運動設定三項權限。開啟對話、啟用外掛，就能讀取已完成的訓練。恢復資料和 PacePal Run 配對由完整版提供。</p>
+            <h3>透過 MCP 連接完整版</h3>
+            <p>在網頁版外掛程式設定中新增伺服器網址，驗證方式選 OAuth。Pro 帳號可以讀取訓練、預覽課表。儲存計畫或傳送課表需要寫入權限，OpenAI 目前開放給符合條件的 Business、Enterprise 與 Edu 工作區。<a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">ChatGPT 帳號與工作區條件</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="gemini">
+          <summary><strong>Gemini</strong><span>符合資格的美國個人帳號可在網頁版加入自訂應用程式。</span></summary>
+          <div class="agent-instructions">
+            <p>在 Gemini 網頁版打開 Connected Apps，新增自訂應用程式並貼上 MCP 伺服器網址。Google 目前要求使用者年滿 18 歲，使用個人帳號及英文介面，並已開啟記錄。<a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini 設定說明</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="grok">
+          <summary><strong>Grok Bot</strong><span>已驗證可讀取目前的計畫，並查看 Intervals.icu 的授權範圍。</span></summary>
+          <div class="agent-instructions">
+            <p>在 Grok Bot 新增自訂 MCP 伺服器，貼上網址並登入 Intervals.icu。你可以先請它讀取目前的訓練計畫。<a href="https://docs.x.ai/grok-bot/computer-and-apps">Grok Bot 連接說明</a></p>
+          </div>
+        </details>
+        <details class="agent-option" id="muse">
+          <summary><strong>Muse</strong><span>直接在對話裡請 Muse 建立自訂連接器。</span></summary>
+          <div class="agent-instructions">
+            <p>把 MCP 伺服器網址貼給 Muse，請它為 Long Run Hybrid Coach 建立連接器。透過 Muse 登入 Intervals.icu 並讀取訓練紀錄的流程仍待實測。<a href="https://www.meta.com/en-gb/help/superintelligence/1687253048996149/">Muse 連接器說明</a></p>
+          </div>
+        </details>
+    </div>
+    <a class="story-link" href="index.html#first-message">連接後，送出第一句訓練對話 <span aria-hidden="true">→</span></a>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div>Pace &amp; Stay Strong · 獨立專案</div>
+      <div><a href="support.html">支援</a> · <a href="privacy.html">隱私權</a> · <a href="terms.html">條款</a> · <a href="https://github.com/atomchung/long-run-hybrid-coach">原始碼</a> · <a href="../agents.html" hreflang="en" lang="en">English</a></div>
+    </div>
+    <div class="wrap"><p class="fine"><strong>託管版本已經在線上。</strong>這是獨立開發的早期專案，服務可能會變，能做到什麼也取決於你用的 AI 產品和方案。</p><p class="fine">Long Run Hybrid Coach 是獨立專案，與 Garmin、Intervals.icu、Apple 或其他裝置／平台供應商沒有隸屬、背書或贊助關係。Garmin 與 Intervals.icu 是其各自所有者的商標。</p></div>
+  </footer>
+</body>
+</html>
