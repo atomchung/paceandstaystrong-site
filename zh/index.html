@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Long Run Hybrid Coach — 跑步與重訓，練得久一點</title>
+  <title>Pace &amp; Stay Strong — 跑步與重訓，練得久一點</title>
   <meta name="description" content="跑步和重訓排在同一份計畫裡，教練看你實際完成的訓練，練完再一起調整。透過 Claude 或 ChatGPT 連接自己的訓練資料。">
-  <meta property="og:title" content="Long Run Hybrid Coach — 跑步＋重訓的自適應 AI 教練">
+  <meta property="og:title" content="Pace &amp; Stay Strong — 跑步＋重訓的自適應 AI 教練">
   <meta property="og:description" content="跑步和重訓排在同一份計畫裡，教練看你實際完成的訓練，練完再一起調整。透過 Claude 或 ChatGPT 連接自己的訓練資料。">
   <meta property="og:url" content="https://paceandstaystrong.com/zh/">
   <meta property="og:image" content="https://paceandstaystrong.com/assets/cast/social.jpg">
@@ -13,9 +13,9 @@
   <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/">
   <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/">
   <link rel="icon" href="../assets/cast/icon.png" type="image/png">
-  <link rel="stylesheet" href="../assets/styles.css?v=film-cover">
+  <link rel="stylesheet" href="../assets/styles.css?v=track-full">
   <script src="../assets/media.js?v=big-eye-2" defer></script>
-  <script src="../assets/onboarding.js" defer></script>
+  <script src="../assets/onboarding.js?v=guide" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,14 +35,6 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "重訓課表會保留哪些內容？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "計畫可保留動作、組數、次數與重量，之後可在對話裡請教練讀回。Intervals.icu 收到的是課表名稱；不要把日曆或手錶畫面當成完整重訓內容。"
-          }
-        },
         {
           "@type": "Question",
           "name": "這是一個要安裝的 app 嗎？",
@@ -77,18 +69,10 @@
         },
         {
           "@type": "Question",
-          "name": "我可以自己架，不用託管版本嗎？",
+          "name": "重訓課表會保留哪些內容？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。自架跑的是完全一樣的產品，用你自己的 Intervals.icu OAuth 憑證和儲存空間。多數人直接用開始使用裡的託管網址就好。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "為什麼 Intervals.icu 四個權限都要給？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "四項權限分別用來讀取已完成活動、讀取健康與恢復資料、讀寫訓練日曆，以及讀寫運動員設定。設定寫入只用於你已確認的課表交付：缺少門檻配速時補上，已設定的值不會覆寫。日曆課表仍須你確認後才會寫入。關掉其中一項時，重新連接並補齊即可。"
+            "text": "計畫可保留動作、組數、次數與重量，之後可在對話裡請教練讀回。Intervals.icu 收到的是課表名稱；不要把日曆或手錶畫面當成完整重訓內容。"
           }
         },
         {
@@ -109,10 +93,26 @@
         },
         {
           "@type": "Question",
+          "name": "為什麼 Intervals.icu 四個權限都要給？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "四項權限分別用來讀取已完成活動、讀取健康與恢復資料、讀寫訓練日曆，以及讀寫運動員設定。設定寫入只用於你已確認的課表交付：缺少門檻配速時補上，已設定的值不會覆寫。日曆課表仍須你確認後才會寫入。關掉其中一項時，重新連接並補齊即可。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "要怎麼撤銷授權或刪掉我的資料？",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "要停掉存取：到你的 Intervals.icu 設定裡移除這個應用程式，之後的讀寫就停了。Intervals.icu 的授權是給整個應用程式、不是給單一個 AI，所以移除它會一次斷掉你連過的每一個 AI。 連資料也想刪掉：刪除要用 email 提出，步驟在支援頁。你跟教練說要刪除全部資料，它會把那一頁給你；在你寄信之前，沒有提交，也沒有移除任何東西。先撤銷授權或先寄信都可以，athlete id 一樣找得到帳號。 不管哪一種，已經寫進 Intervals.icu 日曆的課表都還是你的，要留要刪都可以。更多細節在支援頁。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我可以自己架，不用託管版本嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。自架跑的是完全一樣的產品，用你自己的 Intervals.icu OAuth 憑證和儲存空間。多數人直接用開始使用裡的託管網址就好。"
           }
         }
       ]
@@ -123,24 +123,22 @@
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
-  <header class="masthead"><nav class="site-nav wrap" aria-label="主要導覽">
+  <header class="masthead cover-nav"><nav class="site-nav wrap" aria-label="主要導覽">
     <a class="brand" href="index.html" aria-label="Pace &amp; Stay Strong"><i class="brand-stripes" aria-hidden="true"></i><span>PACE <em>&amp;</em><br>STAY STRONG</span></a>
     <div class="nav-links">
-      <a href="#how-it-works">教練怎麼運作</a>
-      <a href="#films">Demo 影片</a>
+      <a href="#how-it-works">訓練流程</a>
+      <a href="#films" data-play-feature>影片</a>
       <a href="#what-you-connect">常見問題</a>
     </div>
-    <div class="nav-tools"><a class="nav-lang" href="../index.html" hreflang="en" lang="en">English</a><a class="nav-cta" href="#setup">開始使用</a></div>
+    <div class="nav-tools"><a class="nav-lang" href="../index.html" hreflang="en" lang="en">English</a></div>
   </nav></header>
   <main id="main" class="homepage">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <span class="eyebrow">Long Run Hybrid Coach</span>
           <h1 id="hero-title">跑步＋重訓<br><em>同一份計畫。</em></h1>
-          <p class="lede">讓 AI 教練依照你實際完成的訓練，把跑步和重訓排進同一週。少練一天或多跑一趟，都能接著調整。</p>
-          <div class="actions"><a class="button" href="#setup">連接教練</a><a class="play-link" href="#films" data-play-feature><span class="play-icon" aria-hidden="true"></span>看 Demo 影片</a></div>
-          <p class="platforms">Claude <span> / </span> ChatGPT <span> / </span> Intervals.icu</p>
+          <p class="lede">在 Claude 或 ChatGPT 裡，把跑步和重訓排進同一週。少練一天，就照你實際完成的進度調整。</p>
+          <div class="actions"><a class="button" href="#setup">連接教練</a></div>
         </div>
       </div>
     </section>
@@ -175,58 +173,61 @@
 
     <section class="wrap" id="setup" aria-labelledby="setup-title">
       <div class="setup-layout">
+        <img class="journal-scene" src="../assets/scenes/training-journal.webp?v=trackside" width="1024" height="683" loading="lazy" alt="">
         <div class="setup-intro">
-        <span class="eyebrow">第一次用</span>
-        <h2 id="setup-title">連上你的第一份課表。</h2>
-        <p class="section-copy">第一次設定建議用電腦瀏覽器。如果你的 Intervals.icu 帳號已經在接收手錶的紀錄，從<a href="#client-options">第四步</a>開始。</p>
-        <p class="fine">Intervals.icu 依瀏覽器語言顯示介面，中文介面是簡體字；右上角的地球圖示可以換成 English。下面寫英文介面的名稱，括號裡是中文介面對應的字。</p>
-          <div class="journal-scene" aria-hidden="true"></div>
-        </div>
-        <div class="setup-content">
-        <ol class="steps setup-steps" role="list">
-          <li class="step" id="intervals-account"><strong>建立 Intervals.icu 帳號。</strong>
-            <p>開啟 <a href="https://intervals.icu/signup">Intervals.icu 註冊頁</a>（登入頁的 Create a free account 也會到這裡），填完必填欄位後按 Sign up（註冊）。免費帳號就夠用。</p>
-            <p>FTP 是自行車的功率值，只跑步可以不改。Max heart rate 選 Estimate it for me 會用出生年份估算，知道自己的數字就選 I know mine。註冊後 Intervals.icu 會寄確認信到你的 email。</p>
-          </li>
-          <li class="step" id="connect-device"><strong>在 Intervals.icu 連接 Garmin，讓訓練紀錄進來。</strong>
-            <p>到 <a href="https://intervals.icu/settings/connections">Settings（設置）→ Connections（連接）</a>，點 Garmin Connect 的方塊，登入你的 Garmin 帳號並同意。註冊完 Intervals.icu 如果直接請你連結帳號，在那裡連也一樣。</p>
-            <p>連上後確認 Download activities（下載活動）和 Download wellness data（下載健康數據）有勾。要補過去的紀錄，按 Download Old Data（下載舊數據）選起始日期：Garmin 只給最近一年，而且只能要一次，日期請一次選對。</p>
-            <details class="setup-detail"><summary>我用的不是 Garmin</summary><p>同一頁也有 COROS、Polar、Suunto、Wahoo、Amazfit、Huawei Health、Strava 等方塊，連你用的那一個。沒有手錶或想先跳過也可以：教練能從你在對話裡說的訓練開始，也能匯入 CSV、Apple Health 匯出檔或 .fit 檔。</p></details>
-          </li>
-          <li class="step" id="send-to-watch"><strong>讓課表能送到 Garmin 手錶。</strong>
-            <p>在同一個 Garmin 區塊勾選 Upload planned workouts（上傳計劃中的訓練課程），類型保留 All workout types（全部訓練課程類型）。Intervals.icu 會把日曆上接下來一週的課上傳到 Garmin Connect，手錶和 Garmin Connect 同步後，課就會出現在手錶上。</p>
-          </li>
-          <li class="step" id="client-options"><strong>在 Claude 加入 Long Run Hybrid Coach。</strong>
-            <p>Claude 免費方案可以加一個自訂連接器，這樣就夠了。開啟 <a href="https://claude.ai/customize/connectors">Claude 的連接器設定</a>（目前在左側欄的 Plugins），按 Add → Add custom connector。Name 填 Long Run Hybrid Coach，MCP server URL 貼上這一串，按 Continue。</p>
-            <div class="connector-address">
-              <span>連接網址</span>
-              <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
-              <button type="button" class="copy-button" data-copy="connection-url" aria-label="複製連接網址" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span>
-            </div>
-            <p>接著 Claude 會列出它偵測到的連線設定：Authentication 選 Sign in now，OAuth client 選 Register automatically，Request headers 留空，按 Add。</p>
-            <details class="setup-detail"><summary>還要填別的嗎？</summary><p>不用。沒有 API key，也不需要填 OAuth 憑證，就只有這串網址。OAuth client 不要選 Use Claude’s published identity：這個教練目前只接受 Register automatically。團隊帳號可能要管理員先開放自訂連接器，選項才會出現。</p></details>
-            <details class="setup-detail"><summary>我用 ChatGPT</summary>
-              <p>ChatGPT 的外掛程式目錄上有這個教練的 Plugin 版，不用貼網址。先完成第一到第三步，讓手錶的訓練紀錄同步進 Intervals.icu。</p>
-              <ol>
-                <li>開啟 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Long Run Hybrid Coach 的安裝頁</a>，按「安裝外掛程式」。還沒登入 ChatGPT 的話，會先請你登入。</li>
-                <li>連接時登入你自己的 Intervals.icu 帳號，同意活動讀取、日曆管理與運動設定三項權限。</li>
-                <li>在 ChatGPT 的對話裡，送出第六步的那句話。</li>
+          <h2 id="setup-title">連接你的訓練教練</h2>
+          <p class="section-copy">Long Run Hybrid Coach 是 Pace &amp; Stay Strong 的跑步與重訓教練。用電腦連上 Intervals.icu，就能在對話裡和教練排第一週的課表。</p>
+          <details class="setup-guide">
+            <summary>連接教練的六個步驟</summary>
+            <div class="setup-content">
+              <p class="section-copy">如果你的 Intervals.icu 帳號已經在接收手錶的紀錄，從<a href="#client-options">第四步</a>開始。</p>
+              <p class="fine">Intervals.icu 依瀏覽器語言顯示介面，中文介面是簡體字；右上角的地球圖示可以換成 English。下面寫英文介面的名稱，括號裡是中文介面對應的字。</p>
+              <ol class="steps setup-steps" role="list">
+                <li class="step" id="intervals-account"><strong>建立 Intervals.icu 帳號。</strong>
+                  <p>開啟 <a href="https://intervals.icu/signup">Intervals.icu 註冊頁</a>（登入頁的 Create a free account 也會到這裡），填完必填欄位後按 Sign up（註冊）。免費帳號就夠用。</p>
+                  <p>FTP 是自行車的功率值，只跑步可以不改。Max heart rate 選 Estimate it for me 會用出生年份估算，知道自己的數字就選 I know mine。註冊後 Intervals.icu 會寄確認信到你的 email。</p>
+                </li>
+                <li class="step" id="connect-device"><strong>在 Intervals.icu 連接 Garmin，讓訓練紀錄進來。</strong>
+                  <p>到 <a href="https://intervals.icu/settings/connections">Settings（設置）→ Connections（連接）</a>，點 Garmin Connect 的方塊，登入你的 Garmin 帳號並同意。註冊完 Intervals.icu 如果直接請你連結帳號，在那裡連也一樣。</p>
+                  <p>連上後確認 Download activities（下載活動）和 Download wellness data（下載健康數據）有勾。要補過去的紀錄，按 Download Old Data（下載舊數據）選起始日期：Garmin 只給最近一年，而且只能要一次，日期請一次選對。</p>
+                  <details class="setup-detail"><summary>我用的不是 Garmin</summary><p>同一頁也有 COROS、Polar、Suunto、Wahoo、Amazfit、Huawei Health、Strava 等方塊，連你用的那一個。沒有手錶或想先跳過也可以：教練能從你在對話裡說的訓練開始，也能匯入 CSV、Apple Health 匯出檔或 .fit 檔。</p></details>
+                </li>
+                <li class="step" id="send-to-watch"><strong>讓課表能送到 Garmin 手錶。</strong>
+                  <p>在同一個 Garmin 區塊勾選 Upload planned workouts（上傳計劃中的訓練課程），類型保留 All workout types（全部訓練課程類型）。Intervals.icu 會把日曆上接下來一週的課上傳到 Garmin Connect，手錶和 Garmin Connect 同步後，課就會出現在手錶上。</p>
+                </li>
+                <li class="step" id="client-options"><strong>在 Claude 加入 Long Run Hybrid Coach。</strong>
+                  <p>Claude 免費方案可以加一個自訂連接器，這樣就夠了。開啟 <a href="https://claude.ai/customize/connectors">Claude 的連接器設定</a>（目前在左側欄的 Plugins），按 Add → Add custom connector。Name 填 Long Run Hybrid Coach，MCP server URL 貼上這一串，按 Continue。</p>
+                  <div class="connector-address">
+                    <span>連接網址</span>
+                    <code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
+                    <button type="button" class="copy-button" data-copy="connection-url" aria-label="複製連接網址" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span>
+                  </div>
+                  <p>接著 Claude 會列出它偵測到的連線設定：Authentication 選 Sign in now，OAuth client 選 Register automatically，Request headers 留空，按 Add。</p>
+                  <details class="setup-detail"><summary>還要填別的嗎？</summary><p>不用。沒有 API key，也不需要填 OAuth 憑證，就只有這串網址。OAuth client 不要選 Use Claude’s published identity：這個教練目前只接受 Register automatically。團隊帳號可能要管理員先開放自訂連接器，選項才會出現。</p></details>
+                  <details class="setup-detail"><summary>我用 ChatGPT</summary>
+                    <p>ChatGPT 的外掛程式目錄上有這個教練的 Plugin 版，不用貼網址。先完成第一到第三步，讓手錶的訓練紀錄同步進 Intervals.icu。</p>
+                    <ol>
+                      <li>開啟 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Long Run Hybrid Coach 的安裝頁</a>，按「安裝外掛程式」。還沒登入 ChatGPT 的話，會先請你登入。</li>
+                      <li>連接時登入你自己的 Intervals.icu 帳號，同意活動讀取、日曆管理與運動設定三項權限。</li>
+                      <li>在 ChatGPT 的對話裡，送出第六步的那句話。</li>
+                    </ol>
+                    <p>Plugin 版從 Intervals.icu 只讀你完成的訓練，不讀那裡的恢復資料。它的計畫和完整版（用第四步的連接網址加入的那個）各自獨立，不互通。</p>
+                    <p>要在 ChatGPT 用完整版，個人方案也可以加：ChatGPT Pro 進「外掛程式」→「＋」→ 貼上同一串伺服器網址，驗證選 OAuth。加好之後它會讀你的訓練，跟你把計畫討論到完整預覽。可能卡住的是寫入那一半——儲存計畫、記錄你練了什麼、傳送課表：OpenAI 目前把完整 MCP 寫入列為 Business、Enterprise、Edu 的 beta，<a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">官方設定說明</a>也是這個答案會更新的地方。想一次跑完整個流程，目前請用 Claude。</p></details>
+                </li>
+                <li class="step" id="authorize"><strong>登入 Intervals.icu，同意四項權限。</strong>
+                  <p>Claude 會帶你到 Intervals.icu 登入；沒有自動跳出的話，在連接器旁按 Connect。用第一步的帳號登入後，畫面會列出 Long Run Hybrid Coach 要求的四項權限：活動、健康數據（睡眠、體重、靜息心率等）、日曆（計劃中的訓練）、運動員設定。四項預設已經勾好，按 Authorize（授權）。<a href="#permissions">四項權限各自涵蓋什麼</a>。若取消掉其中一項，重新連接補上即可。</p>
+                </li>
+                <li class="step" id="first-message"><strong>回到對話，送出第一句。</strong>
+                  <p>開一個新對話，按輸入框旁的「＋」→ Plugins，打開 Long Run Hybrid Coach，然後送出這句：</p>
+                  <div class="first-message"><p id="first-prompt">先讀我最近的訓練，幫我排一份跑步和重訓課表。</p><button type="button" class="copy-button" data-copy="first-prompt" aria-label="複製第一句對話" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span></div>
+                </li>
               </ol>
-              <p>Plugin 版從 Intervals.icu 只讀你完成的訓練，不讀那裡的恢復資料。它的計畫和完整版（用第四步的連接網址加入的那個）各自獨立，不互通。</p>
-              <p>要在 ChatGPT 用完整版，個人方案也可以加：ChatGPT Pro 進「外掛程式」→「＋」→ 貼上同一串伺服器網址，驗證選 OAuth。加好之後它會讀你的訓練，跟你把計畫討論到完整預覽。可能卡住的是寫入那一半——儲存計畫、記錄你練了什麼、傳送課表：OpenAI 目前把完整 MCP 寫入列為 Business、Enterprise、Edu 的 beta，<a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">官方設定說明</a>也是這個答案會更新的地方。想一次跑完整個流程，目前請用 Claude。</p></details>
-          </li>
-          <li class="step" id="authorize"><strong>登入 Intervals.icu，同意四項權限。</strong>
-            <p>Claude 會帶你到 Intervals.icu 登入；沒有自動跳出的話，在連接器旁按 Connect。用第一步的帳號登入後，畫面會列出 Long Run Hybrid Coach 要求的四項權限：活動、健康數據（睡眠、體重、靜息心率等）、日曆（計劃中的訓練）、運動員設定。四項預設已經勾好，按 Authorize（授權）。<a href="#permissions">四項權限各自涵蓋什麼</a>。若取消掉其中一項，重新連接補上即可。</p>
-          </li>
-          <li class="step" id="first-message"><strong>回到對話，送出第一句。</strong>
-            <p>開一個新對話，按輸入框旁的「＋」→ Plugins，打開 Long Run Hybrid Coach，然後送出這句：</p>
-            <div class="first-message"><p id="first-prompt">先讀我最近的訓練，幫我排一份跑步和重訓課表。</p><button type="button" class="copy-button" data-copy="first-prompt" aria-label="複製第一句對話" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span></div>
-          </li>
-        </ol>
-        <p class="setup-success"><strong>怎麼知道有連上？</strong>教練應該會回報它讀到的訓練紀錄，或明確說帳號目前還沒有資料。如果只得到一般建議，請它確認有沒有用到連接器。</p>
-        <p class="setup-success"><strong>課表怎麼到手錶？</strong>教練先給你看計畫預覽，你確認後才儲存。要寫進 Intervals.icu 日曆的課，會先完整顯示給你看，你同意後才寫入；之後由第三步的設定上傳到 Garmin Connect，手錶同步後出現。教練能核對 Intervals.icu 有沒有收到，手錶有沒有拿到只有手錶上看得到。</p>
-        <details class="setup-detail empty-account" id="empty-account"><summary>Intervals.icu 是新帳號、沒有資料，也能用嗎？</summary><p>可以。先告訴教練你最近怎麼練、每週有多少時間和想達成什麼，不必先補齊歷史資料。</p><p>之後照<a href="#connect-device">第二步</a>在 Intervals.icu 連接裝置。歷史資料能補多少取決於來源；確認紀錄出現在 Intervals.icu 後，再請教練重新讀取。</p></details>
-        <p class="fine">設定有卡住？<a href="support.html#connection-help">先看連接問題排查</a>。平台入口與方案以官方說明為準：<a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude</a> · <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">ChatGPT</a>。Intervals.icu 與 Claude 的畫面名稱在 2026-12-01 核對。</p>
+              <p class="setup-success"><strong>怎麼知道有連上？</strong>教練應該會回報它讀到的訓練紀錄，或明確說帳號目前還沒有資料。如果只得到一般建議，請它確認有沒有用到連接器。</p>
+              <p class="setup-success"><strong>課表怎麼到手錶？</strong>教練先給你看計畫預覽，你確認後才儲存。要寫進 Intervals.icu 日曆的課，會先完整顯示給你看，你同意後才寫入；之後由第三步的設定上傳到 Garmin Connect，手錶同步後出現。教練能核對 Intervals.icu 有沒有收到，手錶有沒有拿到只有手錶上看得到。</p>
+              <details class="setup-detail empty-account" id="empty-account"><summary>Intervals.icu 是新帳號、沒有資料，也能用嗎？</summary><p>可以。先告訴教練你最近怎麼練、每週有多少時間和想達成什麼，不必先補齊歷史資料。</p><p>之後照<a href="#connect-device">第二步</a>在 Intervals.icu 連接裝置。歷史資料能補多少取決於來源；確認紀錄出現在 Intervals.icu 後，再請教練重新讀取。</p></details>
+              <p class="fine">設定有卡住？<a href="support.html#connection-help">先看連接問題排查</a>。平台入口與方案以官方說明為準：<a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude</a> · <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt">ChatGPT</a>。Intervals.icu 與 Claude 的畫面名稱在 2026-12-01 核對。</p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
@@ -234,65 +235,64 @@
     <section id="what-you-connect" aria-labelledby="connect-title">
       <div class="wrap faq-layout">
         <div class="faq-intro"><h2 id="connect-title">常見問題</h2></div>
-        <div class="faq-list">
-          <details><summary>重訓課表會保留哪些內容？</summary><p>計畫可保留動作、組數、次數與重量，之後可在對話裡請教練讀回。Intervals.icu 收到的是課表名稱；不要把日曆或手錶畫面當成完整重訓內容。</p></details>
-          <details>
-            <summary>這是一個要安裝的 app 嗎？</summary>
-            <p>不是。它跑在你和 Claude 或 ChatGPT 的對話裡：連接一次，之後用講的。沒有東西要下載，這裡也不用另外註冊帳號。你的計畫在教練那裡，課表會落到你的 Intervals.icu 日曆。</p>
-          </details>
-          <details>
-            <summary>開始之前需要準備什麼？</summary>
-            <p>要讓它讀你自己的訓練，你需要一個 <a href="https://intervals.icu">Intervals.icu 帳號</a>，以及支援連接器的 AI 帳號。第一次建議用 Claude；免費方案可加入一個自訂連接器，整套流程都能跑。ChatGPT 也可以，但有限制要先看過——見<a href="#client-options">開始使用</a>。</p>
-          </details>
-          <details>
-            <summary>這個要錢嗎？</summary>
-            <p>教練目前免費，沒有付費方案。Intervals.icu 可免費註冊，Claude 也可用免費方案開始；AI 平台本身的使用額度與訂閱費另計。</p>
-          </details>
-          <details>
-            <summary>一定要用特定的手錶嗎？</summary>
-            <p>不用，也可以沒有手錶。教練會使用 Intervals.icu 裡的紀錄，以及你在對話裡回報的訓練。</p>
-            <p>想跟著手錶練：先確認課表已寫入 Intervals.icu，再用你裝置本身的同步；Garmin 的設定是<a href="#send-to-watch">開始使用的第三步</a>。教練能核對 Intervals.icu 是否收到；手錶有沒有拿到，只有手錶上看得到。</p>
-          </details>
-          <details>
-            <summary>我可以自己架，不用託管版本嗎？</summary>
-            <p>可以。自架跑的是完全一樣的產品，用你自己的 Intervals.icu OAuth 憑證和儲存空間。多數人直接用<a href="#setup">開始使用</a>裡的託管網址就好。</p>
-          </details>
-          <details id="permissions">
-            <summary>為什麼 Intervals.icu 四個權限都要給？</summary>
-            <p>四項權限分別用來讀取已完成活動、讀取健康與恢復資料、讀寫訓練日曆，以及讀寫運動員設定。設定寫入只用於你已確認的課表交付：缺少門檻配速時補上，已設定的值不會覆寫。日曆課表仍須你確認後才會寫入。關掉其中一項時，重新連接並補齊即可。</p>
-          </details>
-          <details>
-            <summary>教練會不會沒經過我同意就寫課表？</summary>
-            <p>不會。每一堂課會先完整顯示給你看，寫進去的就是你確認的那一份。</p>
-          </details>
-          <details>
-            <summary>「交付成功」是什麼意思？</summary>
-            <p>交付成功代表 Intervals.icu 已存下這堂課、教練也讀回來核對過。不代表你的手錶已經拿到。</p>
-          </details>
-          <details>
-            <summary>要怎麼撤銷授權或刪掉我的資料？</summary>
-            <p><strong>要停掉存取：</strong>到你的 Intervals.icu 設定裡移除這個應用程式，之後的讀寫就停了。Intervals.icu 的授權是給整個應用程式、不是給單一個 AI，所以移除它會一次斷掉你連過的每一個 AI。</p>
-            <p><strong>連資料也想刪掉：</strong>刪除要用 email 提出，步驟在<a href="support.html#data-by-email">支援頁</a>。你跟教練說要刪除全部資料，它會把那一頁給你；在你寄信之前，沒有提交，也沒有移除任何東西。先撤銷授權或先寄信都可以，athlete id 一樣找得到帳號。</p>
-            <p>不管哪一種，已經寫進 Intervals.icu 日曆的課表都還是你的，要留要刪都可以。更多細節在<a href="support.html">支援頁</a>。</p>
+        <div class="faq-questions">
+          <div class="faq-list">
+            <details>
+              <summary>這是一個要安裝的 app 嗎？</summary>
+              <p>不是。它跑在你和 Claude 或 ChatGPT 的對話裡：連接一次，之後用講的。沒有東西要下載，這裡也不用另外註冊帳號。你的計畫在教練那裡，課表會落到你的 Intervals.icu 日曆。</p>
+            </details>
+            <details>
+              <summary>開始之前需要準備什麼？</summary>
+              <p>要讓它讀你自己的訓練，你需要一個 <a href="https://intervals.icu">Intervals.icu 帳號</a>，以及支援連接器的 AI 帳號。第一次建議用 Claude；免費方案可加入一個自訂連接器，整套流程都能跑。ChatGPT 也可以，但有限制要先看過——見<a href="#client-options">開始使用</a>。</p>
+            </details>
+            <details>
+              <summary>這個要錢嗎？</summary>
+              <p>教練目前免費，沒有付費方案。Intervals.icu 可免費註冊，Claude 也可用免費方案開始；AI 平台本身的使用額度與訂閱費另計。</p>
+            </details>
+            <details>
+              <summary>一定要用特定的手錶嗎？</summary>
+              <p>不用，也可以沒有手錶。教練會使用 Intervals.icu 裡的紀錄，以及你在對話裡回報的訓練。</p>
+              <p>想跟著手錶練：先確認課表已寫入 Intervals.icu，再用你裝置本身的同步；Garmin 的設定是<a href="#send-to-watch">開始使用的第三步</a>。教練能核對 Intervals.icu 是否收到；手錶有沒有拿到，只有手錶上看得到。</p>
+            </details>
+          </div>
+          <details class="faq-more">
+            <summary>更多問題（6）</summary>
+            <div class="faq-list">
+              <details><summary>重訓課表會保留哪些內容？</summary><p>計畫可保留動作、組數、次數與重量，之後可在對話裡請教練讀回。Intervals.icu 收到的是課表名稱；不要把日曆或手錶畫面當成完整重訓內容。</p></details>
+              <details>
+                <summary>教練會不會沒經過我同意就寫課表？</summary>
+                <p>不會。每一堂課會先完整顯示給你看，寫進去的就是你確認的那一份。</p>
+              </details>
+              <details>
+                <summary>「交付成功」是什麼意思？</summary>
+                <p>交付成功代表 Intervals.icu 已存下這堂課、教練也讀回來核對過。不代表你的手錶已經拿到。</p>
+              </details>
+              <details id="permissions">
+                <summary>為什麼 Intervals.icu 四個權限都要給？</summary>
+                <p>四項權限分別用來讀取已完成活動、讀取健康與恢復資料、讀寫訓練日曆，以及讀寫運動員設定。設定寫入只用於你已確認的課表交付：缺少門檻配速時補上，已設定的值不會覆寫。日曆課表仍須你確認後才會寫入。關掉其中一項時，重新連接並補齊即可。</p>
+              </details>
+              <details>
+                <summary>要怎麼撤銷授權或刪掉我的資料？</summary>
+                <p><strong>要停掉存取：</strong>到你的 Intervals.icu 設定裡移除這個應用程式，之後的讀寫就停了。Intervals.icu 的授權是給整個應用程式、不是給單一個 AI，所以移除它會一次斷掉你連過的每一個 AI。</p>
+                <p><strong>連資料也想刪掉：</strong>刪除要用 email 提出，步驟在<a href="support.html#data-by-email">支援頁</a>。你跟教練說要刪除全部資料，它會把那一頁給你；在你寄信之前，沒有提交，也沒有移除任何東西。先撤銷授權或先寄信都可以，athlete id 一樣找得到帳號。</p>
+                <p>不管哪一種，已經寫進 Intervals.icu 日曆的課表都還是你的，要留要刪都可以。更多細節在<a href="support.html">支援頁</a>。</p>
+              </details>
+              <details>
+                <summary>我可以自己架，不用託管版本嗎？</summary>
+                <p>可以。自架跑的是完全一樣的產品，用你自己的 Intervals.icu OAuth 憑證和儲存空間。多數人直接用<a href="#setup">開始使用</a>裡的託管網址就好。</p>
+              </details>
+            </div>
           </details>
         </div>
-        </div>
-    </section>
-
-
-    <section class="final-cta wrap" aria-labelledby="start-title">
-        <h2 id="start-title">準備好練下一堂了嗎？</h2>
-        <p class="section-copy">把教練連上、在 Intervals.icu 授權，然後聊聊你的訓練與目標。</p>
-        <a class="button" href="#setup">開始使用</a>
-        <p class="project-status"><strong>託管版本已經在線上。</strong>這是獨立開發的早期專案，服務可能會變，能做到什麼也取決於你用的 AI 產品和方案。</p>
+      </div>
     </section>
   </main>
   <footer>
     <div class="wrap footer-row">
-      <div>Long Run Hybrid Coach · 獨立專案</div>
+      <div>Pace &amp; Stay Strong · 獨立專案</div>
       <div><a href="support.html">支援</a> · <a href="privacy.html">隱私權</a> · <a href="terms.html">條款</a> · <a href="https://github.com/atomchung/long-run-hybrid-coach">原始碼</a> · <a href="../index.html" hreflang="en" lang="en">English</a></div>
     </div>
-    <div class="wrap"><p class="fine">Long Run Hybrid Coach 是獨立專案，與 Garmin、Intervals.icu、Apple 或其他裝置／平台供應商沒有隸屬、背書或贊助關係。Garmin 與 Intervals.icu 是其各自所有者的商標。</p></div>
+    <div class="wrap"><p class="fine"><strong>託管版本已經在線上。</strong>這是獨立開發的早期專案，服務可能會變，能做到什麼也取決於你用的 AI 產品和方案。</p><p class="fine">Long Run Hybrid Coach 是獨立專案，與 Garmin、Intervals.icu、Apple 或其他裝置／平台供應商沒有隸屬、背書或贊助關係。Garmin 與 Intervals.icu 是其各自所有者的商標。</p></div>
   </footer>
 </body>
 </html>

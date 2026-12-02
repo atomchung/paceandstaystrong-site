@@ -20,9 +20,21 @@ for (const button of document.querySelectorAll('[data-copy]')) {
   });
 }
 
-function revealLinkedDetails() {
-  const target = document.getElementById(location.hash.slice(1));
-  if (target instanceof HTMLDetailsElement) target.open = true;
+function revealLinkedDetails(hash) {
+  const target = document.getElementById(hash.slice(1));
+  if (!target) return;
+  if (target.id === 'setup') target.querySelector('.setup-guide').open = true;
+  for (let panel = target.closest('details'); panel; panel = panel.parentElement.closest('details')) {
+    panel.open = true;
+  }
 }
-window.addEventListener('hashchange', revealLinkedDetails);
-revealLinkedDetails();
+
+// Open the destination before native fragment scrolling, including repeat visits to the same link.
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && !event.defaultPrevented && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+    revealLinkedDetails(link.hash);
+  }
+});
+window.addEventListener('hashchange', () => revealLinkedDetails(location.hash));
+revealLinkedDetails(location.hash);
