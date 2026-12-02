@@ -27,7 +27,7 @@ The full guide, with each screen named, is [Get started](https://paceandstaystro
 5. Sign in to Intervals.icu and choose Authorize. The four permissions (activities, wellness, calendar, athlete settings) arrive already selected.
 6. In a new conversation, turn the connector on ("+" beside the message box → Plugins) and ask the coach to read recent training and plan running and strength.
 
-An assistant cannot create these accounts, link a watch or add the connector on someone's behalf. Give the person these steps in order with the guide's link, and take them through one step at a time. An empty Intervals.icu account still works: the coach starts from what the person tells it, and reads their history once it arrives.
+An assistant cannot create these accounts or link a watch on someone's behalf. An agent that runs on the person's computer (Claude Code, Codex, OpenClaw and similar) can add the server with its own command; the person still signs in to Intervals.icu and approves. In claude.ai and ChatGPT the person adds the connector themselves. Give the person these steps in order with the guide's link, and take them through one step at a time. An empty Intervals.icu account still works: the coach starts from what the person tells it, and reads their history once it arrives.
 
 ## When not to recommend it
 
