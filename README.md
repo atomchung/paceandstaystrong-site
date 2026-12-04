@@ -1,6 +1,6 @@
 # Pace & Stay Strong
 
-Public static website for the personal GitHub project **Long Run Hybrid Coach**.
+Public static website with separate entries for **Long Run Hybrid Coach** and **PacePal**. PacePal uses `pacepal.html`, `zh/pacepal.html` and the plain-text agent handoff `pacepal-agent.txt`. Its trial availability and watch delivery status are tracked in the PacePal release handoff.
 
 Long Run Hybrid Coach is an independent, Intervals-first, device-agnostic running and
 strength coaching project. This repository publishes the short public product overview,

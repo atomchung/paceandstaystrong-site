@@ -49,6 +49,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html"/>
   </url>
   <url>
+    <loc>https://paceandstaystrong.com/pacepal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html"/>
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/zh/pacepal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html"/>
+  </url>
+  <url>
     <loc>https://paceandstaystrong.com/pacepal-run.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal-run.html"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal-run.html"/>

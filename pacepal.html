@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PacePal · Garmin watch face and recovery assistant</title>
+  <meta name="description" content="Read your Garmin recovery summary in your own AI chat. Add a little trail companion to your watch whenever you like.">
+  <meta property="og:title" content="PacePal · A little company on your recovery days.">
+  <meta property="og:image" content="https://paceandstaystrong.com/assets/pacepal/summit.png">
+  <link rel="canonical" href="https://paceandstaystrong.com/pacepal.html">
+  <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html">
+  <link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html">
+  <link rel="alternate" type="text/plain" title="PacePal agent setup" href="pacepal-agent.txt">
+  <link rel="icon" href="assets/pacepal/mascot.png" type="image/png">
+  <link rel="stylesheet" href="assets/pacepal/site.css">
+  <script src="assets/onboarding.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#start">Skip to setup</a>
+<header><nav class="wrap" aria-label="Primary navigation">
+  <a class="brand" href="#top"><img src="assets/pacepal/mascot.png" width="34" height="39" alt="">PacePal</a>
+  <div class="links"><a href="#paths">Setup paths</a><a href="#privacy">Data & privacy</a><a lang="zh-Hant" hreflang="zh-Hant" href="zh/pacepal.html">繁中</a></div>
+</nav></header>
+<main id="top">
+  <section class="hero"><div class="wrap">
+    <img class="hero-art" src="assets/pacepal/summit.png" width="1440" height="720" alt="">
+    <div class="hero-copy"><h1>PacePal</h1><h2>A little company on your recovery days.</h2><p>Read your Garmin recovery summary in your own AI chat. Add a little trail companion to your watch whenever you like.</p>
+      <div class="actions"><a class="btn primary" href="#start">Start with my AI assistant</a><a class="btn secondary" href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b">Get the watch face ↗</a></div></div>
+  </div></section>
+  <div class="status"><p class="wrap"><strong>Current availability</strong> · The public watch face tracks your walking journey. Assistant setup requires an authorized recovery kit during testing. Watch cards also require an Agent Mode build.</p></div>
+  <section class="wrap content setup" id="start">
+    <div><h2>Bring PacePal into your chat</h2>
+      <p>Paste this message into an assistant with a private workspace, Python and secure key storage. Your watch can wait.</p>
+      <a class="note" href="pacepal-agent.txt">Read the agent setup guide →</a></div>
+    <div class="copy-box"><p id="start-message">Help me connect Garmin and see my first recovery summary in this chat. Start here:<br> https://paceandstaystrong.com/pacepal-agent.txt</p>
+      <button type="button" class="btn" data-copy="start-message" hidden>Copy start message</button><span role="status"></span></div>
+  </section>
+  <section class="wrap content" id="paths"><h2>Your path to the first summary</h2>
+    <div class="flow" role="group" aria-label="Two entry paths meet in your private AI chat, then split by delivery choice">
+      <div class="lanes"><article class="lane"><h3>Starting on this website</h3><ol><li>Copy the <a href="#start">chat start message</a>.</li><li>Paste it into your private AI chat.</li></ol></article><article class="lane watch"><h3>Starting on your watch</h3><ol><li>Install PacePal in Connect IQ and select it on your watch.</li><li>In a guide-enabled build, hold the mascot. On your phone, go to your device → My Watch Faces → PacePal → Settings.</li><li>Paste the watch settings’ start message into your AI chat. Already there? Ask to add watch cards.</li></ol><details class="watch-message"><summary>Copy the watch setup message</summary><p id="watch-message">Help me send Garmin recovery tips to my PacePal watch face. Start here:<br> https://paceandstaystrong.com/pacepal-agent.txt</p><button class="btn primary" type="button" data-copy="watch-message" hidden>Copy the watch setup message</button><span role="status"></span></details></article></div>
+      <div class="join" aria-hidden="true"></div><div class="arrow" aria-hidden="true">↓</div>
+      <div class="shared"><h3>Continue in your own AI chat</h3><p>Your assistant opens the recovery kit and continues with your chosen delivery channel.</p></div>
+      <div class="arrow" aria-hidden="true">↓</div><div class="join split" aria-hidden="true"></div>
+      <div class="lanes branches"><article class="lane"><h3>Keep it in chat</h3><ol><li>Store your Garmin key in your assistant’s secrets. Read your first dated summary.</li><li>Ask for another summary any time. For daily reminders, agree on a time and verify the scheduled job.</li></ol></article><article class="lane watch"><h3>Read it on your wrist</h3><ol><li>In PacePal settings, enable Agent Mode and save. Reopen settings and give the single-use 8-character code to the same assistant. Older builds show it on the watch. Keep any existing pairing.</li><li>Connect Garmin privately. Ask for a test card and look for SETUP OK on your watch. Then choose the daily reminders you want.</li></ol></article></div>
+    </div>
+  </section>
+  <section class="wrap content safety" id="privacy"><div><h2>Data & privacy</h2>
+    <a href="https://wrist-bridge-production.up.railway.app/privacy?lang=en">Wrist Bridge privacy notice ↗</a></div>
+    <div><details open><summary>Where do I put my Garmin key?</summary><p>Create it in <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> and add it directly to the secret store in your own assistant’s workspace. Keep it out of chat, screenshots and public issues. This website has no key-entry form.</p></details><details><summary>Who can see my data?</summary><p>Your assistant reads Garmin data. The chat and its provider handle the summary and your journal answers. If you choose watch cards, Wrist Bridge receives card text, which may contain health metrics, plus pairing and delivery status. Raw Garmin data and the Garmin key stay out of the bridge.</p></details><details><summary>How do I stop?</summary><p>Pause reminders in the assistant’s scheduler. To disconnect your watch, turn off Agent Mode and let it sync; unpairing clears that pairing’s bridge records. To end Garmin access, revoke the key in Garmin Connect. Manage chat history separately with your assistant provider.</p></details></div>
+  </section>
+</main>
+<footer class="wrap foot"><b>PacePal</b><div><a href="#top">Back to top</a><a href="pacepal-agent.txt">Agent guide</a><a lang="zh-Hant" hreflang="zh-Hant" href="zh/pacepal.html">繁體中文</a></div></footer>
+</body></html>

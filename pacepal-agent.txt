@@ -1,0 +1,69 @@
+# PacePal Recovery — setup for the user's own assistant
+
+Product page: https://paceandstaystrong.com/pacepal.html
+繁體中文: https://paceandstaystrong.com/zh/pacepal.html
+The agent running this guide needs an authorized copy of PacePal Recovery.
+Canonical package: https://github.com/atomchung/pacepal-recovery
+Canonical procedure in that package: SKILL.md
+Check the user's intent: a first summary in this chat, or cards on their PacePal watch.
+If the start message already specifies the destination, continue there.
+
+## Before getting credentials
+During the pilot the package is private. Use the user's authorized checkout or
+trial ZIP. If unavailable, explain the access requirement and stop before
+requesting any secret. The public Connect IQ journey face is independently usable.
+Confirm the agent can run Python 3.9+, use HTTPS, and keep secrets in the user's
+private workspace. A chat window by itself is insufficient. A scheduled runner
+is needed only for recurring delivery. Check the installed package supports the
+commands below. Run python3 scripts/brief.py morning --help and look for the
+literal --preview option. If absent, update from the authorized package before
+requesting credentials. A normal morning run can mark the daily brief as sent.
+Follow the installed package’s SKILL.md.
+
+## Start in chat
+1. Reuse any configured timezone and Garmin secret. Verify existing access with
+   check (below). If the timezone is missing, ask. If a new key is needed,
+   have the user create their own Garmin
+   Personal API key at https://connect.garmin.com/app/settings/personalApiToken
+   and enter it directly into their private secret store as GARMIN_PERSONAL_API_KEY.
+   Set GARMIN_BRIEF_TZ to the user's IANA timezone.
+2. From the recovery package run: python3 scripts/brief.py check
+   Confirm key_verified is true. If access fails, explain the missing capability
+   or credential without printing it.
+3. Run: python3 scripts/brief.py morning --preview
+   Summarize the dated available readings in the user's language. Identify missing
+   readings. With no readings, report availability; do not infer workout intensity.
+   The first summary needs neither a watch pairing nor a scheduler. Never add --post
+   to a chat-only request. Offer the watch only if the user wants wrist delivery.
+
+## Start on a watch or add it later
+1. Keep an existing pairing. Read its status with python3 scripts/brief.py watch-status
+   when credentials exist. If the user has the public journey face without Agent Mode,
+   offer the chat path. For watch cards use the compatible Agent Mode build.
+   Store: https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b
+2. For a new pairing: Connect IQ > device > My Watch Faces > PacePal > Settings.
+   Enable Agent Mode, save, and reopen settings. Receive the single-use 8-character
+   code in the user's private chat (expires in 15 minutes). On older builds,
+   read the code on the watch if it is absent on the phone. Run the package's
+   brief.py pair --code command with that code. Keep its long-lived credential in
+   private storage. For a host with a secret store but no persistent files,
+   follow the pairing-page instructions in the package README. Already in this chat? Skip copying a second start message.
+3. Connect Garmin as above. When the user wants a first delivery test, explain
+   that python3 scripts/brief.py check --bridge writes a temporary day-slot card.
+   Preserve existing cards during a status check. A returned test_card_ver records
+   Bridge acceptance. Ask the user to confirm SETUP OK or its localized equivalent
+   on their watch after sync. Record that separately from pairing and key verification.
+
+## Daily use and privacy
+A one-off summary or a paired status does not set up daily delivery. Offer optional
+journal preferences and a plan in chat. Agree on channels, timezone, time and how
+to pause, then verify the actual job in the user's scheduler before promising
+automatic delivery. A user who chooses recovery only does not need a training plan.
+Never request a Garmin password, raw API key or long-lived Bridge token in chat;
+never include them in URLs, screenshots, diagnostics, example commands or issues.
+The assistant processes Garmin inputs. Wrist Bridge receives submitted card text
+(which may include health metrics) and device delivery status. Journal answers are processed in the user’s assistant
+and chat service. They are not submitted as journal records to Wrist Bridge. Pause jobs in the scheduler. Unpair to remove the
+pairing's Bridge data; revoke Garmin access in Garmin Connect. The user manages
+chat history and local files separately. Bridge privacy and erasure:
+https://wrist-bridge-production.up.railway.app/privacy?lang=en

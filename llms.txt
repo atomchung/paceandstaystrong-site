@@ -1,4 +1,10 @@
-# Long Run Hybrid Coach
+# Pace and Stay Strong
+
+## PacePal
+
+[PacePal](https://paceandstaystrong.com/pacepal.html) · [繁體中文](https://paceandstaystrong.com/zh/pacepal.html) · [Agent setup guide](https://paceandstaystrong.com/pacepal-agent.txt). Garmin recovery summaries in a private assistant, with optional cards on the PacePal watch face. Use the PacePal guide for setup, availability, credentials and delivery checks.
+
+## Long Run Hybrid Coach
 
 > An AI coach for people who run and lift. It runs inside a compatible AI agent as a remote MCP server, reads completed training and recovery data from the athlete's own Intervals.icu account, keeps running and strength in one plan, and writes workouts to the Intervals.icu calendar after the athlete approves them. Free, with no paid tier.
 
