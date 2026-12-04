@@ -64,6 +64,8 @@ Follow the installed package’s SKILL.md.
 
 ## Match the host to the requested service
 Grok Bot has live Garmin pairing and FR570 morning and bedtime display evidence.
+A manual workout-recap request had a Bot-reported send. The matching Bridge
+receipt and wearer confirmation are pending for that request.
 For event-driven workout recaps use the release guide's Grok Routine instructions.
 Check webhook_delivery, then the matching Routine run, then the activity card
 version, then physical display. HTTP acceptance alone cannot confirm a run.
