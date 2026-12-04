@@ -24,6 +24,12 @@ jobs:
       - name: Check out the repository
         uses: actions/checkout@v4
 
+      - name: Configure website analytics
+        env:
+          POSTHOG_PROJECT_TOKEN: ${{ vars.POSTHOG_PROJECT_TOKEN }}
+          POSTHOG_HOST: ${{ vars.POSTHOG_HOST }}
+        run: python3 scripts/configure-analytics.py
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 

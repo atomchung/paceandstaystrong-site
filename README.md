@@ -148,3 +148,12 @@ An empty Intervals.icu account is supported: history is useful, not a prerequisi
 and first message, with selectable-text fallback if clipboard access is blocked.
 It opens directly linked FAQ disclosures. Without JavaScript, instructions and
 text remain readable and selectable. Native video playback stays independent.
+
+## Website analytics
+
+The deployed site uses the existing PostHog project. Events carry `site` =
+`paceandstaystrong` so they can be viewed alongside or separately from the portfolio.
+The Pages workflow writes the public browser configuration from repository variables
+`POSTHOG_PROJECT_TOKEN` and `POSTHOG_HOST`; without either variable analytics is disabled
+and the site still deploys. The checked-in local configuration disables analytics.
+The site does not enable session recording. Redirect stubs are not instrumented.
