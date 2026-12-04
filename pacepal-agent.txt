@@ -74,7 +74,9 @@ OpenAI Dot in ChatGPT has run the authorized kit manually with a sample workout,
 an isolated Bridge and simulated watch readback. Verify private persistent
 credentials before using live data. A direct external webhook for a personal Dot
 is unverified. For user-selected scheduled checks inspect Scheduled and Activity;
-scheduled PacePal delivery and physical watch display still await verification.
+a one-time schedule started a synthetic test without a manual follow-up. Dot
+reported two workout cards with simulated watch readbacks v2 and v3. Live
+credential persistence, recurring delivery and physical display remain unverified.
 When asked what is enabled, follow “Check enabled services” in the installed
 SKILL.md. Read Grok Routines or Dot's Scheduled list. Inspect service, channel,
 enabled state and next local time or event trigger. With a kit that supports
