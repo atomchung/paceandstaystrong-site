@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PacePal · Garmin watch face and recovery assistant</title>
-  <meta name="description" content="Read your Garmin recovery summary in your own AI chat. Add a little trail companion to your watch whenever you like.">
-  <meta property="og:title" content="PacePal · A little company on your recovery days.">
+  <title>PacePal · A walking companion for your Garmin</title>
+  <meta name="description" content="Take a little one-eyed companion from the forest to the summit with your daily steps. Add a private AI recovery summary whenever you like.">
+  <meta property="og:title" content="PacePal · A walking companion for your Garmin">
   <meta property="og:image" content="https://paceandstaystrong.com/assets/pacepal/summit.png">
   <link rel="canonical" href="https://paceandstaystrong.com/pacepal.html">
   <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html">
@@ -17,37 +17,56 @@
   <script src="assets/onboarding.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#start">Skip to setup</a>
+<a class="skip" href="#start">Skip to the watch face</a>
 <header><nav class="wrap" aria-label="Primary navigation">
   <a class="brand" href="#top"><img src="assets/pacepal/mascot.png" width="34" height="39" alt="">PacePal</a>
-  <div class="links"><a href="#paths">Setup paths</a><a href="#privacy">Data & privacy</a><a lang="zh-Hant" hreflang="zh-Hant" href="zh/pacepal.html">繁中</a></div>
+  <div class="links"><a href="#paths">Setup</a><a href="#privacy">Data & privacy</a><a lang="zh-Hant" hreflang="zh-Hant" href="zh/pacepal.html">繁中</a></div>
 </nav></header>
 <main id="top">
-  <section class="hero"><div class="wrap">
-    <img class="hero-art" src="assets/pacepal/summit.png" width="1440" height="720" alt="">
-    <div class="hero-copy"><h1>PacePal</h1><h2>A little company on your recovery days.</h2><p>Read your Garmin recovery summary in your own AI chat. Add a little trail companion to your watch whenever you like.</p>
-      <div class="actions"><a class="btn primary" href="#start">Start with my AI assistant</a><a class="btn secondary" href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b">Get the watch face ↗</a></div></div>
-  </div></section>
-  <div class="status"><p class="wrap"><strong>Current availability</strong> · The public PacePal 1.0.0 face tracks your walking journey on its own. The recovery assistant works independently in chat with an authorized trial kit. For watch cards, invited testers use the trial team’s installation link for PacePal Beta 1.1.3.</p></div>
-  <section class="wrap content setup" id="start">
-    <div><h2>Bring PacePal into your chat</h2>
-      <p>Paste this into your own Grok Bot or your OpenAI Dot in ChatGPT. Your assistant needs access to the full trial kit, Python 3.9+, HTTPS and private secret storage.</p>
-      <a class="note" href="pacepal-agent.txt">Read the agent setup guide →</a><br><a class="note" href="https://github.com/atomchung/pacepal-recovery/blob/main/README.en.md">Open the full guide (trial access required) →</a></div>
-    <div class="copy-box"><p id="start-message">Use the SKILL.md at https://github.com/atomchung/pacepal-recovery to help me see my first Garmin recovery summary in chat.</p>
-      <button type="button" class="btn" data-copy="start-message" hidden>Copy start message</button><span role="status"></span></div>
-  </section>
-  <section class="wrap content" id="paths"><h2>Your path to the first summary</h2>
-    <div class="flow" role="group" aria-label="Two entry paths meet in your private AI chat, then split by delivery choice">
-      <div class="lanes"><article class="lane"><h3>Starting on this website</h3><ol><li>Copy the <a href="#start">chat start message</a>.</li><li>Paste it into your private AI chat.</li></ol></article><article class="lane watch"><h3>Starting on your watch</h3><ol><li>Select PacePal on your watch to start the walking journey.</li><li>Trying cards? On your phone, open Connect IQ → device → My Watch Faces → PacePal Beta → Settings.</li><li>Copy the “Start message for your AI assistant” field to your private chat.</li></ol><details class="watch-message"><summary>Copy the watch setup message</summary><p id="watch-message">Set up recovery tips and workouts on my PacePal watch face. https://github.com/atomchung/pacepal-recovery</p><button class="btn primary" type="button" data-copy="watch-message" hidden>Copy the watch setup message</button><span role="status"></span></details></article></div>
-      <div class="join" aria-hidden="true"></div><div class="arrow" aria-hidden="true">↓</div>
-      <div class="shared"><h3>Continue in your own AI chat</h3><p>Include your choices in one message. Try “Morning recovery on my watch at 7 am Taipei time, journal questions in chat, and my existing plan.” You can also ask for a single summary, bedtime reminders, workout recaps or a new plan.</p></div>
-      <div class="arrow" aria-hidden="true">↓</div><div class="join split" aria-hidden="true"></div>
-      <div class="lanes branches"><article class="lane"><h3>Keep it in chat</h3><ol><li>Create a key in <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> and save it in your assistant’s secret store.</li><li>After verification, read your first dated summary in chat.</li></ol></article><article class="lane watch"><h3>Read it on your wrist</h3><ol><li>Turn on Agent Mode, save, then reopen Settings. Give the “AI assistant pairing code” to the same assistant.</li><li>Connect Garmin and ask for a test card. After sync, hold to open SETUP OK on your watch.</li></ol><details><summary>Pairing and sync time</summary><p>New codes have eight characters and last 15 minutes. Older builds show the code on the watch. Already paired? Leave Agent Mode on and ask the original assistant for the version and last sync.</p><p>Once Bridge returns a card version, keep your phone connected until the face syncs. The test card occupies the daytime slot and expires after 40 minutes.</p></details></article></div>
+  <section class="face-hero" id="start">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>PacePal</h1>
+        <h2>Take the long way with PacePal.</h2>
+        <p>A Garmin watch face that moves with your steps. Start in the forest, climb to the summit, and watch your little companion open an umbrella in the rain or camp after dark.</p>
+        <div class="actions"><a class="btn primary" href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b">Install from Connect IQ ↗</a><a class="hero-link" href="#recovery">See the AI morning brief ↓</a></div>
+      </div>
+      <figure class="watch-film">
+        <video controls playsinline preload="metadata" aria-label="A day on the watch face" poster="assets/pacepal/day-on-the-watch.webp" src="assets/pacepal/day-on-the-watch.mp4"></video>
+        <figcaption>A day on the watch face · 12 sec · Silent</figcaption>
+      </figure>
     </div>
   </section>
-  <section class="wrap content safety" id="privacy"><div><h2>Data & privacy</h2>
-    <a href="https://wrist-bridge-production.up.railway.app/privacy?lang=en">Wrist Bridge privacy notice ↗</a></div>
-    <div><details open><summary>Where do I put my Garmin key?</summary><p>Create it in <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> on the web under Profile &amp; Account → Settings → Personal API Key → Create Key. Accept the terms, choose an expiry, then save it directly as <code>GARMIN_PERSONAL_API_KEY</code> in your assistant runner’s secret store. Set <code>GARMIN_BRIEF_TZ</code> to your timezone, such as Asia/Taipei. Keep it out of chat, screenshots and public issues. This website has no key-entry form.</p></details><details><summary>Which services are on?</summary><p>Ask “Which services are on, where will I receive them, and when is the next one?” Your assistant checks Grok Routines or Dot’s Scheduled list and reports active, paused and missing jobs. Timed jobs have a local next run. Event-driven jobs have a trigger condition. If the job list is unavailable, the status is unknown.</p></details><details><summary>What has worked with my assistant?</summary><p>Grok Bot has delivered morning and bedtime cards to a Forerunner 570. The Bot reported sending a workout card on manual request. Its matching Bridge receipt and physical display still await confirmation. Event-driven workout recaps use a separate Grok Routine. Check event delivery, the Routine run, the Bridge card version and the card on your watch. The full workout-to-wrist path awaits a live test.</p><p>OpenAI Dot has processed a manual chat request with a sample workout, delivered a card to an isolated Bridge and read it back on a simulated watch. A one-time scheduled test also ran on its own. Dot reported two separate sample workout cards and simulated watch readbacks of v2 and v3. Reusing live credentials across tasks, recurring delivery and physical watch display still await verification. A direct external webhook for a personal Dot is unverified. For a scheduled check, inspect its next run under Scheduled and its actual run in Activity.</p></details><details><summary>Who can see my data?</summary><p>Your assistant reads Garmin data. The chat and its provider handle the summary and your journal answers. If you choose watch cards, Wrist Bridge receives card text, which may contain health metrics, plus pairing and delivery status. Raw Garmin data and the Garmin key stay out of the bridge.</p></details><details><summary>How do I stop?</summary><p>Pause reminders in the assistant’s scheduler. To disconnect your watch, turn off Agent Mode and let it sync; unpairing clears that pairing’s bridge records. To end Garmin access, revoke the key in Garmin Connect. Manage chat history separately with your assistant provider.</p></details></div>
+  <section id="recovery" class="wrap content recovery-grid">
+    <div>
+      <h2>“How did I sleep last night?”</h2>
+      <p>Add PacePal Recovery when you want more context. Ask in your private AI chat to see the sleep, overnight HRV and resting heart rate that Garmin has synced. You can also send the morning brief to your watch.</p>
+      <a href="#chat-only">Use the assistant without the watch face ↓</a>
+    </div>
+    <figure>
+      <video controls playsinline preload="metadata" aria-label="PacePal recovery conversation demo" poster="assets/pacepal/recovery-conversation.webp" src="assets/pacepal/recovery-conversation.mp4"><track kind="captions" srclang="zh-Hant" label="繁體中文" src="assets/pacepal/recovery-zh.vtt"><track kind="captions" srclang="en" label="English" src="assets/pacepal/recovery-en.vtt" default></video>
+      <figcaption>AI recovery brief · 25 sec · Illustrative chat with sample data</figcaption>
+    </figure>
+  </section>
+  <section id="paths" class="wrap content">
+    <h2>Start with the watch face</h2>
+    <ol class="steps">
+      <li><h3>Install PacePal</h3><p>Open <a href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b">Connect IQ Store</a> on your phone, select a compatible watch and install PacePal. Sync with Garmin Connect, then select PacePal on your watch. Your companion is ready to walk.</p></li>
+      <li><h3>Add your assistant for morning briefs</h3><p>On your phone, open Connect IQ → your device → My Watch Faces → PacePal → Settings. Copy “Start message for your AI assistant” into your own Grok Bot or OpenAI Dot. Include the services and times you want.</p><details><summary>Copy the watch setup message here</summary><p id="watch-message" class="message">Set up recovery tips and workouts on my PacePal watch face. https://github.com/atomchung/pacepal-recovery</p><button type="button" class="btn copy" data-copy="watch-message" hidden>Copy watch message</button> <span role="status"></span></details></li>
+      <li><h3>Open your first card</h3><p>For a new pairing, enable Agent Mode, save, then reopen Settings. Give the eight-character “AI assistant pairing code” to the same assistant within 15 minutes. If you are already paired, keep the existing connection.</p><p>Create your personal key in <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect on the web</a> and save it in your assistant’s private secret store. Ask for one test card. After the face syncs, hold to open SETUP OK and confirm it reached your wrist.</p></li>
+    </ol>
+    <a class="note" href="https://github.com/atomchung/pacepal-recovery/blob/main/README.en.md">Read the complete setup guide →</a>
+  </section>
+  <section class="wrap content options">
+    <details id="chat-only"><summary>Can I use the assistant without a watch?</summary>
+      <p>Start here by pasting this message into your Grok Bot or your Dot in ChatGPT. If a compatible device has synced readings to Garmin Connect, you can see them in chat. Missing measurements are marked individually.</p>
+      <p id="start-message" class="message">Use the SKILL.md at https://github.com/atomchung/pacepal-recovery to help me see my first Garmin recovery summary in chat.</p><button type="button" class="btn copy" data-copy="start-message" hidden>Copy chat message</button> <span role="status"></span>
+    </details>
+    <details id="privacy"><summary>Where do my key and recovery data go?</summary>
+      <p>In <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a>, choose Personal API Key → Create Key. Enter it directly in the assistant runner’s private secret store as <code>GARMIN_PERSONAL_API_KEY</code>. Keep it out of chat and watch settings.</p>
+      <p>Your assistant reads your Garmin data. If you enable watch cards, Wrist Bridge receives the card text, which may include health measurements, and delivery status. Journal answers stay in your chat service. <a href="https://wrist-bridge-production.up.railway.app/privacy?lang=en">Data and deletion details ↗</a></p>
+    </details>
+    <details><summary>How do I check or pause reminders?</summary><p>Ask your assistant which services are active and when the next one will run. It can check Grok Routines or Dot’s Scheduled list. Ask to pause a specific service and keep your watch paired.</p></details>
   </section>
 </main>
 <footer class="wrap foot"><b>PacePal</b><div><a href="#top">Back to top</a><a href="pacepal-agent.txt">Agent guide</a><a lang="zh-Hant" hreflang="zh-Hant" href="zh/pacepal.html">繁體中文</a></div></footer>

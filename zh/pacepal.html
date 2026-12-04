@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PacePal · Garmin 旅程錶面與恢復助理</title>
-  <meta name="description" content="在自己的 AI 聊天裡看 Garmin 恢復摘要。想抬腕就看到建議，再讓小怪獸住進錶面。">
-  <meta property="og:title" content="PacePal · 讓小怪獸陪你看懂每天的恢復。">
+  <title>PacePal｜陪你走路的 Garmin 錶面</title>
+  <meta name="description" content="讓大眼跟著你的步數穿過森林、爬上山頂。想知道昨晚睡得怎麼樣，也能把 AI 恢復摘要帶到錶上。">
+  <meta property="og:title" content="PacePal｜陪你走路的 Garmin 錶面">
   <meta property="og:image" content="https://paceandstaystrong.com/assets/pacepal/summit.png">
   <link rel="canonical" href="https://paceandstaystrong.com/zh/pacepal.html">
   <link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html">
@@ -17,37 +17,56 @@
   <script src="../assets/onboarding.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#start">跳到開始設定</a>
+<a class="skip" href="#start">跳到錶面介紹</a>
 <header><nav class="wrap" aria-label="主導覽">
   <a class="brand" href="#top"><img src="../assets/pacepal/mascot.png" width="34" height="39" alt="">PacePal</a>
-  <div class="links"><a href="#paths">使用流程</a><a href="#privacy">資料與隱私</a><a lang="en" hreflang="en" href="../pacepal.html">EN</a></div>
+  <div class="links"><a href="#paths">安裝與設定</a><a href="#privacy">資料與隱私</a><a lang="en" hreflang="en" href="../pacepal.html">EN</a></div>
 </nav></header>
 <main id="top">
-  <section class="hero"><div class="wrap">
-    <img class="hero-art" src="../assets/pacepal/summit.png" width="1440" height="720" alt="">
-    <div class="hero-copy"><h1>PacePal</h1><h2>讓小怪獸陪你看懂每天的恢復。</h2><p>在自己的 AI 聊天裡看 Garmin 恢復摘要。想抬腕就看到建議，再讓小怪獸住進錶面。</p>
-      <div class="actions"><a class="btn primary" href="#start">用我的 AI 助理開始</a><a class="btn secondary" href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b">下載 PacePal 錶面 ↗</a></div></div>
-  </div></section>
-  <div class="status"><p class="wrap"><strong>目前開放範圍</strong> · 公開錶面 PacePal 1.0.0 可單獨用步數走旅程。恢復助理可在聊天單獨使用，目前需授權試用包。想在錶上收卡，試用者請用團隊提供的安裝連結取得 PacePal Beta 1.1.3。</p></div>
-  <section class="wrap content setup" id="start">
-    <div><h2>讓助理帶你開始</h2>
-      <p>貼給自己的 Grok Bot 或 ChatGPT 裡的 OpenAI Dot。助理要能開啟完整試用包、執行 Python 3.9 以上、連網並安全保存金鑰。</p>
-      <a class="note" href="../pacepal-agent.txt">閱讀給 AI 助理的操作指南 →</a><br><a class="note" href="https://github.com/atomchung/pacepal-recovery/blob/main/README.md">開啟完整試用指南（需授權） →</a></div>
-    <div class="copy-box"><p id="start-message">請依 https://github.com/atomchung/pacepal-recovery 的 SKILL.md，帶我在聊天查看第一份 Garmin 恢復摘要。</p>
-      <button type="button" class="btn" data-copy="start-message" hidden>複製開始訊息</button><span role="status"></span></div>
-  </section>
-  <section class="wrap content" id="paths"><h2>從哪裡開始，到哪裡收建議</h2>
-    <div class="flow" role="group" aria-label="兩條入口在私人 AI 聊天會合，再依接收方式分流">
-      <div class="lanes"><article class="lane"><h3>先找到官網</h3><ol><li>複製<a href="#start">聊天開始訊息</a>。</li><li>貼進自己的私人 AI 聊天。</li></ol></article><article class="lane watch"><h3>先安裝錶面</h3><ol><li>在手錶選用 PacePal，即可開始步行旅程。</li><li>試用收卡？手機開 Connect IQ → 手錶 → 我的錶面 → PacePal Beta → 設定。</li><li>全選「給 AI 助理的開始訊息」，貼給同一位助理。</li></ol><details class="watch-message"><summary>複製錶面用訊息</summary><p id="watch-message">幫我把恢復建議和課表送到 PacePal 錶面。 https://github.com/atomchung/pacepal-recovery</p><button class="btn primary" type="button" data-copy="watch-message" hidden>複製錶面用訊息</button><span role="status"></span></details></article></div>
-      <div class="join" aria-hidden="true"></div><div class="arrow" aria-hidden="true">↓</div>
-      <div class="shared"><h3>在自己的 AI 聊天會合</h3><p>在同一則訊息說你要的服務，例如「每天台北時間早上 7 點在錶上看恢復，在聊天答題，沿用我的課表」。也可只查一次、收睡前提醒、練後回顧或擬新課表。</p></div>
-      <div class="arrow" aria-hidden="true">↓</div><div class="join split" aria-hidden="true"></div>
-      <div class="lanes branches"><article class="lane"><h3>留在聊天裡</h3><ol><li>在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> 建立金鑰，存進助理的私密設定。</li><li>驗證後，在聊天讀第一份有日期的摘要。</li></ol></article><article class="lane watch"><h3>想抬腕看建議</h3><ol><li>開啟「Agent 模式」，儲存後重開設定，把「AI 助理配對碼」給同一位助理。</li><li>連接 Garmin，請助理發測試卡。同步後，在錶上長按讀到「連線成功」或 SETUP OK。</li></ol><details><summary>配對與等卡時間</summary><p>首次配對的 8 碼在 15 分鐘內有效；舊版請看錶上的碼。已配對請保持開啟，請原助理查版本與上次同步。</p><p>Bridge 回報卡片版本後，保持手機連線，等下次錶面同步。測試卡佔用日間卡位，有效 40 分鐘。</p></details></article></div>
+  <section class="face-hero" id="start">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>PacePal</h1>
+        <h2>走一段路，陪大眼翻一座山。</h2>
+        <p>一張跟著你走路的 Garmin 錶面。早上，大眼從森林出發；步數累積，牠就爬上山頂。下雨撐傘，入夜紮營。</p>
+        <div class="actions"><a class="btn primary" href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b">到 Connect IQ 安裝錶面 ↗</a><a class="hero-link" href="#recovery">看 AI 晨報示範 ↓</a></div>
+      </div>
+      <figure class="watch-film">
+        <video controls playsinline preload="metadata" aria-label="大眼在錶面上的一天" poster="../assets/pacepal/day-on-the-watch.webp" src="../assets/pacepal/day-on-the-watch.mp4"></video>
+        <figcaption>錶面上的一天 · 12 秒 · 無聲</figcaption>
+      </figure>
     </div>
   </section>
-  <section class="wrap content safety" id="privacy"><div><h2>資料與隱私</h2>
-    <a href="https://wrist-bridge-production.up.railway.app/privacy?lang=zh-Hant">Wrist Bridge 資料與刪除說明 ↗</a></div>
-    <div><details open><summary>Garmin 金鑰要放哪裡？</summary><p>到 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> 網頁版，從「基本資料和帳號」進入「個人 API 金鑰」，選「建立金鑰」，接受條款、選有效期限，將金鑰直接存為自己助理執行環境的 <code>GARMIN_PERSONAL_API_KEY</code>。時區另存為 <code>GARMIN_BRIEF_TZ</code>（如 Asia/Taipei）。請勿把金鑰貼進聊天、截圖或公開 issue。</p></details><details><summary>我開了哪些服務？</summary><p>隨時可問「我開了哪些服務？下一次什麼時候、在哪裡收到？」助理會核對 Grok 的 Routines 或 Dot 的「已排程」，列出已啟用、已暫停及仍待設定的服務。定時服務列當地時間，運動事件列觸發條件。讀不到排程時會標為未知。</p></details><details><summary>我的助理可以怎麼用？</summary><p>Grok Bot 已在 FR570 顯示晨間與睡前卡。手動要求練後回顧時，Bot 回報已發卡，該次 Bridge 收據與真錶仍待核對。運動事件自動回顧另用 Grok Routine，須查事件送達、Routine 實際執行、Bridge 卡片版本與錶上顯示，整條路徑仍待真錶驗收。</p><p>OpenAI Dot 已在手動聊天中用合成運動送卡，隔離 Bridge 與模擬錶成功讀回。一次性排程也已自行啟動合成測試；Dot 回報兩筆運動各送一卡，模擬錶依序讀回 v2、v3。正式憑證跨次使用、長期排程與真錶仍待驗。尚無已驗證的個人 Dot 外部 webhook。選用定時時，請在「已排程」核對下次時間，再到 Activity 看實際執行。</p></details><details><summary>誰會收到哪些資料？</summary><p>自己的助理讀取 Garmin 資料，摘要與每日問答會經過你選用的聊天服務。選擇錶卡後，Wrist Bridge 會收到可能含健康數值的卡片文字，以及配對和傳送狀態；Garmin 金鑰與原始健康資料留在助理端。</p></details><details><summary>如何停止使用？</summary><p>可在助理排程器暫停提醒。要解除手錶配對，關閉 Agent 模式並讓手錶同步；解除後 Bridge 會清除這組配對資料。要停止 Garmin 存取，可到 Garmin Connect 撤銷金鑰。聊天紀錄則在你使用的助理服務管理。</p></details></div>
+  <section id="recovery" class="wrap content recovery-grid">
+    <div>
+      <h2>「我昨晚睡得怎麼樣？」</h2>
+      <p>想多了解自己的恢復時，可以加上 PacePal 恢復助理。在私人聊天問一句，它就能整理 Garmin 已同步的睡眠、夜間 HRV 和靜息心率。想抬腕看，也可以把晨報送到錶上。</p>
+      <a href="#chat-only">沒有裝錶面？只用聊天也可以 ↓</a>
+    </div>
+    <figure>
+      <video controls playsinline preload="metadata" aria-label="PacePal 恢復對話示範" poster="../assets/pacepal/recovery-conversation.webp" src="../assets/pacepal/recovery-conversation.mp4"><track kind="captions" srclang="zh-Hant" label="繁體中文" src="../assets/pacepal/recovery-zh.vtt"><track kind="captions" srclang="en" label="English" src="../assets/pacepal/recovery-en.vtt"></video>
+      <figcaption>AI 恢復晨報 · 25 秒 · 對話使用範例資料</figcaption>
+    </figure>
+  </section>
+  <section id="paths" class="wrap content">
+    <h2>從安裝錶面開始</h2>
+    <ol class="steps">
+      <li><h3>安裝 PacePal</h3><p>在手機開啟 <a href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b">Connect IQ 商店</a>，選相容手錶並安裝 PacePal。與 Garmin Connect 同步，再到手錶的錶面選單選用 PacePal。看到大眼，就可以出門走走了。</p></li>
+      <li><h3>想收晨報，再連助理</h3><p>在手機 Connect IQ 選手錶 → 我的錶面 → PacePal → 設定。複製「給 AI 助理的開始訊息」，貼到自己的 Grok Bot 或 OpenAI Dot，順便說想收什麼、幾點收。</p><details><summary>在這裡複製開始訊息</summary><p id="watch-message" class="message">幫我把恢復建議和課表送到 PacePal 錶面。 https://github.com/atomchung/pacepal-recovery</p><button type="button" class="btn copy" data-copy="watch-message" hidden>複製錶面訊息</button> <span role="status"></span></details></li>
+      <li><h3>在錶上確認第一張卡</h3><p>首次配對時，開啟「Agent 模式」並儲存，重開同頁，把「AI 助理配對碼」的八碼交給同一位助理（15 分鐘內有效）。已配對就沿用現況。</p><p>依提示在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect 網頁版</a>建立個人金鑰，存入助理的私密設定。請它送一次測試卡；等下次錶面同步，長按能打開「連線成功」，就收到首卡了。</p></li>
+    </ol>
+    <a class="note" href="https://github.com/atomchung/pacepal-recovery/blob/main/README.md">看完整設定指南 →</a>
+  </section>
+  <section class="wrap content options">
+    <details id="chat-only"><summary>沒有手錶，可以只看 AI 摘要嗎？</summary>
+      <p>可以從這裡開始，把下面這句貼給自己的 Grok Bot 或 ChatGPT 裡的 Dot。只要 Garmin Connect 已有相容裝置同步的紀錄，就能在聊天看摘要；沒有讀值的項目會標示缺少。</p>
+      <p id="start-message" class="message">請依 https://github.com/atomchung/pacepal-recovery 的 SKILL.md，帶我在聊天查看第一份 Garmin 恢復摘要。</p><button type="button" class="btn copy" data-copy="start-message" hidden>複製聊天訊息</button> <span role="status"></span>
+    </details>
+    <details id="privacy"><summary>金鑰和恢復資料放在哪裡？</summary>
+      <p>在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> 選「個人 API 金鑰」→「建立金鑰」，將金鑰直接存進助理執行環境的 <code>GARMIN_PERSONAL_API_KEY</code>。請勿貼到聊天或錶面設定。</p>
+      <p>你的助理讀取 Garmin 資料。若選擇錶卡，Wrist Bridge 會收到卡片文字與傳送狀態，文字可能含健康數值。問答留在你的聊天服務。 <a href="https://wrist-bridge-production.up.railway.app/privacy?lang=zh-Hant">資料與刪除說明 ↗</a></p>
+    </details>
+    <details><summary>怎麼查看或暫停提醒？</summary><p>問助理「我開了哪些服務？下一次什麼時候收到？」它會查看 Grok 的 Routines 或 Dot 的「已排程」。要暫停哪一項，直接告訴它即可，配對可以保留。</p></details>
   </section>
 </main>
 <footer class="wrap foot"><b>PacePal</b><div><a href="#top">回到頁首</a><a href="../pacepal-agent.txt">助理指南</a><a lang="en" hreflang="en" href="../pacepal.html">English</a></div></footer>

@@ -13,9 +13,8 @@ with the requested services and ask only for missing details. The native watch
 start message asks for wrist delivery; confirm plan preferences before activation.
 
 ## Before getting credentials
-During the pilot the package is private. Use the user's authorized checkout or
-trial ZIP. If unavailable, explain the access requirement and stop before
-requesting any secret. The public Connect IQ journey face is independently usable.
+Open the complete package in the user's workspace. If it is unavailable, resolve
+access before requesting any secret. The watch face works independently.
 Confirm the agent can run Python 3.9+, use HTTPS, and keep secrets in the user's
 private workspace. A chat window by itself is insufficient. Recurring delivery requires a background runner with a schedule or supported event trigger. Check the installed package supports the
 commands below. Run python3 scripts/brief.py morning --help and look for the
@@ -46,8 +45,7 @@ Follow the installed package’s SKILL.md.
    offer the chat path. For watch cards use the compatible Agent Mode build.
    Store: https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b
 2. For a new pairing: Connect IQ > device > My Watch Faces > PacePal > Settings.
-   The public PacePal 1.0.0 is the journey face. Invited testers use PacePal Beta
-   1.1.3 from the trial team. In Settings, copy “Start message for your AI assistant”
+   In the installed PacePal face’s Settings, copy “Start message for your AI assistant”
    (給 AI 助理的開始訊息) to the user's own Grok Bot or OpenAI Dot in ChatGPT.
    Enable Agent Mode (Agent 模式), save, and reopen settings. Read “AI assistant
    pairing code” (AI 助理配對碼). Receive the single-use 8-character
