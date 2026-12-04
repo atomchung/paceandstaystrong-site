@@ -5,16 +5,19 @@ Product page: https://paceandstaystrong.com/pacepal.html
 The agent running this guide needs an authorized copy of PacePal Recovery.
 Canonical package: https://github.com/atomchung/pacepal-recovery
 Canonical procedure in that package: SKILL.md
-Check the user's intent: a first summary in this chat, or cards on their PacePal watch.
-If the start message already specifies the destination, continue there.
+Use the destination named in the start message. Read existing pairing and service
+choices first. For a new user, invite all choices in one reply: a one-time reading
+or ongoing morning summaries, journal questions, bedtime reminders, workout recaps,
+an existing or draft plan, chat or wrist, timezone and preferred times. Proceed
+with the requested services and ask only for missing details. The native watch
+start message asks for wrist delivery; confirm plan preferences before activation.
 
 ## Before getting credentials
 During the pilot the package is private. Use the user's authorized checkout or
 trial ZIP. If unavailable, explain the access requirement and stop before
 requesting any secret. The public Connect IQ journey face is independently usable.
 Confirm the agent can run Python 3.9+, use HTTPS, and keep secrets in the user's
-private workspace. A chat window by itself is insufficient. A scheduled runner
-is needed only for recurring delivery. Check the installed package supports the
+private workspace. A chat window by itself is insufficient. Recurring delivery requires a background runner with a schedule or supported event trigger. Check the installed package supports the
 commands below. Run python3 scripts/brief.py morning --help and look for the
 literal --preview option. If absent, update from the authorized package before
 requesting credentials. A normal morning run can mark the daily brief as sent.
@@ -25,6 +28,7 @@ Follow the installed package’s SKILL.md.
    check (below). If the timezone is missing, ask. If a new key is needed,
    have the user create their own Garmin
    Personal API key at https://connect.garmin.com/app/settings/personalApiToken
+   (Personal API Key → Create Key; 個人 API 金鑰 → 建立金鑰)
    and enter it directly into their private secret store as GARMIN_PERSONAL_API_KEY.
    Set GARMIN_BRIEF_TZ to the user's IANA timezone.
 2. From the recovery package run: python3 scripts/brief.py check
@@ -42,7 +46,11 @@ Follow the installed package’s SKILL.md.
    offer the chat path. For watch cards use the compatible Agent Mode build.
    Store: https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b
 2. For a new pairing: Connect IQ > device > My Watch Faces > PacePal > Settings.
-   Enable Agent Mode, save, and reopen settings. Receive the single-use 8-character
+   The public PacePal 1.0.0 is the journey face. Invited testers use PacePal Beta
+   1.1.3 from the trial team. In Settings, copy “Start message for your AI assistant”
+   (給 AI 助理的開始訊息) to the user's own Grok Bot or OpenAI Dot in ChatGPT.
+   Enable Agent Mode (Agent 模式), save, and reopen settings. Read “AI assistant
+   pairing code” (AI 助理配對碼). Receive the single-use 8-character
    code in the user's private chat (expires in 15 minutes). On older builds,
    read the code on the watch if it is absent on the phone. Run the package's
    brief.py pair --code command with that code. Keep its long-lived credential in
@@ -53,6 +61,26 @@ Follow the installed package’s SKILL.md.
    Preserve existing cards during a status check. A returned test_card_ver records
    Bridge acceptance. Ask the user to confirm SETUP OK or its localized equivalent
    on their watch after sync. Record that separately from pairing and key verification.
+
+## Match the host to the requested service
+Grok Bot has live Garmin pairing and FR570 morning and bedtime display evidence.
+For event-driven workout recaps use the release guide's Grok Routine instructions.
+Check webhook_delivery, then the matching Routine run, then the activity card
+version, then physical display. HTTP acceptance alone cannot confirm a run.
+The complete event-driven workout-to-wrist route still awaits live verification.
+OpenAI Dot in ChatGPT has run the authorized kit manually with a sample workout,
+an isolated Bridge and simulated watch readback. Verify private persistent
+credentials before using live data. A direct external webhook for a personal Dot
+is unverified. For user-selected scheduled checks inspect Scheduled and Activity;
+scheduled PacePal delivery and physical watch display still await verification.
+When asked what is enabled, follow “Check enabled services” in the installed
+SKILL.md. Read Grok Routines or Dot's Scheduled list. Inspect service, channel,
+enabled state and next local time or event trigger. With a kit that supports
+services status, reconcile those live rows with saved choices. An unavailable job
+list is unknown; an observed empty list means no jobs were found. On an older kit
+reuse existing jobs and pairing. Tell the user how to pause individual services.
+Inspect watch-status --receipts when supported for card versions and watch-reported
+views. Confirm with the wearer before marking the first card seen.
 
 ## Daily use and privacy
 A one-off summary or a paired status does not set up daily delivery. Offer optional
