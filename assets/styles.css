@@ -379,6 +379,10 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
 .watch-product-shot { grid-area: watch; }
 .watch-intro h1 { font: 800 clamp(4.5rem, 8.5vw, 8rem)/.96 var(--display); letter-spacing: -.025em; }
 .watch-intro h1 em { color: var(--coral); }
+.pacepal-wordmark { display: block; height: auto; }
+.wrist-copy .pacepal-wordmark { width: min(9rem, 100%); margin-bottom: .75rem; }
+.watch-intro .pacepal-run-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .24em; font-size: clamp(2.7rem, 5.6vw, 5.3rem); }
+.pacepal-run-title .pacepal-wordmark { width: min(4.45em, 72%); align-self: center; }
 .watch-intro > p:not(.eyebrow) { margin: 1rem 0 0; }
 .watch-lede { font-size: clamp(1.35rem, 2.4vw, 1.95rem); font-weight: 700; line-height: 1.25; text-wrap: balance; }
 .watch-overview .beta-note { margin-top: 1rem; border-top: 1px solid #abb8a7; padding-top: 1rem; color: #445047; font-size: .93rem; }
