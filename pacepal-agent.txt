@@ -18,10 +18,12 @@ Get the matching kit
    existing state, secrets and pairing when updating. Use an existing matching
    installation if available.
 3. Check Python 3.9+, HTTPS and private secret storage before requesting any
-   credentials. An assistant that cannot fetch the private preview can use
-   the guide and verified kit provided by its authorized tester. Never expose
-   a private preview or credential to make it accessible. If the kit is
-   unavailable, describe the missing access and stop before account setup.
+   credentials. The public source and bilingual guides are at
+   https://github.com/atomchung/pacepal-recovery and
+   https://atomchung.github.io/pacepal-recovery/. If the host cannot run the
+   kit, explain which capability is missing before starting account setup.
+   A Git-backed routine uses the release checkout and workflows/post-workout.md
+   as directed in the bundled SKILL.md.
 
 One summary in chat
 Use the user's timezone for GARMIN_BRIEF_TZ. Reuse existing Garmin access;

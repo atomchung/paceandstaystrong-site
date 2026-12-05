@@ -1,6 +1,6 @@
 # Pace & Stay Strong
 
-Public static website with separate entries for **Long Run Hybrid Coach** and **PacePal**. PacePal uses `pacepal.html`, `zh/pacepal.html` and the plain-text agent handoff `pacepal-agent.txt`. The handoff resolves the assistant kit from the same site using `downloads/pacepal-recovery.json`. Keep the candidate pages, guide and kit together in a private preview until final owner acceptance.
+Public static website with separate entries for **Long Run Hybrid Coach** and **PacePal**. PacePal uses `pacepal.html`, `zh/pacepal.html` and the plain-text agent handoff `pacepal-agent.txt`. The handoff resolves the assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product pages, guide, manifest and matching verified archive together.
 
 Long Run Hybrid Coach is an independent, Intervals-first, device-agnostic running and
 strength coaching project. This repository publishes the short public product overview,
