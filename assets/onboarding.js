@@ -13,6 +13,11 @@ for (const button of document.querySelectorAll('[data-copy]')) {
     try {
       await navigator.clipboard.writeText(target.textContent.trim());
       status.textContent = chinese ? '已複製' : 'Copied';
+      if (button.dataset.pacepalMode) {
+        document.dispatchEvent(new CustomEvent('pacepal:message-copied', {
+          detail: button.dataset.pacepalMode
+        }));
+      }
     } catch {
       const selection = window.getSelection();
       const range = document.createRange();
