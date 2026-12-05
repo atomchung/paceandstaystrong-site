@@ -17,10 +17,12 @@ Standard library only, no build step. Run it from the repository root.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
 import xml.etree.ElementTree as ET
+import zipfile
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -195,6 +197,38 @@ def check_crawler_files(alternates: dict[str, dict[str, str]]) -> None:
             problems.append(f"llms.txt: {url} has no page")
 
 
+def check_pacepal_release() -> None:
+    """Keep the two entry pages and the downloadable kit on the same release."""
+    manifest = ROOT / "downloads" / "pacepal-recovery.json"
+    try:
+        release = json.loads(manifest.read_text())
+        filename = release["archive"]
+        if not isinstance(filename, str) or Path(filename).name != filename:
+            raise ValueError("archive must name a file in the downloads directory")
+        archive = manifest.parent / filename
+        if hashlib.sha256(archive.read_bytes()).hexdigest() != release["sha256"]:
+            raise ValueError("archive SHA-256 differs from the website manifest")
+        with zipfile.ZipFile(archive) as bundle:
+            internal = json.loads(bundle.read("release-manifest.json"))
+        if internal["source_commit"] != release["source_commit"]:
+            raise ValueError("archive and website point to different source commits")
+        version = release["watch_face_version"]
+        guide = (ROOT / "pacepal-agent.txt").read_text()
+        if version not in guide or "./downloads/pacepal-recovery.json" not in guide:
+            raise ValueError("assistant guide must identify the release and its download")
+        for page in (ROOT / "pacepal.html", ROOT / "zh" / "pacepal.html"):
+            content = page.read_text()
+            if version not in content:
+                fail(page, f"missing watch face version {version}")
+            for message in ("start-message", "watch-message"):
+                match = re.search(rf'<p id="{message}"[^>]*>(.*?)</p>', content, re.S)
+                link = re.search(r'<a data-guide-url href="([^"]+)"', match[1]) if match else None
+                if not link or (page.parent / link[1]).resolve() != ROOT / "pacepal-agent.txt":
+                    fail(page, f"{message} must link to the guide on this website")
+    except (OSError, ValueError, TypeError, KeyError, zipfile.BadZipFile) as exc:
+        fail(manifest, str(exc))
+
+
 def main() -> int:
     all_pages = pages()
     ids = {p: set(ID.findall(p.read_text())) for p in all_pages}
@@ -270,6 +304,7 @@ def main() -> int:
             fail(page, "the retired demo URL still loads the interactive client")
 
     check_crawler_files(alternates)
+    check_pacepal_release()
 
     if problems:
         print(f"{len(problems)} problem(s):", file=sys.stderr)
