@@ -1,5 +1,9 @@
 // Optional helpers: setup instructions and selectable text also work without JS.
 const chinese = document.documentElement.lang === 'zh-Hant';
+// Keep copied instructions on the same site, including a private local preview.
+for (const guide of document.querySelectorAll('a[data-guide-url]')) {
+  guide.textContent = guide.href;
+}
 for (const button of document.querySelectorAll('[data-copy]')) {
   const target = document.getElementById(button.dataset.copy);
   if (!target) continue;

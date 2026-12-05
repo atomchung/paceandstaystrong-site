@@ -12,8 +12,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:3px solid #3
 header {background:#080908;color:var(--paper)}
 nav,.links,.brand,.actions {display:flex;align-items:center;gap:22px}
 nav {justify-content:space-between;min-height:74px;border-bottom:1px solid #37342f}
-.brand {gap:9px;font:700 32px Barlow,sans-serif;text-decoration:none}
-.brand img {width:34px;height:39px;object-fit:contain}
+.brand {display:block;flex:0 0 auto;text-decoration:none}
+.brand img,.hero-copy h1 img {display:block;height:auto;background:var(--paper);border-radius:.12em}
+.brand img {width:clamp(88px,24vw,120px);padding:7px 9px}
+.hero-copy h1 img {width:min(100%,340px);padding:13px 16px}
+.foot > img {width:94px;height:auto}
 .links a {font-size:.88rem;text-decoration:none}
 .links a:hover {text-decoration:underline}
 
@@ -61,3 +64,5 @@ details p {margin:12px 0;max-width:66ch}
  .watch-film {width:min(100%,264px)}
  .steps {gap:22px}
 }
+
+.message a {overflow-wrap:anywhere}

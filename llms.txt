@@ -2,7 +2,7 @@
 
 ## PacePal
 
-[PacePal](https://paceandstaystrong.com/pacepal.html) · [繁體中文](https://paceandstaystrong.com/zh/pacepal.html) · [Agent setup guide](https://paceandstaystrong.com/pacepal-agent.txt). A Garmin journey watch face with an optional recovery assistant. The assistant can also be used in private chat on its own. Use the PacePal guide for setup, availability, credentials and delivery checks.
+[PacePal](/pacepal.html) · [繁體中文](/zh/pacepal.html) · [Agent setup guide](/pacepal-agent.txt). A Garmin journey watch face with an optional recovery assistant. The assistant can also be used in private chat on its own. Use the PacePal guide for setup, availability, credentials and delivery checks.
 
 ## Long Run Hybrid Coach
 
