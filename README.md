@@ -67,6 +67,11 @@ the navigation rather than served by it.
 
 ### The four listing URLs
 
+The Coach's own page is `coach.html`; the plugin resubmission lists `coach.html` as its
+homepage. Until that listing is approved, `/` keeps the Coach homepage so the URL under review
+does not change. The brand homepage that presents both products replaces `/` only after the
+approval, and from then on `/#setup` must forward to `coach.html#setup`.
+
 `/`, `/privacy.html`, `/terms.html`, and `/support.html` are registered with an app platform
 under review. They must keep answering at those exact paths in English. Adding a translation
 under `zh/` does not move them; renaming, redirecting, or turning any of the four into a
