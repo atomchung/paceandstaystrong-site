@@ -1,6 +1,19 @@
 # Pace & Stay Strong
 
-Public static website with separate entries for **Long Run Hybrid Coach** and **PacePal**. PacePal uses `pacepal.html`, `zh/pacepal.html` and the plain-text agent handoff `pacepal-agent.txt`. The handoff resolves the assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product pages, guide, manifest and matching verified archive together.
+Public static website for Pace & Stay Strong, an independent training platform with two
+products:
+
+- **Long Run Hybrid Coach** (`coach.html`): the AI running-and-strength coach. The PacePal Run
+  Garmin data field (`pacepal-run.html`) is a Coach add-on; its source lives in the Coach
+  repository under `entrypoints/garmin-live`.
+- **PacePal** (`pacepal.html`, `zh/pacepal.html`): the Garmin journey watch face and its
+  optional recovery assistant. The plain-text agent handoff `pacepal-agent.txt` resolves the
+  assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product
+  pages, guide, manifest and matching verified archive together.
+
+`privacy.html`, `terms.html` and `support.html` are written for the Coach. Each opens with a
+`#pacepal` scope note pointing PacePal readers to the PacePal page and the Wrist Bridge policy.
+The rest of this README describes the Coach pages unless it names PacePal.
 
 Long Run Hybrid Coach is an independent, Intervals-first, device-agnostic running and
 strength coaching project. This repository publishes the short public product overview,
