@@ -148,7 +148,7 @@ def check_structured_data(page: Path, text: str) -> None:
                 fail(page, f"FAQPage JSON-LD has {len(declared)} entries, the visible FAQ has {len(parser.entries)}")
 
     app = by_type.get("SoftwareApplication")
-    if page.name == "index.html" and not app:
+    if page.name == "coach.html" and not app:
         fail(page, "missing SoftwareApplication JSON-LD")
     if app and "aggregateRating" in app:
         fail(page, "SoftwareApplication JSON-LD claims a rating; there are no reviews to cite")
