@@ -32,7 +32,7 @@ SITE = "https://paceandstaystrong.com/"
 # Registered with an app platform under review. These paths cannot move.
 LISTING_PATHS = ("index.html", "privacy.html", "terms.html", "support.html")
 
-MIRRORED = ("index.html", "start.html", "privacy.html", "terms.html", "support.html", "demo.html", "pacepal-run.html", "pacepal.html", "agents.html")
+MIRRORED = ("index.html", "coach.html", "start.html", "privacy.html", "terms.html", "support.html", "demo.html", "pacepal-run.html", "pacepal.html", "agents.html")
 
 # Published demo URLs remain as redirects to the connected product.
 DEMO_PAGES = ("demo.html", "zh/demo.html")
@@ -298,7 +298,7 @@ def main() -> int:
         if not page.is_file():
             continue
         text = page.read_text()
-        if '<meta http-equiv="refresh" content="0; url=index.html#setup">' not in text:
+        if '<meta http-equiv="refresh" content="0; url=coach.html#setup">' not in text:
             fail(page, "the retired demo URL must redirect to setup")
         if any(marker in text for marker in ("data-endpoint", "assets/demo.js", "<form")):
             fail(page, "the retired demo URL still loads the interactive client")
