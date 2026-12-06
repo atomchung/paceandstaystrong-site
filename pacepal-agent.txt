@@ -25,7 +25,7 @@ Get the matching kit
    A Git-backed routine uses the release checkout and workflows/post-workout.md
    as directed in the bundled SKILL.md.
 
-One summary in chat (always first)
+One summary in chat (chat-only path)
 Use the user's timezone for GARMIN_BRIEF_TZ. Reuse existing Garmin access;
 for first setup direct the user to https://connect.garmin.com/app/settings/personalApiToken
 to create their own key and enter it privately as GARMIN_PERSONAL_API_KEY.
@@ -36,18 +36,21 @@ and yesterday's workouts) and give an actionable summary for today in the user's
 language. Mark missing readings individually. Finish a one-off request here.
 It requires no watch, card write, weekly plan or scheduled job.
 
-Cards on a watch
-Read existing choices with python3 scripts/brief.py services status. If already
-paired, run python3 scripts/brief.py watch-status and reuse the pairing. For a
-new pairing, in the phone's Connect IQ Store select the installed PacePal face,
-open Settings, enable "2. Enable Agent Mode", save, wait ~10s and reopen.
-The same private assistant can accept the single-use eight-character pairing code
+Cards on a watch (keep Garmin key + pairing back-to-back)
+Read existing choices with python3 scripts/brief.py services status. Complete
+Garmin key verification above and watch pairing back-to-back without inserting
+a long recovery summary detour between them, so the user does not drop off
+before pairing. If already paired, run python3 scripts/brief.py watch-status
+and reuse the pairing. For a new pairing, in the phone's Connect IQ Store
+select the installed PacePal face, open Settings, enable "2. Enable Agent Mode",
+save, wait ~10s and reopen. Accept the single-use eight-character pairing code
 from step 3 within 15 minutes via python3 scripts/brief.py pair --code <CODE>.
 Offer the Wrist Bridge /p web page only when a host cannot persist a local token
-file and must store WRIST_BRIDGE_TOKEN in Secrets. For a requested first-card
-test run python3 scripts/brief.py check --bridge. Its setup card TTL covers the
-expected sync window; let the wearer know they can hold the center of the watch
-face to trigger a sync within 5 minutes, then confirm SETUP OK or 連線成功.
+file and must store WRIST_BRIDGE_TOKEN in Secrets. Once paired, run
+python3 scripts/brief.py check --bridge (its setup card TTL covers the expected
+sync window) and then deliver the full baseline-backed morning --preview summary
+in chat. Let the wearer know they can hold the center of the watch face to
+trigger a sync within 5 minutes, then confirm SETUP OK or 連線成功.
 Keep the Bridge receipt and physical display distinct.
 
 Daily use
