@@ -25,41 +25,45 @@ Get the matching kit
    A Git-backed routine uses the release checkout and workflows/post-workout.md
    as directed in the bundled SKILL.md.
 
-One summary in chat
+One summary in chat (always first)
 Use the user's timezone for GARMIN_BRIEF_TZ. Reuse existing Garmin access;
 for first setup direct the user to https://connect.garmin.com/app/settings/personalApiToken
 to create their own key and enter it privately as GARMIN_PERSONAL_API_KEY.
 From the kit run python3 scripts/brief.py check. For a live account verify
 key_verified=true before reading. Run python3 scripts/brief.py morning --preview
-and report the date and available sleep, overnight HRV and resting heart rate
-in the user's language. Mark missing readings individually. Finish the one-off
-request in chat. It requires no watch, card write, weekly plan or scheduled job.
+(which returns personal baselines, sleep need, HRV range, resting HR, Body Battery,
+and yesterday's workouts) and give an actionable summary for today in the user's
+language. Mark missing readings individually. Finish a one-off request here.
+It requires no watch, card write, weekly plan or scheduled job.
 
 Cards on a watch
 Read existing choices with python3 scripts/brief.py services status. If already
 paired, run python3 scripts/brief.py watch-status and reuse the pairing. For a
 new pairing, in the phone's Connect IQ Store select the installed PacePal face,
-open Settings, enable Agent Mode, save and reopen. The same private assistant
-can accept the single-use eight-character pairing code within 15 minutes.
-From the kit run python3 scripts/brief.py pair --code <CODE>. The bundled
-README.md (繁體中文) and README.en.md describe the alternative pairing page
-for hosts that keep secrets as environment variables. Verify Garmin as above.
-For a requested first-card test run python3 scripts/brief.py check --bridge.
-It writes a temporary setup card in the day slot. A positive test_card_ver
-means Bridge accepted it. After sync, ask the wearer to hold the center and
-confirm SETUP OK or 連線成功. Keep the receipt and physical display distinct.
+open Settings, enable "2. Enable Agent Mode", save, wait ~10s and reopen.
+The same private assistant can accept the single-use eight-character pairing code
+from step 3 within 15 minutes via python3 scripts/brief.py pair --code <CODE>.
+Offer the Wrist Bridge /p web page only when a host cannot persist a local token
+file and must store WRIST_BRIDGE_TOKEN in Secrets. For a requested first-card
+test run python3 scripts/brief.py check --bridge. Its setup card TTL covers the
+expected sync window; let the wearer know they can hold the center of the watch
+face to trigger a sync within 5 minutes, then confirm SETUP OK or 連線成功.
+Keep the Bridge receipt and physical display distinct.
 
 Daily use
-For ongoing use start with private morning questions. A weekly plan is optional.
-Use existing accepted choices, ask only for what is missing and leave existing
-host jobs in place. Advice about suitable activity can use recorded history
-without creating a scheduled session. If the user does something else, review
-the actual workout. Refer to the bundled SKILL.md for morning completion,
-optional quiet wrist delivery, workout recaps and bedtime cards. Reuse the same
-published morning assessment in chat and on the wrist. A received bedtime goal
-and detail remain readable until the next valid morning card reaches the watch.
-Journal answers stay in private chat and storage. For a user-requested schedule,
-check the actual enabled host job, timezone and next run before promising it.
+For ongoing use start light with the two default private morning questions
+(symptoms and feel_today); add habit questions later when the user wants them.
+A weekly plan is optional. Use existing accepted choices, ask only for what is
+missing and leave existing host jobs in place. Advice about suitable activity
+can use recorded history without creating a scheduled session. If the user does
+something else, review the actual workout. Refer to the bundled SKILL.md for
+morning completion (including dynamic watch pose/tone via --recovery-score or
+--state), optional quiet wrist delivery, workout recaps and bedtime cards. Reuse
+the same published morning assessment in chat and on the wrist. A received
+bedtime goal and detail remain readable until the next valid morning card reaches
+the watch. Journal answers stay in private chat and storage. For a user-requested
+schedule, check the actual enabled host job, timezone and next run before
+promising it.
 
 Host evidence
 Grok Bot has delivered real morning and bedtime cards on a Forerunner 570.
