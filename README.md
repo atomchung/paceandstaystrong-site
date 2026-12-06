@@ -1,6 +1,19 @@
 # Pace & Stay Strong
 
-Public static website with separate entries for **Long Run Hybrid Coach** and **PacePal**. PacePal uses `pacepal.html`, `zh/pacepal.html` and the plain-text agent handoff `pacepal-agent.txt`. The handoff resolves the assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product pages, guide, manifest and matching verified archive together.
+Public static website for Pace & Stay Strong, an independent training platform with two
+products:
+
+- **Long Run Hybrid Coach** (`coach.html`): the AI running-and-strength coach. The PacePal Run
+  Garmin data field (`pacepal-run.html`) is a Coach add-on; its source lives in the Coach
+  repository under `entrypoints/garmin-live`.
+- **PacePal** (`pacepal.html`, `zh/pacepal.html`): the Garmin journey watch face and its
+  optional recovery assistant. The plain-text agent handoff `pacepal-agent.txt` resolves the
+  assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product
+  pages, guide, manifest and matching verified archive together.
+
+`privacy.html`, `terms.html` and `support.html` are written for the Coach. Each opens with a
+`#pacepal` scope note pointing PacePal readers to the PacePal page and the Wrist Bridge policy.
+The rest of this README describes the Coach pages unless it names PacePal.
 
 Long Run Hybrid Coach is an independent, Intervals-first, device-agnostic running and
 strength coaching project. This repository publishes the short public product overview,
@@ -66,6 +79,11 @@ the navigation rather than served by it.
    `assets/styles.css` rather than being repeated per page.
 
 ### The four listing URLs
+
+The Coach's own page is `coach.html`; the plugin resubmission lists `coach.html` as its
+homepage. Until that listing is approved, `/` keeps the Coach homepage so the URL under review
+does not change. The brand homepage that presents both products replaces `/` only after the
+approval, and from then on `/#setup` must forward to `coach.html#setup`.
 
 `/`, `/privacy.html`, `/terms.html`, and `/support.html` are registered with an app platform
 under review. They must keep answering at those exact paths in English. Adding a translation

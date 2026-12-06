@@ -212,7 +212,7 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
 .doc-body h3 { margin: 1.5rem 0 .6rem; }
 .doc-body li { margin: .5rem 0; }
 .doc-body ul, .doc-body ol { padding-left: 1.4rem; }
-.notice, .connection-help, .lang-note { padding: 1.15rem 1.35rem; border-left: 3px solid var(--coral); background: #eeede2; }
+.notice, .connection-help, .lang-note, .scope-note { padding: 1.15rem 1.35rem; border-left: 3px solid var(--coral); background: #eeede2; }
 .connection-help h2 { margin-top: 0; }
 .redirect { max-width: 780px; margin-block: 10vh; }
 .redirect header { margin-bottom: 1.4rem; }
