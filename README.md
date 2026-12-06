@@ -11,8 +11,9 @@ products:
   assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product
   pages, guide, manifest and matching verified archive together.
 
-`privacy.html`, `terms.html` and `support.html` are written for the Coach. Each opens with a
-`#pacepal` scope note pointing PacePal readers to the PacePal page and the Wrist Bridge policy.
+`terms.html` covers both products: sections 1 to 12 the Coach, section 13 (`#pacepal-terms`)
+PacePal. `privacy.html` and `support.html` are written for the Coach and open with a `#pacepal`
+scope note pointing PacePal readers to the PacePal page and the Wrist Bridge policy.
 The rest of this README describes the Coach pages unless it names PacePal.
 
 Long Run Hybrid Coach is an independent, Intervals-first, device-agnostic running and
