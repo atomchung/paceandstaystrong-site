@@ -27,7 +27,7 @@
   <main class="wrap document" id="main">
     <header class="doc-banner"><div><span class="eyebrow">Long Run Hybrid Coach</span>
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: 4 December 2026 · Operated by an independent developer in Taiwan.</p>
+      <p class="meta">Last updated: 6 December 2026 · Operated by an independent developer in Taiwan.</p>
     </div><img src="assets/cast/denim-cactus.webp" width="477" height="575" alt=""></header>
     <div class="doc-body">
 <p>This policy explains what Long Run Hybrid Coach processes, why it is needed, where it goes, and how to revoke access or delete product-held data.</p>
@@ -73,6 +73,17 @@
 
     <h2>4. Connected platform</h2>
     <p>Long Run Hybrid Coach reads from and writes to Intervals.icu under the authorization scopes you grant. Intervals.icu handles that data under its own terms and privacy policy. The product does not sell training data, use it for advertising, or write completed activities or wellness records.</p>
+    <h3 id="intervals-permissions">Permissions requested from Intervals.icu</h3>
+    <p>When you connect, Intervals.icu shows the permissions below before you approve. Each one is used only for the purpose listed here.</p>
+    <table>
+      <tr><th>Permission</th><th>Requested by</th><th>What it is used for</th></tr>
+      <tr><td>Activities (read)</td><td>Both entries</td><td>Read completed-activity summaries to compare planned training with what you actually did. Where Intervals.icu supplies the recording device or source, such as a Garmin watch, the coach keeps that attribution with the activity.</td></tr>
+      <tr><td>Wellness (read)</td><td>Full coach service only</td><td>Read available recovery summaries such as sleep, resting heart rate and HRV to inform coaching judgment. The OpenAI Plugin entry does not request this permission.</td></tr>
+      <tr><td>Calendar (read and update)</td><td>Both entries</td><td>Read planned workouts to avoid conflicts, and add, move or remove only the workouts this product created after you confirm the exact change in the conversation.</td></tr>
+      <tr><td>Athlete settings (read and update)</td><td>Both entries</td><td>Read your sport settings, such as threshold pace and zones, so workout targets match them. The only write fills a missing Run threshold pace during a calendar delivery you already confirmed; an existing value is never overwritten.</td></tr>
+    </table>
+    <p>Through the AI interface you choose, the coach's tool results — including these activity summaries — are processed by that interface's AI provider (section 3). Removing this application in your Intervals.icu settings ends all future reads and writes.</p>
+    <p><strong>Cost:</strong> Long Run Hybrid Coach is currently free. Intervals.icu offers free accounts. Your AI platform's own usage limits and subscription fees still apply.</p>
 
     <h2>5. Retention, correction, and deletion</h2>
     <p>Training state for each service entry is retained until account-data deletion. Supported athlete-reported records can be corrected or retracted through the coach; product-held data can be exported through the coach or requested by email. Whole-account deletion follows the written request process on the <a href="support.html#data-by-email">support page</a>. Requests should identify the service entry concerned.</p>
