@@ -443,3 +443,20 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
   .agent-option > summary span { grid-area: 2 / 1 / 3 / 3; }
   .agent-option > summary::after { grid-area: 1 / 2; }
 }
+
+/* Brand homepage: two products side by side, then a comparison table */
+.product-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.product-grid .film-still img { aspect-ratio: 1.6; }
+.product-grid .fine { margin-top: .4rem; font-size: .92rem; }
+#compare { padding-block: 1rem 4.5rem; }
+.compare-table { overflow-x: auto; }
+.compare-table table { width: 100%; border-collapse: collapse; min-width: 32rem; }
+.compare-table th, .compare-table td { padding: .85rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid #d2d6c8; }
+.compare-table thead th { font-size: .95rem; }
+.compare-table tbody th { width: 22%; color: var(--soft); font-weight: 600; }
+@media (max-width: 650px) {
+  .product-grid { grid-template-columns: 1fr; }
+  .compare-table table { min-width: 0; font-size: .9rem; }
+  .compare-table th, .compare-table td { padding: .7rem .45rem; }
+  .compare-table tbody th { width: 26%; }
+}
