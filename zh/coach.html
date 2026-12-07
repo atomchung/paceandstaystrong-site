@@ -46,6 +46,14 @@
         },
         {
           "@type": "Question",
+          "name": "ChatGPT Plugin 跟完整版差在哪？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT Plugin 從 ChatGPT 目錄安裝。完整版是本頁的 MCP 伺服器網址，加進 Claude、ChatGPT 或其他 AI 助理使用。 兩者都讀 Intervals.icu 裡已完成的活動（日期、運動類型、時間、距離、配速、運動心率與訓練負荷），維持一份 28 天計畫，存檔前先給你看預覽，確認後把課寫進 Intervals.icu 日曆。兩者都能配對 PacePal Run 手錶欄位；用 Plugin 時，請教練給一組代碼，貼到欄位設定裡。 只有完整版讀恢復資料：睡眠、HRV、靜息心率、身體量測，以及你回報的症狀。所以 Plugin 向 Intervals.icu 要三項權限，完整版要四項。 兩者各自保存課表。在 Plugin 排的計畫不會出現在完整版，反過來也一樣。 想讓教練參考睡眠與恢復，或在 ChatGPT 以外的助理使用，就用完整版：照上面的六個步驟，在第四步加入伺服器網址。在 ChatGPT 裡完整版要用自訂連接器加入，能不能用取決於你的方案，請見支援的 Agent。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "開始之前需要準備什麼？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -199,6 +207,7 @@
             <button type="button" class="copy-button" data-copy="connection-url" aria-label="複製連接網址" hidden>複製</button><span class="copy-status" role="status" aria-live="polite"></span>
           </div>
           <a class="agent-guide-link" id="other-agents" href="agents.html">支援的 Agent <span aria-hidden="true">→</span></a>
+          <p class="fine" id="chatgpt-plugin">用 ChatGPT？也可以直接從 ChatGPT 目錄<a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">安裝教練 Plugin</a>，不用貼伺服器網址。<a href="#plugin-or-full">跟完整版差在哪</a>。</p>
           <details class="setup-guide">
             <summary>連接教練的六個步驟</summary>
             <div class="setup-content">
@@ -246,6 +255,14 @@
             <details>
               <summary>這是一個要安裝的 app 嗎？</summary>
               <p>不是。它就在你的 AI 助理裡。第一次連上教練後，就能直接在對話裡討論訓練。沒有東西要下載，這裡也不用另外註冊帳號。你的計畫在教練那裡，課表會落到你的 Intervals.icu 日曆。</p>
+            </details>
+            <details id="plugin-or-full">
+              <summary>ChatGPT Plugin 跟完整版差在哪？</summary>
+              <p>ChatGPT Plugin 從 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">ChatGPT 目錄</a>安裝。完整版是本頁的 MCP 伺服器網址，加進 Claude、ChatGPT 或其他 AI 助理使用。</p>
+              <p>兩者都讀 Intervals.icu 裡已完成的活動（日期、運動類型、時間、距離、配速、運動心率與訓練負荷），維持一份 28 天計畫，存檔前先給你看預覽，確認後把課寫進 Intervals.icu 日曆。兩者都能配對 PacePal Run 手錶欄位；用 Plugin 時，請教練給一組代碼，貼到欄位設定裡。</p>
+              <p>只有完整版讀恢復資料：睡眠、HRV、靜息心率、身體量測，以及你回報的症狀。所以 Plugin 向 Intervals.icu 要三項權限，完整版要四項。</p>
+              <p>兩者各自保存課表。在 Plugin 排的計畫不會出現在完整版，反過來也一樣。</p>
+              <p>想讓教練參考睡眠與恢復，或在 ChatGPT 以外的助理使用，就用完整版：照上面的六個步驟，在第四步加入伺服器網址。在 ChatGPT 裡完整版要用自訂連接器加入，能不能用取決於你的方案，請見<a href="agents.html#chatgpt">支援的 Agent</a>。</p>
             </details>
             <details>
               <summary>開始之前需要準備什麼？</summary>

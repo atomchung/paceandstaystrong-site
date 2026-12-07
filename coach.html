@@ -46,6 +46,14 @@
         },
         {
           "@type": "Question",
+          "name": "How does the ChatGPT Plugin differ from the full Coach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ChatGPT Plugin installs from the ChatGPT directory. The full Coach is the MCP server URL on this page, which you add to Claude, ChatGPT or another AI agent. Both read your completed activities from Intervals.icu (date, sport, duration, distance, pace, exercise heart rate and training load), keep a 28-day plan, preview it before saving, and write confirmed workouts to your Intervals.icu calendar. Both can pair the PacePal Run watch field; in the Plugin you ask the coach for a code and paste it into the field's settings. Only the full Coach reads recovery data: sleep, HRV, resting heart rate, body measurements and symptoms you report. That is why the Plugin asks Intervals.icu for three permissions and the full Coach asks for four. The two keep separate plans. A plan made in the Plugin does not appear in the full Coach, and the other way round. Want the coach to weigh sleep and recovery, or to use it outside ChatGPT? Use the full Coach: follow the six steps above and add the server URL in step 4. In ChatGPT the full Coach is added as a custom connector, which depends on your plan; see Supported agents."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What do I need to start?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -199,6 +207,7 @@
             <button type="button" class="copy-button" data-copy="connection-url" aria-label="Copy connection address" hidden>Copy</button><span class="copy-status" role="status" aria-live="polite"></span>
           </div>
           <a class="agent-guide-link" id="other-agents" href="agents.html">Supported agents <span aria-hidden="true">→</span></a>
+          <p class="fine" id="chatgpt-plugin">Using ChatGPT? You can also <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">install the Coach Plugin</a> from the ChatGPT directory, with no server URL to paste. <a href="#plugin-or-full">How it differs from the full Coach</a>.</p>
           <details class="setup-guide">
             <summary>Set up the coach in six steps</summary>
             <div class="setup-content">
@@ -245,6 +254,14 @@
             <details>
               <summary>Is this an app I install?</summary>
               <p>No. It works in your AI agent. Connect the coach once, then ask it about your training. There is nothing to download and no separate account to create here. Your plan lives in the coach, and your workouts land in your Intervals.icu calendar.</p>
+            </details>
+            <details id="plugin-or-full">
+              <summary>How does the ChatGPT Plugin differ from the full Coach?</summary>
+              <p>The ChatGPT Plugin installs from the <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">ChatGPT directory</a>. The full Coach is the MCP server URL on this page, which you add to Claude, ChatGPT or another AI agent.</p>
+              <p>Both read your completed activities from Intervals.icu (date, sport, duration, distance, pace, exercise heart rate and training load), keep a 28-day plan, preview it before saving, and write confirmed workouts to your Intervals.icu calendar. Both can pair the PacePal Run watch field; in the Plugin you ask the coach for a code and paste it into the field's settings.</p>
+              <p>Only the full Coach reads recovery data: sleep, HRV, resting heart rate, body measurements and symptoms you report. That is why the Plugin asks Intervals.icu for three permissions and the full Coach asks for four.</p>
+              <p>The two keep separate plans. A plan made in the Plugin does not appear in the full Coach, and the other way round.</p>
+              <p>Want the coach to weigh sleep and recovery, or to use it outside ChatGPT? Use the full Coach: follow the six steps above and add the server URL in step 4. In ChatGPT the full Coach is added as a custom connector, which depends on your plan; see <a href="agents.html#chatgpt">Supported agents</a>.</p>
             </details>
             <details>
               <summary>What do I need to start?</summary>
