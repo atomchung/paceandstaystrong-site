@@ -11,15 +11,23 @@ Covers the four things this repository can break silently:
    page or its hreflang alternates, `robots.txt` blocking a path, `llms.txt`
    linking to a page that is gone, or FAQ structured data (JSON-LD) that no
    longer says what the visible FAQ says.
+5. The PacePal assistant kit lagging behind the public assistant: `source_commit`
+   in `downloads/pacepal-recovery.json` must equal `refs/heads/main` of
+   https://github.com/atomchung/pacepal-recovery, read with `git ls-remote`.
+   Pass `--offline` to skip only that remote comparison (no network); every
+   other check still runs. Without the flag an unreachable remote fails.
 
 Standard library only, no build step. Run it from the repository root.
 """
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
+import os
 import re
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
 import zipfile
@@ -28,6 +36,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://paceandstaystrong.com/"
+ASSISTANT_REPO = "https://github.com/atomchung/pacepal-recovery"
 
 # Registered with an app platform under review. These paths cannot move.
 LISTING_PATHS = ("index.html", "privacy.html", "terms.html", "support.html")
@@ -197,7 +206,27 @@ def check_crawler_files(alternates: dict[str, dict[str, str]]) -> None:
             problems.append(f"llms.txt: {url} has no page")
 
 
-def check_pacepal_release() -> None:
+def latest_assistant_commit() -> str:
+    """Return the commit at `refs/heads/main` of the public assistant repository."""
+    last_error = "no attempt made"
+    for _ in range(2):  # one retry
+        try:
+            result = subprocess.run(
+                ["git", "ls-remote", ASSISTANT_REPO, "refs/heads/main"],
+                capture_output=True, text=True, timeout=15, check=False,
+                env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+            )
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            last_error = str(exc)
+            continue
+        fields = result.stdout.split()
+        if result.returncode == 0 and len(fields) >= 2 and re.fullmatch(r"[0-9a-f]{40}", fields[0]):
+            return fields[0]
+        last_error = result.stderr.strip() or "no refs/heads/main in the answer"
+    raise ValueError(last_error)
+
+
+def check_pacepal_release(offline: bool = False) -> None:
     """Keep the two entry pages and the downloadable kit on the same release."""
     manifest = ROOT / "downloads" / "pacepal-recovery.json"
     try:
@@ -225,11 +254,31 @@ def check_pacepal_release() -> None:
                 link = re.search(r'<a data-guide-url href="([^"]+)"', match[1]) if match else None
                 if not link or (page.parent / link[1]).resolve() != ROOT / "pacepal-agent.txt":
                     fail(page, f"{message} must link to the guide on this website")
+        if not offline:
+            try:
+                latest = latest_assistant_commit()
+            except ValueError as exc:
+                raise ValueError(
+                    f"cannot read the latest public assistant release from {ASSISTANT_REPO} ({exc}); "
+                    "check the network, or pass --offline to skip this comparison"
+                ) from exc
+            if release["source_commit"] != latest:
+                raise ValueError(
+                    f"kit is stale: source_commit {release['source_commit']} but the latest public "
+                    f"assistant release (main of {ASSISTANT_REPO}) is {latest}. Rebuild: in pacepal-recovery run "
+                    f"`python3 scripts/release_bundle.py build --commit {latest} --output <new empty dir>`, "
+                    "verify it, zip it as downloads/pacepal-recovery-<first 12 of sha>.zip, "
+                    "and update downloads/pacepal-recovery.json"
+                )
     except (OSError, ValueError, TypeError, KeyError, zipfile.BadZipFile) as exc:
         fail(manifest, str(exc))
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Check the static site before it is pushed.")
+    parser.add_argument("--offline", action="store_true",
+                        help="skip comparing the PacePal kit with the public assistant repository")
+    args = parser.parse_args()
     all_pages = pages()
     ids = {p: set(ID.findall(p.read_text())) for p in all_pages}
     alternates: dict[str, dict[str, str]] = {}
@@ -304,7 +353,7 @@ def main() -> int:
             fail(page, "the retired demo URL still loads the interactive client")
 
     check_crawler_files(alternates)
-    check_pacepal_release()
+    check_pacepal_release(offline=args.offline)
 
     if problems:
         print(f"{len(problems)} problem(s):", file=sys.stderr)

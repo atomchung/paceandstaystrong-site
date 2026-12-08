@@ -9,7 +9,9 @@ products:
 - **PacePal** (`pacepal.html`, `zh/pacepal.html`): the Garmin journey watch face and its
   optional recovery assistant. The plain-text agent handoff `pacepal-agent.txt` resolves the
   assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product
-  pages, guide, manifest and matching verified archive together.
+  pages, guide, manifest and matching verified archive together. `scripts/check-site.py` fails
+  when the manifest's `source_commit` is not the current `main` of the public assistant repository
+  (read with `git ls-remote`); `--offline` skips only that comparison.
 
 `terms.html`, `privacy.html` and `support.html` are shared by both products. Each keeps the
 Coach sections first and adds one PacePal section: terms section 13 (`#pacepal-terms`), privacy
