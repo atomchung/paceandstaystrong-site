@@ -11,12 +11,7 @@ Install with Git
    before starting account setup.
 2. Clone https://github.com/atomchung/pacepal-recovery into a private
    directory. If a Git checkout already exists, run
-   git pull --ff-only origin main in it instead. An older installation that is
-   not a Git checkout moves to a fresh clone. The saved setup stays in the
-   state directory, and the Garmin key and Wrist Bridge token stay in the
-   host's secrets or ~/.config/garmin, so do not pair again. Move any personal
-   file kept inside the old directory, such as a journal or plan, then point
-   the host jobs at the new checkout.
+   git pull --ff-only origin main in it instead.
 3. Read SKILL.md in the checkout and run every command below from it. The
    bilingual guides are README.md (繁體中文) and README.en.md, also at
    https://atomchung.github.io/pacepal-recovery/.
