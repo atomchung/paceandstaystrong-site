@@ -5,31 +5,27 @@ works on its own. The official PacePal 1.1.6 watch face supports optional Agent
 Mode. PacePal Run is a separate running data field. Recovery's private notes
 and optional plan are separate from the Long Run Hybrid Coach plan.
 
-Get the matching kit
-1. Resolve ./downloads/pacepal-recovery.json against the URL of THIS guide.
-   Read its archive filename, SHA-256 and source_commit. Download the archive
-   from that manifest's directory on the same website. The site package
-   contains SKILL.md, both setup guides, the Python scripts and sample data.
-2. Compare the downloaded archive's SHA-256 with the manifest before opening it.
-   Extract into an empty private directory. Check that release-manifest.json
-   names the same source_commit. From that directory run
-   python3 scripts/release_bundle.py verify .
-   Read the bundled SKILL.md. Use the verified scripts there. Keep the user's
-   existing state, secrets and pairing when updating. Use an existing matching
-   installation if available.
-3. Check Python 3.9+, HTTPS and private secret storage before requesting any
-   credentials. The public source and bilingual guides are at
-   https://github.com/atomchung/pacepal-recovery and
-   https://atomchung.github.io/pacepal-recovery/. If the host cannot run the
-   kit, explain which capability is missing before starting account setup.
-   A Git-backed routine uses the release checkout and workflows/post-workout.md
-   as directed in the bundled SKILL.md.
+Install with Git
+1. Check Python 3.9+, Git, HTTPS and private secret storage before requesting
+   any credentials. If the host lacks one, explain which capability is missing
+   before starting account setup.
+2. Clone https://github.com/atomchung/pacepal-recovery into a private
+   directory. If a Git checkout already exists, run
+   git pull --ff-only origin main in it instead. An older installation that is
+   not a Git checkout moves to a fresh clone. The saved setup stays in the
+   state directory, and the Garmin key and Wrist Bridge token stay in the
+   host's secrets or ~/.config/garmin, so do not pair again. Move any personal
+   file kept inside the old directory, such as a journal or plan, then point
+   the host jobs at the new checkout.
+3. Read SKILL.md in the checkout and run every command below from it. The
+   bilingual guides are README.md (繁體中文) and README.en.md, also at
+   https://atomchung.github.io/pacepal-recovery/.
 
 One summary in chat
 Use the user's timezone for GARMIN_BRIEF_TZ. Reuse existing Garmin access;
 for first setup direct the user to https://connect.garmin.com/app/settings/personalApiToken
 to create their own key and enter it privately as GARMIN_PERSONAL_API_KEY.
-From the kit run python3 scripts/brief.py check. For a live account verify
+Run python3 scripts/brief.py check. For a live account verify
 key_verified=true before reading. Run python3 scripts/brief.py morning --preview
 and report the date and available sleep, overnight HRV and resting heart rate
 in the user's language. Mark missing readings individually. Finish the one-off
@@ -41,29 +37,29 @@ paired, run python3 scripts/brief.py watch-status and reuse the pairing. For a
 new pairing, in the phone's Connect IQ Store select the installed PacePal face,
 open Settings, enable Agent Mode, save and reopen. The same private assistant
 can accept the single-use eight-character pairing code within 15 minutes.
-From the kit run python3 scripts/brief.py pair --code <CODE>. The bundled
-README.md (繁體中文) and README.en.md describe the alternative pairing page
+Run python3 scripts/brief.py pair --code <CODE>. README.md (繁體中文) and
+README.en.md describe the alternative pairing page
 for hosts that keep secrets as environment variables. Verify Garmin as above.
 For a requested first-card test run python3 scripts/brief.py check --bridge.
 It writes a temporary setup card in the day slot. A positive test_card_ver
 means Bridge accepted it. After sync, ask the wearer to hold the center and
 confirm SETUP OK or 連線成功. Keep the receipt and physical display distinct.
 Pair right after the Garmin key check, with no long summary in between. Then
-give the chat summary and publish the first real card the same day, as the
-bundled SKILL.md step 1c directs: before 17:55 local a morning card, from 17:55
+give the chat summary and publish the first real card the same day, as
+SKILL.md step 1c directs: before 17:55 local a morning card, from 17:55
 on a bedtime card. Until then the face shows only SETUP OK. Add no onboarding
 text to the card.
 
 Daily use
 For ongoing use, setup ends only after the baseline jobs exist. Create them as
-the bundled SKILL.md step "Create the baseline schedule" directs, without
+SKILL.md step "Create the baseline schedule" directs, without
 waiting for the user to ask: ask the usual wake time, create the jobs, then
 report each next run and how to change or stop it. A one-off summary creates no
 job. Leave existing host jobs in place. Check the actual enabled host job,
 timezone and next run before promising it. Start with private morning questions;
 never schedule them. A weekly plan is optional. Advice about suitable activity
 can use recorded history without creating a scheduled session. If the user does
-something else, review the actual workout. Refer to the bundled SKILL.md for
+something else, review the actual workout. Refer to SKILL.md for
 morning completion, wrist delivery, workout recaps and bedtime cards. Reuse the
 same published morning assessment in chat and on the wrist. Journal answers stay
 in private chat and storage.
@@ -73,12 +69,12 @@ Grok Bot has delivered real morning and bedtime cards on a Forerunner 570.
 On watch version 1.1.5 the wearer read a manually resent workout recap. For an
 automatic recap verify the event, the matching host run, the Bridge card
 version and wrist display. The complete live automatic route awaits acceptance.
-Dot has run the kit and a one-time scheduled check with synthetic records and
+Dot has run the assistant and a one-time scheduled check with synthetic records and
 simulated wrist readback. Its persistent live credentials, recurring delivery
 and physical wrist flow await acceptance. Use only a trigger the host supports.
 
 Private testing
-For an isolated acceptance run, use tests/fixture_sample.json from the kit
+For an isolated acceptance run, use tests/fixture_sample.json from the checkout
 as GARMIN_BRIEF_FIXTURE, an empty temporary home, GARMIN_BRIEF_TZ=Asia/Taipei
 and morning --preview --now 2026-12-01T08:00:00+08:00. Fixture mode reports
 key_source=fixture and does not verify a live Garmin key. Use an isolated
