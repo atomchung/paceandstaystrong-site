@@ -7,11 +7,10 @@ products:
   Garmin data field (`pacepal-run.html`) is a Coach add-on; its source lives in the Coach
   repository under `entrypoints/garmin-live`.
 - **PacePal** (`pacepal.html`, `zh/pacepal.html`): the Garmin journey watch face and its
-  optional recovery assistant. The plain-text agent handoff `pacepal-agent.txt` resolves the
-  assistant kit from the same site using `downloads/pacepal-recovery.json`. Publish the product
-  pages, guide, manifest and matching verified archive together. `scripts/check-site.py` fails
-  when the manifest's `source_commit` is not the current `main` of the public assistant repository
-  (read with `git ls-remote`); `--offline` skips only that comparison.
+  optional recovery assistant. The plain-text agent handoff `pacepal-agent.txt` tells the user's
+  assistant to clone https://github.com/atomchung/pacepal-recovery with Git and follow its
+  SKILL.md, so the site never repackages the assistant. `scripts/check-site.py` checks that both
+  PacePal pages name the watch face version the guide names and link to the guide.
 
 `terms.html`, `privacy.html` and `support.html` are shared by both products. Each keeps the
 Coach sections first and adds one PacePal section: terms section 13 (`#pacepal-terms`), privacy
