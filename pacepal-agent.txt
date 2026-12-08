@@ -1,7 +1,7 @@
 PacePal Recovery | Assistant setup
 
 Use the language and destination requested on the product page. The walking face
-works on its own. The official PacePal 1.1.6 watch face supports optional Agent
+works on its own. The official PacePal 1.1.8 watch face supports optional Agent
 Mode. PacePal Run is a separate running data field. Recovery's private notes
 and optional plan are separate from the Long Run Hybrid Coach plan.
 
