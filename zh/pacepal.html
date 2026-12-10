@@ -54,15 +54,15 @@
     <h2>從安裝錶面開始</h2>
     <ol class="steps">
       <li><h3>安裝 PacePal</h3><p>在手機開啟 <a href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b" data-pacepal-link="connect_iq">Connect IQ 商店</a>，選相容手錶並安裝 PacePal。正式版 1.1.6 支援 Agent 模式。與 Garmin Connect 同步，再到手錶的錶面選單選用 PacePal。看到大眼，就可以出門走走了。</p></li>
-      <li><h3>想收晨報，再連助理</h3><p>在手機 Connect IQ 選手錶 → 我的錶面 → PacePal → 設定。複製「給 AI 助理的開始訊息」，貼到自己的 Grok Bot 或 OpenAI Dot。若從官網開始，可直接複製下方訊息給同一位助理。首次設定從私人晨間問題開始，想排課再告訴它。</p><details><summary>在這裡複製開始訊息</summary><p id="watch-message" class="message">請依這份指南設定私人晨間問題，將每日建議送到我的 PacePal 錶面。 <a data-guide-url href="../pacepal-agent.txt" data-pacepal-link="ai_guide">助理設定指南</a></p><button type="button" class="btn copy" data-copy="watch-message" data-pacepal-mode="watch" hidden>複製錶面訊息</button> <span role="status"></span></details></li>
-      <li><h3>在錶上確認第一張卡</h3><p>首次配對時，開啟「Agent 模式」並儲存，重開同頁，把「AI 助理配對碼」的八碼交給同一位助理（15 分鐘內有效）。已配對就沿用現況。</p><p>依提示在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect 網頁版</a>建立個人金鑰，存入助理的私密設定。配對後錶上顯示「已配對」，接著收到「連線成功」卡；錶面同步後，長按中間就能打開。當天就收到第一張建議卡：17:55 前配對是晨卡，之後是睡前卡。</p></li>
+      <li><h3>想收晨報，再連助理</h3><p>在手機 Connect IQ 選手錶 → 我的錶面 → PacePal → 設定。複製「給 AI 助理的開始訊息」，貼到自己的 Grok Bot 或 OpenAI Dot。若從官網開始，可直接複製下方訊息給同一位助理。首次設定從私人晨間問題開始，想排課再告訴它。</p><details><summary>在這裡複製開始訊息</summary><p id="watch-message" class="message">請依這份指南設定私人晨間問題，將每日建議送到我的 PacePal 錶面。 <a data-guide-url href="../pacepal-agent.txt?from=site" data-pacepal-link="ai_guide">助理設定指南</a></p><button type="button" class="btn copy" data-copy="watch-message" data-pacepal-mode="watch" hidden>複製錶面訊息</button> <span role="status"></span></details></li>
+      <li><h3>在錶上確認第一張卡</h3><p>首次配對時，開啟「Agent 模式」並儲存，重開同頁，把「AI 助理配對碼」的八碼交給同一位助理（15 分鐘內有效）。已配對就沿用現況。</p><p>依提示在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect 網頁版</a>建立個人金鑰，存入助理的私密設定。配對後錶上顯示「已配對」，接著收到「連線成功」卡；錶面同步後，長按中間就能打開。配對通常要 10–15 分鐘：錶面最快每 5 分鐘同步一次，中間會顯示「更新中」，按錶面也不會變快。當天就收到第一張建議卡：17:55 前配對是晨卡，之後是睡前卡。</p></li>
     </ol>
     <a class="note" href="../pacepal-agent.txt" data-pacepal-link="ai_guide">開啟給助理的設定指南 →</a>
   </section>
   <section class="wrap content options">
     <details id="chat-only"><summary>沒有手錶，可以只看 AI 摘要嗎？</summary>
       <p>可以從這裡開始，把下面這句貼給自己的 Grok Bot 或 ChatGPT 裡的 Dot。只要 Garmin Connect 已有相容裝置同步的紀錄，就能在聊天看摘要；沒有讀值的項目會標示缺少。</p>
-      <p id="start-message" class="message">請依這份指南，帶我在聊天查看一次 Garmin 恢復摘要。 <a data-guide-url href="../pacepal-agent.txt" data-pacepal-link="ai_guide">助理設定指南</a></p><button type="button" class="btn copy" data-copy="start-message" data-pacepal-mode="chat" hidden>複製聊天訊息</button> <span role="status"></span>
+      <p id="start-message" class="message">請依這份指南，帶我在聊天查看一次 Garmin 恢復摘要。 <a data-guide-url href="../pacepal-agent.txt?from=site" data-pacepal-link="ai_guide">助理設定指南</a></p><button type="button" class="btn copy" data-copy="start-message" data-pacepal-mode="chat" hidden>複製聊天訊息</button> <span role="status"></span>
     </details>
     <details id="privacy"><summary>金鑰和恢復資料放在哪裡？</summary>
       <p>在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> 選「個人 API 金鑰」→「建立金鑰」，將金鑰直接存進助理執行環境的 <code>GARMIN_PERSONAL_API_KEY</code>。請勿貼到聊天或錶面設定。</p>

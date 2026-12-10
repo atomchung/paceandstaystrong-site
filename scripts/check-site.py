@@ -218,7 +218,8 @@ def check_pacepal_guide() -> None:
         for message in ("start-message", "watch-message"):
             found = re.search(rf'<p id="{message}"[^>]*>(.*?)</p>', content, re.S)
             link = re.search(r'<a data-guide-url href="([^"]+)"', found[1]) if found else None
-            if not link or (page.parent / link[1]).resolve() != guide_path:
+            # The link may carry ?from=site, which the assistant passes on as the pairing's starting point.
+            if not link or (page.parent / link[1].split("?")[0]).resolve() != guide_path:
                 fail(page, f"{message} must link to the guide on this website")
 
 
