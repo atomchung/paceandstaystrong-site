@@ -53,22 +53,28 @@
   <section id="paths" class="wrap content">
     <h2>從安裝錶面開始</h2>
     <ol class="steps">
-      <li><h3>安裝 PacePal</h3><p>在手機開啟 <a href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b" data-pacepal-link="connect_iq">Connect IQ 商店</a>，選相容手錶並安裝 PacePal。正式版 1.1.6 支援 Agent 模式。與 Garmin Connect 同步，再到手錶的錶面選單選用 PacePal。看到大眼，就可以出門走走了。</p></li>
-      <li><h3>想收晨報，再連助理</h3><p>在手機 Connect IQ 選手錶 → 我的錶面 → PacePal → 設定。複製「給 AI 助理的開始訊息」，貼到自己的 Grok Bot 或 OpenAI Dot。若從官網開始，可直接複製下方訊息給同一位助理。首次設定從私人晨間問題開始，想排課再告訴它。</p><details><summary>在這裡複製開始訊息</summary><p id="watch-message" class="message">請依這份指南設定私人晨間問題，將每日建議送到我的 PacePal 錶面。 <a data-guide-url href="../pacepal-agent.txt?from=site" data-pacepal-link="ai_guide">助理設定指南</a></p><button type="button" class="btn copy" data-copy="watch-message" data-pacepal-mode="watch" hidden>複製錶面訊息</button> <span role="status"></span></details></li>
-      <li><h3>在錶上確認第一張卡</h3><p>首次配對時，開啟「Agent 模式」並儲存，重開同頁，把「AI 助理配對碼」的八碼交給同一位助理（15 分鐘內有效）。已配對就沿用現況。</p><p>依提示在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect 網頁版</a>建立個人金鑰，存入助理的私密設定。配對後錶上顯示「已配對」，接著收到「連線成功」卡；錶面同步後，長按中間就能打開。配對通常要 10–15 分鐘，因為錶面最快每 5 分鐘才能連線一次。當天就收到第一張建議卡：17:55 前配對是晨卡，之後是睡前卡。</p></li>
+      <li><h3>安裝 PacePal</h3><p>用手機開 <a href="https://apps.garmin.com/apps/096df627-5c78-428b-8eda-e6dec8f78f5b" data-pacepal-link="connect_iq">Connect IQ Store</a>，選相容的手錶，安裝 PacePal。和 Garmin Connect 同步後，在手錶選用 PacePal，小怪獸就開始陪你走。以下步驟對應 Connect IQ Store 上的 PacePal 1.1.13。</p></li>
+      <li><h3>把設定交給你的助理</h3><p>在手機 Connect IQ App 選手錶 → 我的錶面 → PacePal → 設定，複製第 1 步「給 AI 助理的開始訊息」，貼給你自己的 Grok Bot、ChatGPT 裡的 OpenAI Dot，或 Meta Muse（實測中）。從電腦開始的話，改複製下方訊息。</p><details><summary>在這裡複製開始訊息</summary><p id="watch-message" class="message">請依這份指南連上我的 Garmin，並把每日建議送到我的 PacePal 錶面。 <a data-guide-url href="../pacepal-agent.txt?from=site" data-pacepal-link="ai_guide">助理設定指南</a></p><button type="button" class="btn copy" data-copy="watch-message" data-pacepal-mode="watch" hidden>複製開始訊息</button> <span role="status"></span></details><p>接下來由助理帶你走。每則回覆都會說現在在哪一段、下一步是什麼，一次只問一件事；助理有提供按鈕時，點一下就能回答。</p></li>
+      <li><h3>跟著助理收到第一張卡</h3>
+        <p><strong>PacePal × Garmin API。</strong>在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect 網頁版</a>開啟「個人 API 金鑰」，建立一把金鑰。把它存進助理的私密設定（Secrets），名稱是 <code>GARMIN_PERSONAL_API_KEY</code>，不要貼在聊天裡；Muse 會跳出自己的金鑰輸入卡。助理驗證金鑰後，先在聊天給你第一份恢復摘要。</p>
+        <p><strong>配對手錶。</strong>助理會給你一組 8 碼，只能用一次，15 分鐘內有效。不要給別人：第一支填入這組碼的錶會收到你的卡片。確認手錶目前是 PacePal 錶面，回到 PacePal 設定，在第 2 步開啟 Agent 模式、在第 3 步填入配對碼，按儲存。錶面最多每 5 分鐘連線一次，所以約 5 分鐘內手錶會顯示「已配對」。今天第一張建議卡隨後送到，通常在按下儲存後 10 分鐘內；還沒有能顯示的建議時，會先出現「連線成功」測試卡。長按錶面中央就能閱讀。</p>
+        <p><strong>每天自動送達。</strong>助理會建立每天的排程，起床時間預設用 Garmin 記錄的平常時間，你也可以自己指定；建好後告訴你每項排程何時執行、怎麼更改或停用。第一次排程自己跑完並送達，設定才算完成。</p></li>
     </ol>
     <a class="note" href="../pacepal-agent.txt" data-pacepal-link="ai_guide">開啟給助理的設定指南 →</a>
   </section>
   <section class="wrap content options">
-    <details id="chat-only"><summary>沒有手錶，可以只看 AI 摘要嗎？</summary>
-      <p>可以從這裡開始，把下面這句貼給自己的 Grok Bot 或 ChatGPT 裡的 Dot。只要 Garmin Connect 已有相容裝置同步的紀錄，就能在聊天看摘要；沒有讀值的項目會標示缺少。</p>
+    <details id="chat-only"><summary>沒有手錶也能用助理嗎？</summary>
+      <p>把這段訊息貼給你的 Grok Bot、ChatGPT 裡的 Dot 或 Meta Muse。只要相容裝置已把讀值同步到 Garmin Connect，就能在聊天看到。缺少的量測會逐項標示。</p>
       <p id="start-message" class="message">請依這份指南，帶我在聊天查看一次 Garmin 恢復摘要。 <a data-guide-url href="../pacepal-agent.txt?from=site" data-pacepal-link="ai_guide">助理設定指南</a></p><button type="button" class="btn copy" data-copy="start-message" data-pacepal-mode="chat" hidden>複製聊天訊息</button> <span role="status"></span>
     </details>
-    <details id="privacy"><summary>金鑰和恢復資料放在哪裡？</summary>
-      <p>在 <a href="https://connect.garmin.com/app/settings/personalApiToken">Garmin Connect</a> 選「個人 API 金鑰」→「建立金鑰」，將金鑰直接存進助理執行環境的 <code>GARMIN_PERSONAL_API_KEY</code>。請勿貼到聊天或錶面設定。</p>
-      <p>你的助理讀取 Garmin 資料。若選擇錶卡，Wrist Bridge 會收到卡片文字與傳送狀態，文字可能含健康數值。問答留在你的聊天服務。 <a href="https://wrist-bridge-production.up.railway.app/privacy?lang=zh-Hant">資料與刪除說明 ↗</a></p>
+    <details id="stuck"><summary>配對好像卡住了</summary>
+      <p>讓手機靠近手錶，並確認手錶目前是 PacePal 錶面。PacePal 設定裡的配對碼欄位會寫出手錶怎麼處理這組碼：顯示過期或已使用時，請助理給新的配對碼。也可以直接問助理配對走到哪一步，它會向 Wrist Bridge 查詢。</p>
     </details>
-    <details><summary>怎麼查看或暫停已選服務？</summary><p>問助理「我開了哪些服務？下一次什麼時候收到？」它會查看 Grok 的 Routines 或 Dot 的「已排程」。要暫停哪一項，直接告訴它即可，配對可以保留。</p></details>
+    <details id="privacy"><summary>我的金鑰和恢復資料會去哪裡？</summary>
+      <p>Garmin 金鑰留在助理的私密設定，助理用它讀你的 Garmin 資料。不要把金鑰貼到聊天或錶面設定。</p>
+      <p>開啟錶面卡片後，Wrist Bridge 只轉送助理寫好的卡片。卡片可能含恢復分數等摘要數字，到期就刪除。Bridge 不存帳號。每日問答留在你的聊天裡。 <a href="https://wrist-bridge-production.up.railway.app/privacy?lang=zh-Hant">資料與刪除說明 ↗</a></p>
+    </details>
+    <details id="services"><summary>怎麼查看、暫停或停用 PacePal？</summary><p>問助理目前開了哪些服務、下一次什麼時候執行；它會讀自己的排程，例如 Grok 的 Routines、Dot 的「已排程」或 Muse 的排定任務。可以請它暫停單一服務並保留手錶配對，或停用 PacePal：它會刪除自己的排程並結束配對。在 PacePal 設定關閉 Agent 模式也會結束配對，Wrist Bridge 會立刻刪除這組配對的資料。</p></details>
   </section>
 </main>
 <footer class="wrap foot"><img src="../assets/pacepal/wordmark-m1.svg" width="987" height="228" alt="PacePal"><div><a href="#top">回到頁首</a><a href="index.html">Pace &amp; Stay Strong</a><a href="support.html">支援</a><a href="privacy.html">隱私權</a><a href="terms.html">條款</a><a href="../pacepal-agent.txt" data-pacepal-link="ai_guide">助理指南</a><a lang="en" hreflang="en" href="../pacepal.html">English</a></div></footer>
