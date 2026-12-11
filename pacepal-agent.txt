@@ -19,6 +19,6 @@ data field and is not part of this setup.
 The user's message says whether they want one reading in chat or cards on
 their PacePal watch face. SKILL.md covers both.
 
-Privacy: keep the Garmin key and the Wrist Bridge token in the user's private
-secret storage, never in chat. What Wrist Bridge keeps and how to delete it:
+Privacy: keep the Garmin key and the Wrist Bridge token out of chat and store
+them where SKILL.md says for this assistant. What Wrist Bridge keeps and how to delete it:
 https://wrist-bridge-production.up.railway.app/privacy?lang=en
