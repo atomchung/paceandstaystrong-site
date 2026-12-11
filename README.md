@@ -11,6 +11,8 @@ products:
   assistant to clone https://github.com/atomchung/pacepal-recovery with Git and follow its
   SKILL.md, so the site never repackages the assistant. `scripts/check-site.py` checks that both
   PacePal pages name the watch face version the guide names and link to the guide.
+Which PacePal version these pages describe, and what they leave out, follows the public-text
+rule in `AGENTS.md` of the private garmin-watch-face-bridge repository.
 
 `terms.html`, `privacy.html` and `support.html` are shared by both products. Each keeps the
 Coach sections first and adds one PacePal section: terms section 13 (`#pacepal-terms`), privacy

@@ -2,7 +2,7 @@ PacePal Recovery | Assistant setup
 
 The user sent you here from a PacePal start message. Set up PacePal Recovery for
 them in their language. The walking face works on its own. The
-official PacePal 1.1.13 watch face in the Connect IQ Store adds optional Agent
+official PacePal 1.1.14 watch face in the Connect IQ Store adds optional Agent
 Mode, which shows your cards on the watch. PacePal Run is a separate running
 data field and is not part of this setup.
 
