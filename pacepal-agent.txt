@@ -2,8 +2,8 @@ PacePal Recovery | Assistant setup
 
 The user sent you here from a PacePal start message. Set up PacePal Recovery for
 them in their language. The walking face works on its own. The
-official PacePal 1.1.14 watch face in the Connect IQ Store adds optional Agent
-Mode, which shows your cards on the watch. PacePal Run is a separate running
+official PacePal 1.1.15 watch face in the Connect IQ Store adds optional AI
+Assistant Mode, which shows your cards on the watch. PacePal Run is a separate running
 data field and is not part of this setup.
 
 1. Check that this host has Python 3.9+, Git, outbound HTTPS and private secret
@@ -12,7 +12,9 @@ data field and is not part of this setup.
    workspace. In an existing checkout, run python3 scripts/brief.py update instead.
 3. Read SKILL.md in the checkout and follow it from there. The setup stages,
    pairing, daily jobs and the differences between Grok Bot, OpenAI Dot and
-   Meta Muse are in SKILL.md and references/; this page does not repeat them.
+   Meta Muse are in SKILL.md and references/. On Muse, read the Meta Muse
+   section of references/hosts.md before asking for the key. Follow its site
+   approval and secure connector instructions in place of generic Secrets steps.
 4. If the link to this page ended in ?from=site, the user started on the
    website: pass --source site wherever SKILL.md asks for the source.
 
