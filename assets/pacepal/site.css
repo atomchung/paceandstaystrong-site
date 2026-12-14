@@ -40,6 +40,9 @@ video {display:block;width:100%;height:auto;background:#000;border-radius:12px;a
 .face-grid {display:grid;grid-template-columns:repeat(2,minmax(0,330px));justify-content:center;gap:clamp(25px,6vw,90px)}
 .face-grid video {aspect-ratio:1}
 .face-grid figcaption {text-align:center}
+.face-intro {grid-column:1/-1;text-align:center}
+.face-intro p {max-width:56ch;margin:0 auto}
+.fineprint {font-size:.86rem;color:#c6bdac;margin-top:16px;max-width:46ch}
 figcaption {font-size:.86rem;color:#5e584e;margin-top:9px}
 .watch-film figcaption {text-align:center;color:#c6bdac}
 main section.content {padding:clamp(32px,5vw,62px) 0;border-bottom:1px solid var(--line)}
