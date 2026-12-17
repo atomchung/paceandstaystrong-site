@@ -9,8 +9,10 @@ products:
 - **PacePal** (`pacepal.html`, `zh/pacepal.html`): the Garmin journey watch face and its
   optional recovery assistant. The plain-text agent handoff `pacepal-agent.txt` tells the user's
   assistant to clone https://github.com/atomchung/pacepal-recovery with Git and follow its
-  SKILL.md, so the site never repackages the assistant. `scripts/check-site.py` checks that both
-  PacePal pages name the watch face version the guide names and link to the guide.
+  SKILL.md, so the site never repackages the assistant. The start messages on both PacePal pages
+  make that same request in the user's own words and link to the assistant repository, because
+  assistants treat instructions they find on a page as untrusted. `scripts/check-site.py` checks
+  the messages, and that both pages name the watch face version the guide names.
 Which PacePal version these pages describe, and what they leave out, follows the public-text
 rule in `AGENTS.md` of the private garmin-watch-face-bridge repository.
 
