@@ -217,10 +217,13 @@ def check_pacepal_guide() -> None:
             fail(page, f"missing watch face version {version}")
         for message in ("start-message", "watch-message"):
             found = re.search(rf'<p id="{message}"[^>]*>(.*?)</p>', content, re.S)
-            link = re.search(r'<a data-guide-url href="([^"]+)"', found[1]) if found else None
-            # The link may carry ?from=site, which the assistant passes on as the pairing's starting point.
-            if not link or (page.parent / link[1].split("?")[0]).resolve() != guide_path:
-                fail(page, f"{message} must link to the guide on this website")
+            link = re.search(r'<a data-start-link href="([^"]+)">([^<]+)</a>', found[1]) if found else None
+            # ?from=site tells the assistant where the pairing started. The copy button copies the link's text.
+            if not link or link[1] != f"{ASSISTANT_REPO}?from=site" or link[2] != link[1]:
+                fail(page, f"{message} must link to {ASSISTANT_REPO}?from=site and show that URL as its text")
+            # The request comes from the user: assistants treat instructions found on a page as untrusted.
+            if not found or "Git" not in found[1] or "SKILL.md" not in found[1]:
+                fail(page, f"{message} must ask for the Git download and name SKILL.md")
 
 
 def main() -> int:
