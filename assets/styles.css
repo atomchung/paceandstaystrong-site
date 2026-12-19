@@ -101,8 +101,9 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .lede:lang(zh-Hant) { max-width: 26em; }
 .actions { gap: 1.25rem; flex-wrap: wrap; margin: 1.6rem 0 0; }
 .brand-home .hero .actions { max-width: 29rem; gap: .75rem; }
-.brand-home .hero .actions .button { flex: 1 1 14.1rem; white-space: nowrap; color: var(--ink); background: rgba(248, 246, 238, .78); border: 1px solid rgba(34, 37, 30, .48); font-weight: 650; }
-.brand-home .hero .actions .button:hover { background: var(--paper); border-color: var(--ink); }
+.brand-home .hero .actions .button { flex: 1 1 14.1rem; justify-content: space-between; gap: .75rem; padding: .55rem .1rem; white-space: nowrap; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid rgba(34, 37, 30, .48); border-radius: 0; font-weight: 650; }
+.brand-home .hero .actions .button::after { content: "→"; font-weight: 400; }
+.brand-home .hero .actions .button:hover { color: var(--coral); background: transparent; border-color: var(--coral); }
 .brand-home .hero .actions .button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .hero .button { background: var(--coral); }
 .hero .button:hover { background: #923520; }
