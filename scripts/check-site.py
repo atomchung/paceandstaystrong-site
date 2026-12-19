@@ -38,7 +38,7 @@ LISTING_PATHS = ("index.html", "privacy.html", "terms.html", "support.html")
 MIRRORED = ("index.html", "coach.html", "start.html", "privacy.html", "terms.html", "support.html", "demo.html", "pacepal-run.html", "pacepal.html", "agents.html")
 
 # Published demo URLs remain as redirects to the connected product.
-DEMO_PAGES = ("demo.html", "zh/demo.html")
+DEMO_PAGES = ("demo.html", "zh/demo.html", "ja/demo.html")
 
 # Mirrored redirect stubs answer at their old URLs but are not pages to list.
 REDIRECT_STUBS = ("start.html", "demo.html")
@@ -237,16 +237,33 @@ def main() -> int:
             problems.append(f"listing URL /{name} has no file at the repository root")
 
     for name in MIRRORED:
-        for side in (ROOT / name, ROOT / "zh" / name):
+        for side in (ROOT / name, ROOT / "zh" / name, ROOT / "ja" / name):
             if not side.is_file():
                 problems.append(f"mirror incomplete: {side.relative_to(ROOT)} is missing")
+
+    # Each non-redirect page must offer the other two languages for the same page.
+    for name in set(MIRRORED) - set(REDIRECT_STUBS):
+        variants = {"en": ROOT / name, "zh-Hant": ROOT / "zh" / name, "ja": ROOT / "ja" / name}
+        for current, page in variants.items():
+            if not page.exists():
+                continue
+            links = re.findall(r'<a\s+([^>]*\bhreflang="[^"]+"[^>]*)>', page.read_text())
+            found = set()
+            for attributes in links:
+                language = re.search(r'\bhreflang="([^"]+)"', attributes)
+                href = re.search(r'\bhref="([^"]+)"', attributes)
+                if language and href and language.group(1) in variants:
+                    if (page.parent / href.group(1)).resolve() == variants[language.group(1)].resolve():
+                        found.add(language.group(1))
+            for missing in set(variants) - {current} - found:
+                fail(page, f"missing language switch to {missing} for the same page")
 
     for page in all_pages:
         text = page.read_text()
         is_zh = page.parent.name == "zh"
 
         lang = HTML_LANG.search(text)
-        expected_lang = "zh-Hant" if is_zh else "en"
+        expected_lang = "zh-Hant" if is_zh else "ja" if page.parent.name == "ja" else "en"
         if not lang or lang.group(1) != expected_lang:
             fail(page, f'<html lang> should be "{expected_lang}"')
 
@@ -278,15 +295,18 @@ def main() -> int:
             declared = dict(HREFLANG.findall(text))
             if page.name not in REDIRECT_STUBS:
                 alternates[page_url(page)] = declared
-            for key in ("en", "zh-Hant", "x-default"):
+            for key in ("en", "zh-Hant", "ja", "x-default"):
                 if key not in declared:
                     fail(page, f'missing hreflang="{key}"')
             english = "https://paceandstaystrong.com/" + ("" if page.name == "index.html" else page.name)
             chinese = "https://paceandstaystrong.com/zh/" + ("" if page.name == "index.html" else page.name)
+            japanese = "https://paceandstaystrong.com/ja/" + ("" if page.name == "index.html" else page.name)
             if declared.get("en") != english:
                 fail(page, f'hreflang="en" should be {english}')
             if declared.get("zh-Hant") != chinese:
                 fail(page, f'hreflang="zh-Hant" should be {chinese}')
+            if declared.get("ja") != japanese:
+                fail(page, f'hreflang="ja" should be {japanese}')
             if declared.get("x-default") != english:
                 fail(page, f'hreflang="x-default" should be {english}')
 
@@ -310,7 +330,7 @@ def main() -> int:
             print(f"  {line}", file=sys.stderr)
         return 1
 
-    print(f"OK — {len(all_pages)} pages, links, anchors, and both mirrors check out.")
+    print(f"OK — {len(all_pages)} pages, links, anchors, and all language mirrors check out.")
     return 0
 
 

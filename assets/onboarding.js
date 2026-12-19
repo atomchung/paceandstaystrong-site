@@ -1,5 +1,6 @@
 // Optional helpers: setup instructions and selectable text also work without JS.
 const chinese = document.documentElement.lang === 'zh-Hant';
+const japanese = document.documentElement.lang === 'ja';
 for (const button of document.querySelectorAll('[data-copy]')) {
   const target = document.getElementById(button.dataset.copy);
   if (!target) continue;
@@ -8,7 +9,7 @@ for (const button of document.querySelectorAll('[data-copy]')) {
     const status = button.nextElementSibling;
     try {
       await navigator.clipboard.writeText(target.textContent.trim());
-      status.textContent = chinese ? '已複製' : 'Copied';
+      status.textContent = chinese ? '已複製' : japanese ? 'コピーしました' : 'Copied';
       if (button.dataset.pacepalMode) {
         document.dispatchEvent(new CustomEvent('pacepal:message-copied', {
           detail: button.dataset.pacepalMode
@@ -20,7 +21,7 @@ for (const button of document.querySelectorAll('[data-copy]')) {
       range.selectNodeContents(target);
       selection.removeAllRanges();
       selection.addRange(range);
-      status.textContent = chinese ? '請複製已選取的文字' : 'Please copy the selected text';
+      status.textContent = chinese ? '請複製已選取的文字' : japanese ? '選択されたテキストをコピーしてください' : 'Please copy the selected text';
     }
   });
 }

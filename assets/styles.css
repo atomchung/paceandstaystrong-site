@@ -460,3 +460,39 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
   .compare-table th, .compare-table td { padding: .7rem .45rem; }
   .compare-table tbody th { width: 26%; }
 }
+
+@media (max-width: 650px) {
+  .nav-tools {flex-wrap:wrap;justify-content:flex-end;gap:.4rem .7rem}
+  .nav-tools a {white-space:nowrap}
+  .cover-nav .site-nav {flex-wrap:wrap}
+  .cover-nav .nav-tools {margin-left:auto}
+  .hero h1:lang(ja) {font-size:clamp(2.4rem, 5.1vw, 3.5rem)}
+}
+
+@media (max-width: 650px) {
+  .cover-nav {position:relative;background:#d4dfdf}
+  .cover-nav .site-nav {padding-block:.6rem}
+  .cover-nav + main .hero-inner {padding-top:2rem}
+  .hero h1:lang(ja) {line-height:1.12;letter-spacing:-.04em}
+  .hero h1:lang(ja) em {font-style:normal}
+}
+
+.language-option {white-space:nowrap}
+
+html:lang(ja) {--body:"DM Sans","Hiragino Sans","Yu Gothic",sans-serif}
+:lang(ja):is(h1,h2,h3) {font-family:var(--body);font-weight:800;line-height:1.22;letter-spacing:-.035em}
+:lang(ja):is(h2) {font-size:clamp(2rem,3.6vw,3.15rem)}
+.language-menu {position:relative;z-index:8;flex:none}
+.language-menu summary {display:flex;align-items:center;gap:.35rem;min-height:44px;list-style:none;white-space:nowrap;font:650 .875rem/1.4 var(--body);cursor:pointer}
+.language-menu summary::-webkit-details-marker {display:none}
+.language-menu summary:focus-visible {outline:3px solid #147296;outline-offset:3px}
+.language-options {position:absolute;right:0;top:100%;min-width:9.5rem;padding:.4rem;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:.5rem;box-shadow:0 8px 24px #0002}
+.site-nav .language-options a {display:block;padding:.5rem .65rem;border-radius:.3rem;font:600 .875rem/1.4 var(--body);text-decoration:none;white-space:nowrap}
+.language-options a:hover,.language-options a[aria-current="page"] {background:#e5e8da}
+
+@media (max-width:650px) {
+  .cover-nav .site-nav {display:grid;grid-template-columns:1fr auto;gap:0 .5rem}
+  .cover-nav .brand {grid-row:1;grid-column:1;margin-right:0}
+  .cover-nav .nav-tools {grid-row:1;grid-column:2;margin:0}
+  .cover-nav .nav-links {grid-row:2;grid-column:1/-1}
+}

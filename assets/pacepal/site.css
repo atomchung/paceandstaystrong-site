@@ -76,3 +76,23 @@ details p {margin:12px 0;max-width:66ch}
 }
 
 .message a {overflow-wrap:anywhere}
+
+@media (max-width: 700px) {
+  nav {display:block;padding:12px 0}
+  .links {flex-wrap:wrap;gap:8px 14px;margin-top:10px}
+  .links a {white-space:nowrap}
+}
+
+.language-option {white-space:nowrap}
+
+html:lang(ja) {font-family:DM,"Hiragino Sans","Yu Gothic",sans-serif}
+html:lang(ja) :is(h1,h2,h3) {font-family:DM,"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.25}
+.language-menu {position:relative;z-index:8;flex:none}
+.language-menu summary {display:flex;align-items:center;gap:.35rem;min-height:44px;list-style:none;white-space:nowrap;font:650 .875rem/1.4 DM,"Hiragino Sans","PingFang TC",sans-serif;cursor:pointer}
+.language-menu summary::-webkit-details-marker {display:none}
+.language-options {position:absolute;right:0;top:100%;min-width:9.5rem;padding:.4rem;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:.5rem;box-shadow:0 8px 24px #0005}
+.links .language-options a {display:block;padding:.5rem .65rem;border-radius:.3rem;font:600 .875rem/1.4 DM,"Hiragino Sans","PingFang TC",sans-serif;text-decoration:none;white-space:nowrap}
+.language-options a:hover,.language-options a[aria-current="page"] {background:#e9e4d9}
+@media (max-width:700px) {
+  .links .language-options {left:0;right:auto}
+}
