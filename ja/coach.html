@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Long Run Hybrid Coach — ランニングと筋力をひとつのプランに | Pace &amp; Stay Strong</title>
+<meta content="ランニングと筋力を 1 つのプランにまとめ、実際にトレーニングした内容を読み取り、あなたに合わせて変更します。 MCP を介して AI エージェントを Intervals.icu に接続し、次のセッションを計画します。" name="description"/>
+<meta content="Pace &amp; Stay Strong — リフティングを行うランナーのための適応型 AI コーチ" property="og:title"/>
+<meta content="ランニングと筋力を 1 つのプランにまとめ、実際にトレーニングした内容を読み取り、あなたに合わせて変更します。 MCP を介して AI エージェントを Intervals.icu に接続し、次のセッションを計画します。" property="og:description"/>
+<link href="https://paceandstaystrong.com/ja/coach.html" rel="canonical"/>
+<meta content="https://paceandstaystrong.com/coach.html" property="og:url"/>
+<meta content="https://paceandstaystrong.com/assets/cast/social.jpg" property="og:image"/>
+<link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/coach.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/coach.html">
+<link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/coach.html"><link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/coach.html">
+<link href="../assets/cast/icon.png" rel="icon" type="image/png">
+<link href="../assets/styles.css?v=language-menu-6" rel="stylesheet">
+<script defer="" src="../assets/media.js?v=big-eye-2"></script>
+<script defer="" src="../assets/onboarding.js?v=quick-connect"></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Long Run Hybrid Coach",
+      "description": "ランニングと筋力を 1 つのプランにまとめ、実際にトレーニングした内容を読み取り、あなたに合わせて変更します。 MCP を介して AI エージェントを Intervals.icu に接続し、次のセッションを計画します。",
+      "url": "https://paceandstaystrong.com/ja/coach.html",
+      "applicationCategory": "SportsApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "これは私がインストールしたアプリですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ、AI エージェントで動作します。一度コーチに接続してから、トレーニングについて質問してください。ここでは何もダウンロードしたり、別のアカウントを作成したりする必要はありません。あなたの計画はコーチに保存され、ワー​​クアウトは Intervals.icu カレンダーに反映されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ChatGPT プラグインは完全な Coach とどう違うのですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT プラグインは、ChatGPT ディレクトリからインストールされます。完全な Coach は、こ​​のページの MCP サーバー URL であり、Claude、ChatGPT、または別の AI エージェントに追加します。 どちらも、Intervals.icu から完了したアクティビティ (日付、スポーツ、期間、距離、ペース、運動心拍数、トレーニング負荷) を読み取り、28 日間の計画を維持し、保存する前にプレビューし、確認されたワークアウトを Intervals.icu カレンダーに書き込みます。どちらも PacePal Run ウォッチ フィールドをペアにすることができます。プラグインでは、コーチにコードを要求し、それをフィールドの設定に貼り付けます。 完全なコーチのみが回復データ（睡眠、HRV、安静時心拍数、身体測定値、報告された症状）を読み取ります。そのため、プラグインは Intervals.icu に 3 つの権限を要求し、完全なコーチは 4 つの権限を要求します。 二人は別々の計画を立てている。プラグインで作成された計画は完全な Coach には表示されず、その逆も同様です。 コーチに睡眠と回復を比較検討してもらいたいですか、それとも ChatGPT 以外で使用したいですか?完全な Coach を使用します。上記の 6 つの手順に従い、ステップ 4 でサーバー URL を追加します。ChatGPT では、完全な Coach がカスタム コネクタとして追加されます。これはプランに応じて異なります。 サポートされるエージェントを参照してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "何を始める必要がありますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Intervals.icu アカウントと、コネクタにアクセスできる AI アカウントが必要です。プランのオプションについては、サポートされているエージェントを確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "これには何か費用がかかりますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "コーチは現在無料で、Intervals.icu は無料アカウントを提供しています。 AI プラットフォームの使用制限とサブスクリプション料金は引き続き適用されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "特定の時計が必要ですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "特別な時計は必要ありません。時計がなくてもコーチを使用できます。 Intervals.icu の記録と、会話で報告するトレーニングを使用します。 ウォッチでワークアウトをフォローするには: Intervals.icu にあることを確認し、デバイス自体の同期を使用します。 Garmin の場合、それは開始のステップ 3 です。コーチは、Intervals.icu がそれを受信したかどうかを確認できます。それが時計に届いたかどうかは時計だけが示すものです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "筋力トレーニングには何が含まれますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "プランにはエクササイズ、セット、繰り返し、負荷を保存して、会話の中で読み返すことができます。 Intervals.icu はセッション タイトルを受け取ります。カレンダーや時計は完全な度数ではありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "コーチは私の承認なしにワークアウトを書くことはできますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。すべてのワークアウトは最初に完全に表示され、書かれる内容はあなたが確認した内容です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "配信が成功するとはどういう意味ですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "配信が成功したということは、Intervals.icu がワークアウトを保存し、コーチがそれを読み返して確認したことを意味します。それはあなたの時計がまだそれを持っているという意味ではありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "これにはなぜ 4 つの Intervals.icu 権限すべてが必要なのでしょうか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "これらには、完了したアクティビティ、健康データ、トレーニング カレンダー、アスリートの設定が含まれます。設定の書き込みは、すでに確認した配信中に不足しているしきい値ペースを埋めることに限定されます。既存の値は上書きされません。カレンダーのワークアウトには引き続き承認が必要です。再接続して、オフにした権限を付与します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "アクセスを取り消したり、データを削除するにはどうすればよいですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "アクセスを停止するには: Intervals.icu 設定からこのアプリケーションを削除します。これで今後の読み取りと書き込みは終了します。 Intervals.icu は AI ごとではなくアプリケーションごとにアクセスを許可するため、Intervals.icu を削除すると、接続していたすべての AI が切断されます。 データも削除するには: 電子メールで問い合わせてください。サポート ページ に手順が記載されています。コーチにすべてを削除するように依頼すると、そのページが渡されます。あなたが書くまでは何も送信されず、何も削除されません。最初に取り消すか、最初に書き込みます。どちらの方法でも、アスリート ID がアカウントを見つけます。 Intervals.icu カレンダーに既に登録されているワークアウトは、保存または削除することができます。詳細については、サポート ページをご覧ください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ホストされているゲートウェイの代わりに独自のゲートウェイを実行できますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。セルフホスティングでは、独自の Intervals.icu OAuth 資格情報と独自のストレージを使用して、まったく同じ製品を実行します。ほとんどの場合、はじめにでホストされているアドレスを使用する必要があります。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer="" src="../assets/posthog-config.js"></script>
+<script defer="" src="../assets/analytics.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツにスキップ</a>
+<header class="masthead cover-nav"><nav aria-label="メインナビゲーション" class="site-nav wrap">
+<a aria-label="Pace &amp; Stay Strong" class="brand" href="index.html"><i aria-hidden="true" class="brand-stripes"></i><span>PACE <em>&amp;</em><br/>STAY STRONG</span></a>
+<div class="nav-links">
+<a href="#how-it-works">コーチ</a>
+<a href="pacepal.html">PacePal</a>
+<a data-play-feature="" href="#films">Demo</a>
+<a href="#what-you-connect">FAQ</a>
+</div>
+<div class="nav-tools"><details class="language-menu"><summary aria-label="言語を選択"><span>日本語</span><span aria-hidden="true">▾</span></summary><div class="language-options"><a href="../coach.html" lang="en" hreflang="en">English</a><a href="../zh/coach.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="coach.html" lang="ja" hreflang="ja" aria-current="page">日本語</a></div></details></div>
+</nav></header>
+<main class="homepage" id="main">
+<section aria-labelledby="hero-title" class="hero">
+<div aria-hidden="true" class="hero-art"></div>
+<div class="wrap hero-inner">
+<div class="hero-copy">
+<h1 id="hero-title">走る。鍛える。<br/><em>ひとつのプランで。</em></h1>
+<p class="lede">AI エージェントで目標を共有します。コーチがワークアウトを計画し、あなたはウォッチでそれに従います。</p>
+<div class="actions"><a class="button" href="#setup">コーチを接続する</a><a class="story-link" href="#chatgpt-plugin">ChatGPT Plugin <span aria-hidden="true">→</span></a></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="how-title" class="how wrap" id="how-it-works">
+<div class="section-heading"><span class="eyebrow">コーチ</span><h2 id="how-title">今週のトレーニングを、あなたに合わせて。</h2>
+<p id="one-plan">トレーニング ログを読み、1 週間の計画を立て、1 回の会話で次のセッションを調整します。</p></div>
+<div class="coach-grid">
+<article class="coach-card"><div class="film-still"><img alt="" height="683" loading="lazy" src="../assets/scenes/training-journal.webp" width="1024"/></div><div><h3>トレーニングログを読む</h3><p>Intervals.icu アカウントのセッションから始めます。セットと回数、または時計が見逃したランについてコーチに伝えてください。</p></div></article>
+<article class="coach-card"><div class="film-still"><img alt="" height="368" loading="lazy" src="../assets/cast/training-strength.webp" width="700"/></div><div><h3>一緒に一週間の計画を立てる</h3><p>激しいランニングと重い脚のセッションがどのように調和しているかを見てみましょう。承認する前に計画を確認してください。</p></div></article>
+<article class="coach-card"><div class="film-still"><img alt="" height="368" loading="lazy" src="../assets/cast/training-review.webp" width="700"/></div><div><h3>次のセッションを調整する</h3><p>木曜日のトレーニングを逃しましたか？何が変わったかをコーチに伝えましょう。すでに終えたトレーニングを踏まえて、次のセッションを調整できます。</p></div></article>
+</div>
+<section aria-labelledby="feature-title" class="feature" id="films">
+<div class="feature-copy" id="films-title">
+<span class="eyebrow">トレーニング例・30秒</span>
+<h3 id="feature-title">マラソントレーニングにおいて筋力はどこに当てはまりますか?</h3>
+<p>この架空のランナーはマラソンで 3 時間を切ることを目指しています。コーチがロング走とケトルベルスクワットを組み合わせ、レース後に前後半のタイムを振り返る様子をご覧ください。</p>
+</div>
+<div class="feature-screen" id="full-story">
+<video aria-labelledby="feature-title" class="film-player" controls="" height="720" id="feature-player" playsinline="" poster="../assets/films/big-eye-marathon-v3-2.jpg" preload="none" width="1280">
+<source src="../assets/films/big-eye-marathon-v3-2.zh-TW.mp4" type="video/mp4"/>
+<track default="" kind="captions" label="日本語" src="../assets/films/big-eye-marathon-v3-2.ja.vtt" srclang="ja"/><track kind="captions" label="English" src="../assets/films/big-eye-marathon-v3-2.en.vtt" srclang="en"/>
+<track kind="captions" label="繁體中文" src="../assets/films/big-eye-marathon-v3-2.zh-Hant.vtt" srclang="zh-Hant"/>
+<a href="../assets/films/big-eye-marathon-v3-2.zh-TW.mp4">フィルムをダウンロードする</a>
+</video>
+<div class="screen-caption"><span>中国語音声・日本語字幕</span><details><summary>文字起こし</summary>
+<p>3:08:00 のマラソンの後、ランナーはビッグ・アイに 3 時間を切るのを手伝ってくれるように頼みます。 「分かった。私のトレーニング計画に従ってください。」第 1 週目の水曜日の朝、彼らはリカバリーランに出かけます。 「しっかり。このリズムを保ってください。」ロングラン、インターバル、ケトルベルスクワットが続きます。レースの朝、彼女は「ビッグアイ、行きましょう」と呼びかけます。彼女は 2:59:48 でゴールします。 「3時間を切った！今日はどうでしたか？」ビッグ・アイは「3時間を切ったね！後半は52秒速かったよ」と答えた。</p></details></div>
+</div>
+</section>
+<aside aria-labelledby="wrist-title" class="wrist-story" id="pacepal-run">
+<figure class="wrist-shot"><img alt="PacePal Run では、ランニング モンスターの上に、青い心拍数ゾーンの弧、126 bpm、6:40 ペース、59:51 経過、4.70 距離が表示されます。" height="767" loading="lazy" src="../assets/pacepal/forerunner-570-run.webp" width="620"/><figcaption>フォアランナー 570 · Connect IQ シミュレータ</figcaption></figure>
+<div class="wrist-copy">
+<img alt="PacePal" class="pacepal-wordmark" height="228" loading="lazy" src="../assets/pacepal/wordmark-m1.svg" width="987"/>
+<span class="eyebrow">Garminランニングデータフィールド</span>
+<h3 id="wrist-title">「後半失速したかな？」</h3>
+<p>ランニング中に、小さなモンスターがあなたのスピードに合わせて動きながら、心拍数ゾーン、ペース、時間、距離を確認します。このオプションの Garmin データ フィールドを完全なコーチと組み合わせると、停止するとすぐに AI チャットでその質問をすることができます。</p>
+<a class="story-link" href="pacepal-run.html">PacePal Run を探索する<span aria-hidden="true">→</span></a>
+</div>
+</aside>
+</section>
+<section aria-labelledby="setup-title" class="wrap" id="setup">
+<div class="setup-layout">
+<img alt="" class="journal-scene" height="683" loading="lazy" src="../assets/scenes/training-journal.webp?v=trackside" width="1024"/>
+<div class="setup-intro" id="start-title">
+<h2 id="setup-title">トレーニングコーチを接続します。</h2>
+<p class="section-copy">Long Run Hybrid Coach は、Pace &amp; Stay Strong の MCP サーバーです。その URL を AI エージェントに追加し、Intervals.icu を承認します。エージェントはトレーニング ログを読み、週の計画を立てるのに役立ちます。</p>
+<div class="connector-address">
+<span>MCPサーバーのURL</span>
+<code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
+<button aria-label="接続アドレスをコピー" class="copy-button" data-copy="connection-url" hidden="" type="button">コピー</button><span aria-live="polite" class="copy-status" role="status"></span>
+</div>
+<a class="agent-guide-link" href="agents.html" id="other-agents">サポートされているエージェント<span aria-hidden="true">→</span></a>
+<p class="fine" id="chatgpt-plugin">ChatGPT を使用していますか?サーバー URL を貼り付けることなく、ChatGPT ディレクトリから<a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Coach プラグインをインストール</a>することもできます。 <a href="#plugin-or-full">完全な Coach との違い</a>。</p>
+<details class="setup-guide">
+<summary>6 つのステップでコーチをセットアップする</summary>
+<div class="setup-content">
+<p class="section-copy">初期設定にはデスクトップ ブラウザを使用します。すでにアクティビティを Intervals.icu に同期していますか? <a href="#client-options">ステップ 4</a> に進みます。 Garmin をお持ちでない場合は、ステップ 1 でアカウントを作成し、ステップ 4 に直接進みます。会話の中でトレーニングについて説明できます。</p>
+<ol class="steps setup-steps" role="list">
+<li class="step" id="intervals-account"><strong>Intervals.icu アカウントを作成します。</strong>
+<p><a href="https://intervals.icu/signup">Intervals.icu のサインアップ ページ</a> を開き (ログイン ページで無料アカウントを作成することもできます)、必須フィールドに入力して [サインアップ] を選択します。無料のアカウントだけで十分です。</p>
+<p>FTP はサイクル電力の数値です。ランニングだけの場合は、そのままにしておきます。最大心拍数については、あなたの生まれ年から推定してください。自分の最大心拍数が分かっている場合は自分で入力できます。その後、Intervals.icu からアドレスを確認するメールが送信されます。</p>
+</li>
+<li class="step" id="connect-device"><strong>Intervals.icu 内で Garmin を接続すると、トレーニングが反映されます。</strong>
+<p><a href="https://intervals.icu/settings/connections">設定 → 接続</a> に移動し、Garmin Connect タイルを選択し、Garmin アカウントにサインインしてアクセスを許可します。 Intervals.icu がサインアップ直後にアカウントをリンクすることを提案した場合、Garmin をそこにリンクすると、同じことが行われます。</p>
+<p>接続したら、「アクティビティをダウンロード」と「健康データをダウンロード」にチェックが入っていることを確認します。以前のトレーニングを導入するには、[古いデータのダウンロード] を選択し、開始日を選択します。Garmin は最大でも昨年、1 回だけ提供するため、最初に希望する日付を選択します。</p>
+<details class="setup-detail"><summary>ガーミンは使ってない</summary><p>同じページには、COROS、Polar、Suunto、Wahoo、Amazfit、Huawei Health、Strava などのタイルがあります。使用するものを接続します。ウォッチがない場合、または今のところこれをスキップする場合、コーチは会話で話した内容から開始し、CSV、Apple Health エクスポート、または .fit ファイルをインポートできます。</p></details>
+</li>
+<li class="step" id="send-to-watch"><strong>ワークアウトを Garmin ウォッチに届けましょう。</strong>
+<p>同じ Garmin セクションで、[計画したワークアウトをアップロードする] にチェックを入れ、タイプを [すべてのワークアウト タイプ] のままにします。 Intervals.icu は、カレンダー上の次の週のワークアウトを Garmin Connect にアップロードし、Garmin Connect と同期するとウォッチに表示されます。</p>
+</li>
+<li class="step" id="client-options"><strong>AI エージェントをコーチに接続します。</strong>
+<p><a href="#connection-url">MCP サーバー URL</a> をリモート コネクタとしてエージェントに追加します。エージェントのメニューと権限については、「<a href="agents.html">サポートされるエージェント</a>」を参照してください。</p>
+</li>
+<li class="step" id="authorize"><strong>Intervals.icu にサインインし、4 つの権限を承認します。</strong>
+<p>コネクタを開いて Intervals.icu にサインインします。ステップ 1 のアカウントでサインインすると、ページには、Long Run Hybrid Coach が要求する 4 つの権限 (アクティビティ、ウェルネス (睡眠、体重、休息時の心拍数など)、カレンダー (計画されたワークアウト)、およびアスリートの設定) がリストされます。 4 つすべてがすでに選択された状態で到着します。 「承認」を選択します。 <a href="#permissions">4 つの権限の対象範囲</a>。チェックを外した場合は、再接続して許可します。</p>
+</li>
+<li class="step" id="first-message"><strong>会話に戻り、最初のメッセージを送信します。</strong>
+<p>Long Run Hybrid Coachを有効にして会話を開始し、このメッセージを送信してください。</p>
+<div class="first-message"><p id="first-prompt">最近のトレーニングを読んで、ランニングと筋力強化の計画を立ててください。</p><button aria-label="最初のメッセージをコピー" class="copy-button" data-copy="first-prompt" hidden="" type="button">コピー</button><span aria-live="polite" class="copy-status" role="status"></span></div>
+</li>
+</ol>
+<p class="setup-success"><strong>効果があったことはどうやってわかりますか?</strong> コーチは、読み取り可能なトレーニングを報告するか、アカウントにまだデータがないことを明確に伝える必要があります。一般的なアドバイスしか得られない場合は、コネクタを使用したかどうかを確認するように依頼してください。</p>
+<p class="setup-success"><strong>ワークアウトはどのようにしてウォッチに届きますか?</strong> コーチは最初にプランのプレビューを表示し、確認した場合にのみプランを保存します。 Intervals.icu カレンダーに関連付けられたワークアウトはすべて、最初に完全に表示され、同意した後にのみ書き込まれます。ステップ 3 の設定が Garmin Connect にアップロードされ、ウォッチが同期すると表示されます。コーチは、Intervals.icu がそれを受信したかどうかを確認できます。時計がそれを持っているかどうかは、時計だけが示すことができます。</p>
+<details class="setup-detail empty-account" id="empty-account"><summary>新しいまたは空の Intervals.icu アカウントから始めることはできますか?</summary><p>はい。あなたがどのようにトレーニングしてきたか、どれくらいの時間があるか、そして何を達成したいかをコーチに伝えてください。最初にトレーニング履歴を入力する必要はありません。</p><p>その後、<a href="#connect-device">ステップ 2</a> のように Intervals.icu でデバイスを接続します。インポートされる履歴の量はソースによって異なります。アクティビティが Intervals.icu に表示されたら、コーチに再度読むように依頼します。</p></details>
+<p class="fine">立ち往生？ <a href="support.html#connection-help">接続チェックリストをお試しください</a>。 Intervals.icu および Claude メニュー名が最後に確認されたのは 2026 年 12 月 1 日です。</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+<section aria-labelledby="connect-title" id="what-you-connect">
+<div class="wrap faq-layout">
+<div class="faq-intro"><h2 id="connect-title">よくある質問</h2></div>
+<div class="faq-questions">
+<div class="faq-list">
+<details>
+<summary>これは私がインストールしたアプリですか?</summary>
+<p>いいえ、AI エージェントで動作します。一度コーチに接続してから、トレーニングについて質問してください。ここでは何もダウンロードしたり、別のアカウントを作成したりする必要はありません。あなたの計画はコーチに保存され、ワー​​クアウトは Intervals.icu カレンダーに反映されます。</p>
+</details>
+<details id="plugin-or-full">
+<summary>ChatGPT プラグインは完全な Coach とどう違うのですか?</summary>
+<p>ChatGPT プラグインは、<a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">ChatGPT ディレクトリ</a>からインストールされます。完全な Coach は、こ​​のページの MCP サーバー URL であり、Claude、ChatGPT、または別の AI エージェントに追加します。</p>
+<p>どちらも、Intervals.icu から完了したアクティビティ (日付、スポーツ、期間、距離、ペース、運動心拍数、トレーニング負荷) を読み取り、28 日間の計画を維持し、保存する前にプレビューし、確認されたワークアウトを Intervals.icu カレンダーに書き込みます。どちらも PacePal Run ウォッチ フィールドをペアにすることができます。プラグインでは、コーチにコードを要求し、それをフィールドの設定に貼り付けます。</p>
+<p>完全なコーチのみが回復データ（睡眠、HRV、安静時心拍数、身体測定値、報告された症状）を読み取ります。そのため、プラグインは Intervals.icu に 3 つの権限を要求し、完全なコーチは 4 つの権限を要求します。</p>
+<p>二人は別々の計画を立てている。プラグインで作成された計画は完全な Coach には表示されず、その逆も同様です。</p>
+<p>コーチに睡眠と回復を比較検討してもらいたいですか、それとも ChatGPT 以外で使用したいですか?完全な Coach を使用します。上記の 6 つの手順に従い、ステップ 4 でサーバー URL を追加します。ChatGPT では、完全な Coach がカスタム コネクタとして追加されます。これはプランに応じて異なります。 <a href="agents.html#chatgpt">サポートされるエージェント</a>を参照してください。</p>
+</details>
+<details>
+<summary>何を始める必要がありますか?</summary>
+<p><a href="https://intervals.icu">Intervals.icu アカウント</a>と、コネクタにアクセスできる AI アカウントが必要です。プランのオプションについては、<a href="agents.html">サポートされているエージェント</a>を確認してください。</p>
+</details>
+<details>
+<summary>これには何か費用がかかりますか?</summary>
+<p>コーチは現在無料で、Intervals.icu は無料アカウントを提供しています。 AI プラットフォームの使用制限とサブスクリプション料金は引き続き適用されます。</p>
+</details>
+<details>
+<summary>特定の時計が必要ですか?</summary>
+<p>特別な時計は必要ありません。時計がなくてもコーチを使用できます。 Intervals.icu の記録と、会話で報告するトレーニングを使用します。</p>
+<p>ウォッチでワークアウトをフォローするには: Intervals.icu にあることを確認し、デバイス自体の同期を使用します。 Garmin の場合、それは<a href="#send-to-watch">開始のステップ 3</a> です。コーチは、Intervals.icu がそれを受信したかどうかを確認できます。それが時計に届いたかどうかは時計だけが示すものです。</p>
+</details>
+</div>
+<details class="faq-more">
+<summary>さらに質問 (6)</summary>
+<div class="faq-list">
+<details><summary>筋力トレーニングには何が含まれますか?</summary><p>プランにはエクササイズ、セット、繰り返し、負荷を保存して、会話の中で読み返すことができます。 Intervals.icu はセッション タイトルを受け取ります。カレンダーや時計は完全な度数ではありません。</p></details>
+<details>
+<summary>コーチは私の承認なしにワークアウトを書くことはできますか?</summary>
+<p>いいえ。すべてのワークアウトは最初に完全に表示され、書かれる内容はあなたが確認した内容です。</p>
+</details>
+<details>
+<summary>配信が成功するとはどういう意味ですか?</summary>
+<p>配信が成功したということは、Intervals.icu がワークアウトを保存し、コーチがそれを読み返して確認したことを意味します。それはあなたの時計がまだそれを持っているという意味ではありません。</p>
+</details>
+<details id="permissions">
+<summary>これにはなぜ 4 つの Intervals.icu 権限すべてが必要なのでしょうか?</summary>
+<p>これらには、完了したアクティビティ、健康データ、トレーニング カレンダー、アスリートの設定が含まれます。設定の書き込みは、すでに確認した配信中に不足しているしきい値ペースを埋めることに限定されます。既存の値は上書きされません。カレンダーのワークアウトには引き続き承認が必要です。再接続して、オフにした権限を付与します。</p>
+</details>
+<details>
+<summary>アクセスを取り消したり、データを削除するにはどうすればよいですか?</summary>
+<p><strong>アクセスを停止するには:</strong> Intervals.icu 設定からこのアプリケーションを削除します。これで今後の読み取りと書き込みは終了します。 Intervals.icu は AI ごとではなくアプリケーションごとにアクセスを許可するため、Intervals.icu を削除すると、接続していたすべての AI が切断されます。</p>
+<p><strong>データも削除するには:</strong> 電子メールで問い合わせてください。<a href="support.html#data-by-email">サポート ページ</a> に手順が記載されています。コーチにすべてを削除するように依頼すると、そのページが渡されます。あなたが書くまでは何も送信されず、何も削除されません。最初に取り消すか、最初に書き込みます。どちらの方法でも、アスリート ID がアカウントを見つけます。</p>
+<p>Intervals.icu カレンダーに既に登録されているワークアウトは、保存または削除することができます。詳細については、<a href="support.html">サポート ページ</a>をご覧ください。</p>
+</details>
+<details>
+<summary>ホストされているゲートウェイの代わりに独自のゲートウェイを実行できますか?</summary>
+<p>はい。セルフホスティングでは、独自の Intervals.icu OAuth 資格情報と独自のストレージを使用して、まったく同じ製品を実行します。ほとんどの場合、<a href="#setup">はじめに</a>でホストされているアドレスを使用する必要があります。</p>
+</details>
+</div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap footer-row">
+<div>Pace &amp; Stay Strong · 独立したプロジェクト</div>
+<div><a href="support.html">サポート</a> · <a href="privacy.html">プライバシー</a> · <a href="terms.html">利用規約</a> · <a href="https://github.com/atomchung/long-run-hybrid-coach">Source</a> · <a href="../coach.html" hreflang="en" lang="en">English</a> · <a href="../zh/coach.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · 日本語</div>
+</div>
+<div class="wrap"><p class="fine">最終更新日 <time datetime="2026-12-02">2026 年 12 月 2 日</time></p><p class="fine"><strong>ホストされたバージョンは公開中です。</strong> これは初期の独立したプロジェクトです。可用性は変更される可能性があり、何ができるかは使用する AI 製品とプランによって異なります。</p><p class="fine">Long Run Hybrid Coach は独立したプロジェクトであり、Garmin、Intervals.icu、Apple、その他のデバイスやプラットフォームのプロバイダーと提携、承認、後援されていません。 Garmin および Intervals.icu は、それぞれの所有者の商標です。</p></div>
+</footer>
+</body>
+</html>

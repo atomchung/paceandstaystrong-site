@@ -95,9 +95,16 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .hero h1 em { color: var(--coral); font-weight: 800; }
 .hero h1:lang(zh-Hant) { font-size: clamp(3rem, 5.5vw, 5.35rem); line-height: 1.08; }
 .hero h1:lang(zh-Hant) em { font-style: normal; }
+.hero h1:lang(ja) { font-size: clamp(2.4rem, 5.1vw, 3.5rem); line-height: 1.12; letter-spacing: -.04em; }
+.hero h1:lang(ja) em { font-style: normal; }
 .lede { margin: 1.55rem 0 0; max-width: 46ch; color: var(--soft); font-size: clamp(1rem, 1.3vw, 1.16rem); line-height: 1.55; }
 .lede:lang(zh-Hant) { max-width: 26em; }
 .actions { gap: 1.25rem; flex-wrap: wrap; margin: 1.6rem 0 0; }
+.brand-home .hero .actions { max-width: 29rem; gap: .75rem; }
+.brand-home .hero .actions .button { flex: 1 1 14.1rem; justify-content: space-between; gap: .75rem; padding: .55rem .1rem; white-space: nowrap; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid rgba(34, 37, 30, .48); border-radius: 0; font-weight: 650; }
+.brand-home .hero .actions .button::after { content: "→"; font-weight: 400; }
+.brand-home .hero .actions .button:hover { color: var(--coral); background: transparent; border-color: var(--coral); }
+.brand-home .hero .actions .button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .hero .button { background: var(--coral); }
 .hero .button:hover { background: #923520; }
 .feature {
@@ -459,4 +466,42 @@ footer .fine { max-width: 85ch; margin: 1rem 0 0; }
   .compare-table table { min-width: 0; font-size: .9rem; }
   .compare-table th, .compare-table td { padding: .7rem .45rem; }
   .compare-table tbody th { width: 26%; }
+}
+
+@media (max-width: 650px) {
+  .nav-tools {flex-wrap:wrap;justify-content:flex-end;gap:.4rem .7rem}
+  .nav-tools a {white-space:nowrap}
+  .cover-nav .site-nav {flex-wrap:wrap}
+  .cover-nav .nav-tools {margin-left:auto}
+  .hero h1:lang(ja) {font-size:clamp(2.4rem, 5.1vw, 3.5rem)}
+}
+
+@media (max-width: 650px) {
+  .cover-nav {position:relative;background:#d4dfdf}
+  .cover-nav .site-nav {padding-block:.6rem}
+  .cover-nav + main .hero-inner {padding-top:2rem}
+  .hero h1:lang(ja) {line-height:1.12;letter-spacing:-.04em}
+  .hero h1:lang(ja) em {font-style:normal}
+}
+
+.language-option {white-space:nowrap}
+
+html:lang(ja) {--body:"DM Sans","Hiragino Sans","Yu Gothic",sans-serif}
+:lang(ja):is(h1,h2,h3) {font-family:var(--body);font-weight:800;line-height:1.22;letter-spacing:-.035em}
+:lang(ja):is(h2) {font-size:clamp(2rem,3.6vw,3.15rem)}
+.language-menu {position:relative;z-index:8;flex:none}
+.language-menu summary {display:flex;align-items:center;gap:.35rem;min-height:44px;list-style:none;white-space:nowrap;font:650 .91rem/1.58 var(--body);cursor:pointer}
+.language-menu summary::-webkit-details-marker {display:none}
+.language-menu summary:focus-visible {outline:3px solid #147296;outline-offset:3px}
+.language-options {position:absolute;right:0;top:100%;min-width:9.5rem;padding:.4rem;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:.5rem;box-shadow:0 8px 24px #0002}
+.site-nav .language-options a {display:block;padding:.5rem .65rem;border-radius:.3rem;font:600 .875rem/1.4 var(--body);text-decoration:none;white-space:nowrap}
+.language-options a:hover,.language-options a[aria-current="page"] {background:#e5e8da}
+
+@media (max-width:650px) {
+  .brand-home .hero .actions { max-width: 15rem; }
+  .cover-nav .site-nav {display:grid;grid-template-columns:1fr auto;gap:0 .5rem}
+  .cover-nav .brand {grid-row:1;grid-column:1/-1;margin-right:0}
+  .cover-nav .nav-tools {grid-row:2;grid-column:2;margin:0}
+  .cover-nav .nav-links {grid-row:2;grid-column:1;gap:.5rem;min-width:0}
+  .cover-nav .language-menu summary {font-size:.78rem}
 }

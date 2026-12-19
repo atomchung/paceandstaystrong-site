@@ -1,99 +1,171 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://paceandstaystrong.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/coach.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/coach.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/coach.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/coach.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/coach.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/coach.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/coach.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/coach.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/coach.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/coach.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/support.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/support.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/support.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/support.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/support.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/support.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/support.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/support.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/support.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/support.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/privacy.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/privacy.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/terms.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/terms.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/pacepal.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/pacepal.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/pacepal.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/pacepal.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/pacepal-run.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal-run.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal-run.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal-run.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/pacepal-run.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/pacepal-run.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal-run.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal-run.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal-run.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/pacepal-run.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/agents.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/agents.html" />
   </url>
   <url>
     <loc>https://paceandstaystrong.com/zh/agents.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/agents.html" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/coach.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/coach.html" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/support.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/support.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/support.html" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/privacy.html" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/terms.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/terms.html" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/pacepal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/pacepal.html" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/pacepal-run.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/pacepal-run.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/pacepal-run.html" />
+  </url>
+  <url>
+    <loc>https://paceandstaystrong.com/ja/agents.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/agents.html" />
   </url>
 </urlset>

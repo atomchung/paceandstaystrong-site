@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>サポートされているエージェント — Long Run Hybrid Coach</title>
+<meta content="AI エージェントで Long Run Hybrid Coach に接続する方法を選択します。セットアップ、アカウント要件、各接続でできることを比較します。" name="description"/>
+<link rel="alternate" hreflang="en" href="https://paceandstaystrong.com/agents.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://paceandstaystrong.com/zh/agents.html">
+<link rel="alternate" hreflang="ja" href="https://paceandstaystrong.com/ja/agents.html"><link rel="alternate" hreflang="x-default" href="https://paceandstaystrong.com/agents.html">
+<link href="../assets/cast/icon.png" rel="icon" type="image/png">
+<link href="../assets/styles.css?v=language-menu-6" rel="stylesheet">
+<script defer="" src="../assets/onboarding.js?v=quick-connect"></script>
+<script defer="" src="../assets/posthog-config.js"></script>
+<script defer="" src="../assets/analytics.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツにスキップ</a>
+<header class="masthead watch-nav"><nav aria-label="メインナビゲーション" class="site-nav wrap">
+<a aria-label="Pace &amp; Stay Strong" class="brand" href="index.html"><i aria-hidden="true" class="brand-stripes"></i><span>PACE <em>&amp;</em><br/>STAY STRONG</span></a>
+<div class="nav-links">
+<a href="coach.html#how-it-works">コーチ</a>
+<a href="coach.html#what-you-connect">FAQ</a>
+</div>
+<div class="nav-tools"><details class="language-menu"><summary aria-label="言語を選択"><span>日本語</span><span aria-hidden="true">▾</span></summary><div class="language-options"><a href="../agents.html" lang="en" hreflang="en">English</a><a href="../zh/agents.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="agents.html" lang="ja" hreflang="ja" aria-current="page">日本語</a></div></details></div>
+</nav></header>
+<main class="wrap agent-page" id="main">
+<h1>サポートされているエージェント</h1>
+<p>エージェントを選択して、Long Run Hybrid Coach への接続方法とアカウントでできることを確認してください。</p>
+<div class="connector-address">
+<span>MCPサーバーのURL</span>
+<code id="connection-url">https://mcp.paceandstaystrong.com/mcp</code>
+<button aria-label="接続アドレスをコピー" class="copy-button" data-copy="connection-url" hidden="" type="button">コピー</button><span aria-live="polite" class="copy-status" role="status"></span>
+</div>
+<div class="agent-options">
+<details class="agent-option" id="claude">
+<summary><strong>Claude</strong><span>無料アカウントで 1 週間の計画を立て、承認されたワークアウトを Intervals.icu に送信します。</span></summary>
+<div class="agent-instructions">
+<ol>
+<li><a href="https://claude.ai/customize/connectors">Claudeのコネクタ設定</a>を開きます。 <strong>追加 → カスタム コネクタの追加</strong>を選択します。 「Long Run Hybrid Coach」という名前を付け、上記のサーバー URL を貼り付けて、「続行」を選択します。</li>
+<li>[認証] で [<strong>今すぐサインイン</strong>] を選択します。 OAuth クライアントの場合は、[<strong>自動的に登録</strong>] を選択します。リクエストヘッダーを空のままにし、[追加] を選択して Intervals.icu を承認します。サインインが開かない場合は、コネクタの横にある [接続] を選択します。</li>
+<li>チャットを開始します。メッセージ ボックスの横にある<strong>+ → プラグイン → Long Run Hybrid Coach</strong> を選択します。</li>
+</ol>
+<p>必要なのはサーバー URL だけです。 API キーと OAuth 認証情報は空白のままにします。無料アカウントでは 1 つのカスタム コネクタが許可されます。チーム アカウントでは、管理者がそれを有効にする必要がある場合があります。 <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude のコネクタ ガイド</a></p>
+</div>
+</details>
+<details class="agent-option" id="chatgpt">
+<summary><strong>ChatGPT</strong><span>ディレクトリのプラグインまたはフルバージョンの Coach を選べます。プランはそれぞれ別に保存されます。</span></summary>
+<div class="agent-instructions">
+<h3>ディレクトリプラグイン</h3>
+<p><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae202f14434819180f54642d659a519">Coach インストール ページ</a> を開き、[プラグインのインストール] を選択して Intervals.icu にサインインし、アクティビティ、カレンダー、スポーツ設定へのアクセスを承認します。プラグインを有効にしてチャットを開始します。このバージョンでは、完了したワークアウトを読み取ります。リカバリ データは完全な Coach で利用できます。 PacePal Run ウォッチ フィールドをペアリングするには、コーチにコードを要求し、それをフィールドの設定に貼り付けます。</p>
+<h3>MCP によるフルコーチ</h3>
+<p>Web では、プラグインにサーバー URL を追加し、OAuth を選択します。 Pro アカウントは、トレーニングを読み取り、プランをプレビューできます。プランを保存したり、ワークアウトを送信したりするには、書き込みアクセスが必要です。OpenAI は、対象となる Business、Enterprise、Edu ワークスペースでこのアクセスを提供します。 <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">ChatGPT アカウントとワークスペースの要件</a></p>
+</div>
+</details>
+<details class="agent-option" id="gemini">
+<summary><strong>Gemini</strong><span>対象となる米国の個人アカウントを使用して、ウェブ上のカスタム アプリを接続します。</span></summary>
+<div class="agent-instructions">
+<p>Gemini Web アプリで、接続アプリを開き、MCP サーバー URL をカスタム アプリとして追加します。 Google では現在、個人アカウント、18 歳以上、インターフェース言語が英語、履歴がオンになっている必要があります。<a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini セットアップガイド</a></p>
+</div>
+</details>
+<details class="agent-option" id="grok">
+<summary><strong>Grok Bot</strong><span>現在のプランの読み取りと Intervals.icu の権限確認は検証済みです。</span></summary>
+<div class="agent-instructions">
+<p>Grok Bot にカスタム MCP サーバーとして URL を追加し、Intervals.icu にサインインして、Grok に現在のプランを読み取るように依頼します。 <a href="https://docs.x.ai/grok-bot/computer-and-apps">Grok Bot 接続ガイド</a></p>
+</div>
+</details>
+<details class="agent-option" id="muse">
+<summary><strong>Muse</strong><span>チャットでカスタム コネクタを作成するように Muse に依頼します。</span></summary>
+<div class="agent-instructions">
+<p>Muse に MCP サーバーの URL を指定し、Long Run Hybrid Coach 用のコネクタを作成するように依頼します。 Intervals.icu へのサインインと Muse を介したトレーニング ログの読み取りをまだ検証していません。 <a href="https://www.meta.com/en-gb/help/superintelligence/1687253048996149/">Muse コネクタ ガイド</a></p>
+</div>
+</details>
+</div>
+<a class="story-link" href="coach.html#first-message">最初のコーチング メッセージを送信する<span aria-hidden="true">→</span></a>
+</main>
+<footer>
+<div class="wrap footer-row">
+<div>ペース＆ステイストロング · 独立したプロジェクト</div>
+<div><a href="support.html">サポート</a> · <a href="privacy.html">プライバシー</a> · <a href="terms.html">利用規約</a> · <a href="https://github.com/atomchung/long-run-hybrid-coach">Source</a> · <a href="../agents.html" hreflang="en" lang="en">English</a> · <a href="../zh/agents.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · 日本語</div>
+</div>
+<div class="wrap"><p class="fine">最終更新日 <time datetime="2026-12-02">2026 年 12 月 2 日</time></p><p class="fine"><strong>ホストされたバージョンは公開中です。</strong> これは初期の独立したプロジェクトです。可用性は変更される可能性があり、何ができるかは使用する AI 製品とプランによって異なります。</p><p class="fine">Long Run Hybrid Coach は独立したプロジェクトであり、Garmin、Intervals.icu、Apple、その他のデバイスやプラットフォームのプロバイダーと提携、承認、後援されていません。 Garmin および Intervals.icu は、それぞれの所有者の商標です。</p></div>
+</footer>
+</body>
+</html>
