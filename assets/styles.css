@@ -101,7 +101,9 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .lede:lang(zh-Hant) { max-width: 26em; }
 .actions { gap: 1.25rem; flex-wrap: wrap; margin: 1.6rem 0 0; }
 .brand-home .hero .actions { max-width: 29rem; gap: .75rem; }
-.brand-home .hero .actions .button { flex: 1 1 14.1rem; white-space: nowrap; }
+.brand-home .hero .actions .button { flex: 1 1 14.1rem; white-space: nowrap; color: var(--ink); background: rgba(248, 246, 238, .78); border: 1px solid rgba(34, 37, 30, .48); font-weight: 650; }
+.brand-home .hero .actions .button:hover { background: var(--paper); border-color: var(--ink); }
+.brand-home .hero .actions .button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .hero .button { background: var(--coral); }
 .hero .button:hover { background: #923520; }
 .feature {
@@ -495,6 +497,7 @@ html:lang(ja) {--body:"DM Sans","Hiragino Sans","Yu Gothic",sans-serif}
 .language-options a:hover,.language-options a[aria-current="page"] {background:#e5e8da}
 
 @media (max-width:650px) {
+  .brand-home .hero .actions { max-width: 15rem; }
   .cover-nav .site-nav {display:grid;grid-template-columns:1fr auto;gap:0 .5rem}
   .cover-nav .brand {grid-row:1;grid-column:1/-1;margin-right:0}
   .cover-nav .nav-tools {grid-row:2;grid-column:2;margin:0}
