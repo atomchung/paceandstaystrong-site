@@ -100,6 +100,8 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .lede { margin: 1.55rem 0 0; max-width: 46ch; color: var(--soft); font-size: clamp(1rem, 1.3vw, 1.16rem); line-height: 1.55; }
 .lede:lang(zh-Hant) { max-width: 26em; }
 .actions { gap: 1.25rem; flex-wrap: wrap; margin: 1.6rem 0 0; }
+.brand-home .hero .actions { max-width: 29rem; gap: .75rem; }
+.brand-home .hero .actions .button { flex: 1 1 14.1rem; white-space: nowrap; }
 .hero .button { background: var(--coral); }
 .hero .button:hover { background: #923520; }
 .feature {
