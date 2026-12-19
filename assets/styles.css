@@ -95,6 +95,8 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .hero h1 em { color: var(--coral); font-weight: 800; }
 .hero h1:lang(zh-Hant) { font-size: clamp(3rem, 5.5vw, 5.35rem); line-height: 1.08; }
 .hero h1:lang(zh-Hant) em { font-style: normal; }
+.hero h1:lang(ja) { font-size: clamp(2.4rem, 5.1vw, 3.5rem); line-height: 1.12; letter-spacing: -.04em; }
+.hero h1:lang(ja) em { font-style: normal; }
 .lede { margin: 1.55rem 0 0; max-width: 46ch; color: var(--soft); font-size: clamp(1rem, 1.3vw, 1.16rem); line-height: 1.55; }
 .lede:lang(zh-Hant) { max-width: 26em; }
 .actions { gap: 1.25rem; flex-wrap: wrap; margin: 1.6rem 0 0; }
@@ -483,7 +485,7 @@ html:lang(ja) {--body:"DM Sans","Hiragino Sans","Yu Gothic",sans-serif}
 :lang(ja):is(h1,h2,h3) {font-family:var(--body);font-weight:800;line-height:1.22;letter-spacing:-.035em}
 :lang(ja):is(h2) {font-size:clamp(2rem,3.6vw,3.15rem)}
 .language-menu {position:relative;z-index:8;flex:none}
-.language-menu summary {display:flex;align-items:center;gap:.35rem;min-height:44px;list-style:none;white-space:nowrap;font:650 .875rem/1.4 var(--body);cursor:pointer}
+.language-menu summary {display:flex;align-items:center;gap:.35rem;min-height:44px;list-style:none;white-space:nowrap;font:650 .91rem/1.58 var(--body);cursor:pointer}
 .language-menu summary::-webkit-details-marker {display:none}
 .language-menu summary:focus-visible {outline:3px solid #147296;outline-offset:3px}
 .language-options {position:absolute;right:0;top:100%;min-width:9.5rem;padding:.4rem;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:.5rem;box-shadow:0 8px 24px #0002}
@@ -492,7 +494,8 @@ html:lang(ja) {--body:"DM Sans","Hiragino Sans","Yu Gothic",sans-serif}
 
 @media (max-width:650px) {
   .cover-nav .site-nav {display:grid;grid-template-columns:1fr auto;gap:0 .5rem}
-  .cover-nav .brand {grid-row:1;grid-column:1;margin-right:0}
-  .cover-nav .nav-tools {grid-row:1;grid-column:2;margin:0}
-  .cover-nav .nav-links {grid-row:2;grid-column:1/-1}
+  .cover-nav .brand {grid-row:1;grid-column:1/-1;margin-right:0}
+  .cover-nav .nav-tools {grid-row:2;grid-column:2;margin:0}
+  .cover-nav .nav-links {grid-row:2;grid-column:1;gap:.5rem;min-width:0}
+  .cover-nav .language-menu summary {font-size:.78rem}
 }
