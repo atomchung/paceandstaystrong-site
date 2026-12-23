@@ -18,7 +18,8 @@ rule in `AGENTS.md` of the private garmin-watch-face-bridge repository.
 
 `terms.html`, `privacy.html` and `support.html` are shared by both products. Each keeps the
 Coach sections first and adds one PacePal section: terms section 13 (`#pacepal-terms`), privacy
-section 12 (`#pacepal-privacy`), support section 8 (`#pacepal`). Product pages describe what the
+section 12 (`#pacepal-privacy`), support section 8 (`#pacepal`). Privacy section 13 (`#sidepal-privacy`) covers the Sidepal watch face,
+which has no product page yet. Product pages describe what the
 product does; policy wording lives on these shared pages.
 The rest of this README describes the Coach pages unless it names PacePal.
 
