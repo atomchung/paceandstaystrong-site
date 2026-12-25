@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-DW+i0sXN4BhcH5NBnVb0otHVY7sR/K+QWMxPJYox7OI='; script-src 'sha256-mou79rwzlRKmQtrmtaZag4hkAHsZtJkhYCzlmPxljFQ='; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Bring Muse to your watch · Sidepal</title>
+<!-- The Sidepal watch face opens this page by its QR code. The pairing code stays behind the # and reaches no server.
+     No analytics and nothing from other sites, on purpose. After a change to the style or the script, update its hash above. -->
+<style>*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#1258a4;color:#fff;font:17px/1.55 system-ui,-apple-system,"PingFang TC","Hiragino Sans",sans-serif}
+.sky{background:#faf3e0;color:#213344;text-align:center;padding:28px 20px 26px;border-bottom:8px solid #87c9f3}
+.sky img{display:block;margin:0 auto 16px;width:min(44vw,176px);height:auto;border-radius:50%;box-shadow:0 0 0 6px #213344}
+main{max-width:27rem;margin:auto;padding:24px 20px 44px}
+h1{font-size:1.72rem;line-height:1.22;margin:0 auto 8px;max-width:22rem;text-wrap:balance}h2{font-size:1.14rem;margin:32px 0 8px}
+.sky p{margin:0 auto;max-width:22rem;text-wrap:balance}label{display:block;font-weight:700;margin-bottom:8px}
+input,textarea{width:100%;border:3px solid #213344;border-radius:16px;background:#fffcf2;color:#213344;padding:12px;font:inherit}
+input{font-size:1.9rem;font-weight:800;letter-spacing:.12em;text-align:center;margin-bottom:16px}textarea{height:11rem;font-size:.92rem;margin-top:12px}
+.go,.copy{display:block;width:100%;min-height:54px;padding:13px 18px;border-radius:18px;font:inherit;font-weight:800;text-align:center;cursor:pointer}
+.go{background:#ff6b35;color:#1b2733;border:3px solid #213344;box-shadow:4px 4px 0 #213344;text-decoration:none;font-size:1.12rem}
+.copy{background:none;color:#fff;border:0;text-decoration:underline;text-underline-offset:4px}
+.off{opacity:.5;pointer-events:none}a{color:inherit}:focus-visible{outline:4px solid #ffd479;outline-offset:3px}
+.said{text-align:center;margin:10px 0 0}#done{font-weight:800}ul{margin:0;padding-left:1.2em}li{margin:0 0 8px}
+.small{font-size:.92rem}.seal{background:#0c3b70;border-radius:16px;padding:12px 16px;margin:24px 0 0}footer{margin-top:28px}footer p{margin:4px 0 0}</style>
+</head>
+<body>
+<header class="sky"><img id="face" src="assets/sidepal/ask.webp" width="176" height="176" alt="The goldfish watch face asking: coffee or tea first?">
+<h1 data-t="title">Bring Muse to your watch</h1>
+<p data-t="lead">Send Muse one message and it moves into the goldfish on your watch.</p></header>
+<main>
+<div id="none"><label for="digits" data-t="none">Type the six digits from your watch</label><input id="digits" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="000 000"></div>
+<a class="go" id="go" href="https://muse.ai/chat" rel="noreferrer" data-t="go">Copy and open Muse</a>
+<button class="copy" id="copy" type="button" data-t="copy">Copy the message only</button>
+<div role="status"><p id="paste" class="said" data-t="paste">In Muse, paste it and send.</p><p id="done" class="said" hidden data-t="done">Copied. Paste it in Muse and send.</p><p id="wait" class="said" hidden data-t="wait">Keep your phone near the watch. Within about 1 to 5 minutes it says “Paired with Muse!”</p><p id="failed" class="said" hidden data-t="failed">Could not copy. Select the message below and copy it yourself.</p></div>
+<textarea id="say" readonly hidden aria-label="Message for Muse"></textarea>
+<p class="seal" data-t="seal">Messages are end-to-end encrypted: our server cannot read what Muse writes to you.</p>
+<h2 data-t="next">Once you are paired</h2>
+<ul id="points"><li>Muse talks to you and asks you things on the watch face. The goldfish acts out its mood.</li><li>Hold an answer on the watch to pick it. Muse carries on from there.</li><li>Muse asks you once before it connects to GitHub and once for Sidepal. Choose to always allow the site.</li></ul>
+<footer class="small"><p data-t="late">The code works for 10 minutes. After that, hold the watch and scan the new one.</p><p data-t="own">The message holds the pairing code of your watch. Use only a code from your own watch, and do not share it.</p><p><a id="privacy" href="privacy.html#sidepal-privacy" data-t="privacy">Privacy</a> · <a href="https://github.com/atomchung/sidepal-muse-garmin">GitHub</a></p><p data-t="note">Unofficial. Not affiliated with Meta or Garmin.</p></footer>
+</main>
+<script>const T={"en":{"title":"Bring Muse to your watch","lead":"Send Muse one message and it moves into the goldfish on your watch.","none":"Type the six digits from your watch","go":"Copy and open Muse","copy":"Copy the message only","paste":"In Muse, paste it and send.","done":"Copied. Paste it in Muse and send.","wait":"Keep your phone near the watch. Within about 1 to 5 minutes it says “Paired with Muse!”","failed":"Could not copy. Select the message below and copy it yourself.","label":"Message for Muse","late":"The code works for 10 minutes. After that, hold the watch and scan the new one.","next":"Once you are paired","points":["Muse talks to you and asks you things on the watch face. The goldfish acts out its mood.","Hold an answer on the watch to pick it. Muse carries on from there.","Muse asks you once before it connects to GitHub and once for Sidepal. Choose to always allow the site."],"seal":"Messages are end-to-end encrypted: our server cannot read what Muse writes to you.","own":"The message holds the pairing code of your watch. Use only a code from your own watch, and do not share it.","privacy":"Privacy","note":"Unofficial. Not affiliated with Meta or Garmin.","alt":"The goldfish watch face asking: coffee or tea first?","say":"Use Git to download Sidepal (update it if you already have it), follow its SKILL.md to pair with my Garmin watch, and set up the schedule that lets you talk to me there. My pairing code is {code}. It works for 10 minutes, so please pair right away.{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":" My time zone is {tz}."},"zh-Hant":{"title":"讓 Muse 住進你的手錶","lead":"傳一則訊息給 Muse，它就會住進手錶上的金魚。","none":"輸入手錶上的六位數字","go":"複製並打開 Muse","copy":"只複製訊息","paste":"到 Muse 貼上，送出就好。","done":"已複製。到 Muse 貼上，送出就好。","wait":"手機放在手錶旁邊。大約 1 到 5 分鐘內，錶面會說「配對好了！」","failed":"沒有複製成功。請選取下面的訊息自己複製。","label":"給 Muse 的訊息","late":"配對碼 10 分鐘內有效。過期了就在手錶上長按，再掃一次新的。","next":"配對好之後","points":["Muse 會在錶面上跟你說話、問你問題，心情由金魚演出來。","在手錶上長按答案就能回答，Muse 會接著聊。","Muse 第一次連 GitHub 和 Sidepal 時會各問你一次，選「這個網站一律允許」。"],"seal":"訊息有端對端加密：Muse 寫給你的話，我們的伺服器讀不到。","own":"訊息裡有你手錶的配對碼。只用自己手錶上的碼，也不要分享給別人。","privacy":"隱私說明","note":"非官方作品，與 Meta、Garmin 無關。","alt":"金魚錶面正在問：先喝咖啡還是茶？","say":"請用 Git 下載 Sidepal（已經有了就先更新），照裡面的 SKILL.md 和我的 Garmin 手錶配對，並設定排程，讓你能在手錶上跟我說話。配對碼是 {code}，10 分鐘內有效，請馬上配對。{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":"我的時區是 {tz}。"},"zh-Hans":{"title":"让 Muse 住进你的手表","lead":"发一条消息给 Muse，它就会住进手表上的金鱼。","none":"输入手表上的六位数字","go":"复制并打开 Muse","copy":"只复制消息","paste":"到 Muse 粘贴，发送就好。","done":"已复制。到 Muse 粘贴，发送就好。","wait":"手机放在手表旁边。大约 1 到 5 分钟内，表盘会说“配对好了！”","failed":"没有复制成功。请选中下面的消息自己复制。","label":"给 Muse 的消息","late":"配对码 10 分钟内有效。过期了就在手表上长按，再扫一次新的。","next":"配对好之后","points":["Muse 会在表盘上跟你说话、问你问题，心情由金鱼演出来。","在手表上长按答案就能回答，Muse 会接着聊。","Muse 第一次连接 GitHub 和 Sidepal 时会各问你一次，选“始终允许此网站”。"],"seal":"消息有端到端加密：Muse 写给你的话，我们的服务器读不到。","own":"消息里有你手表的配对码。只用自己手表上的码，也不要分享给别人。","privacy":"隐私说明","note":"非官方作品，与 Meta、Garmin 无关。","alt":"金鱼表盘正在问：先喝咖啡还是茶？","say":"请用 Git 下载 Sidepal（已经有了就先更新），照里面的 SKILL.md 和我的 Garmin 手表配对，并设置定时任务，让你能在手表上跟我说话。配对码是 {code}，10 分钟内有效，请马上配对。{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":"我的时区是 {tz}。"},"ja":{"title":"Museをあなたの時計に","lead":"Museにメッセージを1通送ると、時計の金魚にMuseがやって来ます。","none":"時計に表示された6桁の数字を入力","go":"コピーしてMuseを開く","copy":"メッセージだけコピー","paste":"Museに貼り付けて送信してください。","done":"コピーしました。Museに貼り付けて送信してください。","wait":"スマホを時計の近くに置いてください。1〜5分ほどで時計に「ペアリング完了！」と表示されます。","failed":"コピーできませんでした。下のメッセージを選択してコピーしてください。","label":"Museへのメッセージ","late":"コードの有効時間は10分です。切れたら時計を長押しして、新しいコードを読み取ってください。","next":"ペアリングのあと","points":["Museが文字盤で話しかけたり、質問したりします。気分は金魚が演じます。","時計で答えを長押しすると返事ができ、Museが話を続けます。","Museが初めてGitHubとSidepalに接続するとき、それぞれ1回確認されます。「このサイトを常に許可」を選んでください。"],"seal":"メッセージはエンドツーエンドで暗号化され、Museが書いた言葉を私たちのサーバーは読めません。","own":"メッセージには時計のペアリングコードが入っています。自分の時計のコードだけを使い、他の人に教えないでください。","privacy":"プライバシー","note":"非公式です。Meta、Garminとは関係ありません。","alt":"金魚の文字盤がコーヒーと紅茶のどちらが先か聞いている","say":"GitでSidepalをダウンロードし（すでにある場合は更新し）、SKILL.mdに従って私のGarminウォッチとペアリングして、時計で私に話しかけられるように定期実行を設定してください。ペアリングコードは {code} です。有効時間は10分なので、すぐにペアリングしてください。{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":"私のタイムゾーンは {tz} です。"},"fr":{"title":"Muse arrive sur ta montre","lead":"Envoie un message à Muse et il s’installe dans le poisson rouge de ta montre.","none":"Saisis les six chiffres affichés sur la montre","go":"Copier et ouvrir Muse","copy":"Copier seulement le message","paste":"Dans Muse, colle-le et envoie.","done":"Copié. Colle-le dans Muse et envoie.","wait":"Garde le téléphone près de la montre. D’ici 1 à 5 minutes, elle affiche « Muse est associé ! »","failed":"La copie a échoué. Sélectionne le message ci-dessous et copie-le.","label":"Message pour Muse","late":"Le code est valable 10 minutes. Ensuite, appuie longuement sur la montre et scanne le nouveau.","next":"Une fois associé","points":["Muse te parle et te pose des questions sur le cadran. Le poisson rouge joue son humeur.","Appuie longuement sur une réponse pour la choisir. Muse continue la conversation.","Muse te demande ton accord une fois pour GitHub et une fois pour Sidepal. Choisis de toujours autoriser le site."],"seal":"Les messages sont chiffrés de bout en bout : notre serveur ne peut pas lire ce que Muse t’écrit.","own":"Le message contient le code de ta montre. N’utilise que le code de ta propre montre et ne le partage pas.","privacy":"Confidentialité","note":"Non officiel. Sans lien avec Meta ni Garmin.","alt":"Le cadran au poisson rouge demande : café ou thé d’abord ?","say":"Télécharge Sidepal avec Git (ou mets-le à jour si tu l’as déjà), suis son SKILL.md pour l’associer à ma montre Garmin et programme les vérifications qui te permettent de me parler sur la montre. Mon code est {code}. Il est valable 10 minutes, alors associe-la tout de suite.{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":" Mon fuseau horaire est {tz}."}},$=i=>document.getElementById(i),pick=()=>{for(const l of navigator.languages||[navigator.language]){const s=l.toLowerCase()
+if(s.startsWith('zh'))return/hans|cn|sg|my/.test(s)&&!/hant/.test(s)?'zh-Hans':'zh-Hant'
+for(const k of['en','ja','fr'])if(s.startsWith(k))return k}return'en'}
+const lang=pick(),t=T[lang],page=location.hash.slice(1).toUpperCase(),m=$('say')
+document.documentElement.lang=lang;document.title=t.title+' · Sidepal'
+for(const e of document.querySelectorAll('[data-t]'))e.textContent=t[e.dataset.t]
+document.querySelectorAll('#points li').forEach((e,i)=>e.textContent=t.points[i])
+$('face').alt=t.alt;m.setAttribute('aria-label',t.label)
+$('privacy').href=(lang[0]==='z'?'zh/':lang==='ja'?'ja/':'')+'privacy.html#sidepal-privacy'
+let zone='';try{const z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(/^[A-Za-z0-9_+/-]{2,40}$/.test(z))zone=t.zone.replace('{tz}',z)}catch{}
+const code=(digits,print)=>{const on=/^[0-9]{6}$/.test(digits)
+m.value=on?t.say.replace('{code}',print?digits+'-'+print:digits).replace('{zone}',zone):''
+for(const i of['go','copy']){$(i).classList.toggle('off',!on);$(i).setAttribute('aria-disabled',!on)}}
+const scan=/^([0-9]{6})([A-Z2-7]{12})?$/.exec(page);$('none').hidden=!!scan;code(scan?scan[1]:'',scan&&scan[2])
+$('digits').oninput=e=>code(e.target.value.replace(/[^0-9]/g,''))
+addEventListener('hashchange',()=>location.reload())
+const tell=ok=>{$('paste').hidden=true;$('done').hidden=$('wait').hidden=!ok;$('failed').hidden=m.hidden=ok}
+// The copy has to happen inside the tap, before the other app takes over.
+const copy=()=>{m.hidden=false;m.focus({preventScroll:true});m.setSelectionRange(0,m.value.length);let ok=false
+try{ok=document.execCommand('copy')}catch{}m.blur();tell(ok)
+if(!ok&&navigator.clipboard)navigator.clipboard.writeText(m.value).then(()=>tell(true),()=>{});return ok}
+$('copy').onclick=()=>{if(m.value)copy()}
+$('go').onclick=e=>{if(!m.value||!copy())e.preventDefault()}</script>
+</body>
+</html>

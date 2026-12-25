@@ -86,6 +86,11 @@ the navigation rather than served by it.
    Traditional Chinese font stack keyed off `html[lang="zh-Hant"]`, lives in
    `assets/styles.css` rather than being repeated per page.
 
+`pair.html` is the one page outside these rules. The Sidepal watch face opens it by a QR code whose size fits a single
+address of 35 characters, so one file picks its words from the browser's language. It has no mirrors, no place in the
+sitemap, no analytics and nothing from other sites: the pairing code behind the `#` must not leave the phone. Its
+Content-Security-Policy names the hashes of its own style and script, so a change to either needs the new hash.
+
 ### The four listing URLs
 
 `/` is the brand homepage that presents both products; the Coach's own page is `coach.html`,
