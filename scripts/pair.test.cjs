@@ -64,8 +64,8 @@ for (const [locale, expected] of Object.entries(locales)) {
     assert.equal(clipboard.text, key);
     await elements.go.onclick({ preventDefault() {} });
     assert.equal(location.href, 'https://muse.ai/chat');
-    assert.match(clipboard.text, /connect.*012345-ABCDEF234567.*Asia\/Taipei.*settings.*turn.*update_watch.*guide.*15/);
-    assert.match(clipboard.text, /turn_id.*requestId.*hello/);
+    assert.match(clipboard.text, /connect.*012345-ABCDEF234567.*10.*Asia\/Taipei.*next/);
+    assert.doesNotMatch(clipboard.text, /update_watch|turn_id|requestId|hello|settings|guide/);
     assert.deepEqual(clipboard.text.match(/https?:\/\/\S+/g), ['https://sidepal.paceandstaystrong.com/mcp']);
     assert.ok(clipboard.text.includes('MCP') && clipboard.text.includes('Bearer'));
     assert.doesNotMatch(clipboard.text, /[a-f0-9]{64}|\{endpoint\}/i);
