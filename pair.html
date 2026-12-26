@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-8Xv/XyU4exBu8p9UlGcHuJavIzTt1HBahWb6zIkFi/o='; script-src 'sha256-/Z/WxjR7jjx1n4JYTSiuVLhSwW2+vxOKIxGTyDqHNqo='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-rtyuct8EYvPLm9p3abfZ6j0+SuqARak3uLW5b6e9kMs='; script-src 'sha256-2/FFLBajUQmkdGAHUpJ3mG6hTDjnb8evCxOBroPgwLQ='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>Bring Muse to your watch · Sidepal</title>
@@ -32,28 +32,297 @@ input{font-size:1.9rem;font-weight:800;letter-spacing:.12em;text-align:center;ma
 .token{position:absolute;top:18px;left:33.5%;width:20px;height:22px;margin-left:-10px;border-radius:5px;background:#fffcf2;box-shadow:0 0 0 2px #213344;z-index:1}
 .token.shut{left:66.5%;background:#ff6b35}.token.shut:before{content:"";position:absolute;left:5px;top:-8px;width:10px;height:10px;border:3px solid #213344;border-bottom:0;border-radius:6px 6px 0 0}
 .path.local .open{background:#ff6b35}.path.local .open:before{content:"";position:absolute;left:5px;top:-8px;width:10px;height:10px;border:3px solid #213344;border-bottom:0;border-radius:6px 6px 0 0}
-#seal{margin:12px 0 20px;text-wrap:balance}footer{margin-top:28px}footer p{margin:4px 0 0}</style>
+#seal{margin:12px 0 20px;text-wrap:balance}footer{margin-top:28px}footer p{margin:4px 0 0}
+code{overflow-wrap:anywhere;user-select:all}
+#setup p,details{margin:10px 0}
+summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+#setup .copy{background:#0c3b70}
+#other{margin:0 0 12px}
+</style>
 </head>
 <body>
 <header class="sky"><img id="face" src="assets/sidepal/ask.webp" width="176" height="176" alt="The goldfish watch face asking: coffee or tea first?">
 <h1 data-t="title">Bring Muse to your watch</h1>
-<p data-t="lead">Send Muse one message and it moves into the goldfish on your watch.</p></header>
+<p data-t="lead">Connect Sidepal, then send Muse one message to pair your watch.</p></header>
 <main>
 <div id="none"><label for="digits" data-t="none">Type the six digits from your watch</label><input id="digits" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="000 000"></div>
 <div class="path" id="path"><i class="token open"></i><i class="token shut"></i>
 <div><b class="spot m">M</b><strong>Muse</strong><span id="at-muse"></span></div><div><b class="spot s"></b><strong data-t="server">Server</strong><span id="at-server"></span></div><div><b class="spot"><img src="assets/sidepal/ask.webp" width="52" height="52" alt=""></b><strong data-t="watch">Your watch</strong><span data-t="opens">opens it</span></div></div>
-<p class="said" id="seal">Messages are encrypted when they reach our server. It keeps only the encrypted text, for 7 days. Nothing to install.</p>
+<p class="said" id="seal">Messages are encrypted when they reach our server. It keeps only the encrypted text, for 7 days. Notes are also encrypted for 7 days.</p>
+<button class="copy" id="other" type="button">Want end-to-end encryption?</button>
+<section id="setup">
+<h2 data-t="first">1. Connect Sidepal to Muse</h2>
+<p data-t="support"></p>
+<p><code id="endpoint">https://sidepal.paceandstaystrong.com/mcp</code></p>
+<p data-t="auth"></p>
+<button class="copy" id="key" type="button" data-t="key"></button>
+<p class="small" data-t="warning"></p>
+<details id="hook">
+<summary data-t="hook"></summary>
+<p data-t="when"></p>
+<code>POST https://sidepal.paceandstaystrong.com/due</code>
+<button class="copy" id="due" type="button" data-t="due"></button>
+</details>
+<p class="small" id="result" role="status"></p>
+<h2 data-t="second">2. Send one message</h2>
+</section>
 <a class="go" id="go" href="https://muse.ai/chat" rel="noreferrer" data-t="go">Copy and open Muse</a>
 <button class="copy" id="copy" type="button" data-t="copy">Copy the message only</button>
 <div role="status"><p id="paste" class="said" data-t="paste">In Muse, paste it and send.</p><p id="done" class="said" hidden data-t="done">Copied. Paste it in Muse and send.</p><p id="wait" class="said" hidden data-t="wait">Keep your phone near the watch. Within about 1 to 5 minutes it says “Paired with Muse!”</p><p id="failed" class="said" hidden data-t="failed">Could not copy. Select the message below and copy it yourself.</p></div>
-<p class="ask" id="allow">Muse may ask for your permission to connect to Sidepal. Allow it.</p>
+<p class="ask" id="allow">To delete your pairing, ask Muse to run disconnect, then remove the schedule, hook and connector.</p>
 <textarea id="say" readonly hidden aria-label="Message for Muse"></textarea>
-<button class="copy" id="other" type="button">Want end-to-end encryption?</button>
+
 <h2 data-t="next">Once you are paired</h2>
 <ul id="points"><li>Muse talks to you and asks you things on the watch face. The goldfish acts out its mood.</li><li>Hold an answer on the watch to pick it. Muse carries on from there.</li></ul>
 <footer class="small"><p data-t="late">The code works for 10 minutes. After that, hold the watch and scan the new one.</p><p data-t="own">The message holds the pairing code of your watch. Use only a code from your own watch, and do not share it.</p><p><a id="privacy" href="privacy.html#sidepal-privacy" data-t="privacy">Privacy</a> · <a href="https://github.com/atomchung/sidepal-muse-garmin">GitHub</a></p><p data-t="note">Unofficial. Not affiliated with Meta or Garmin.</p></footer>
 </main>
-<script>const T={"en":{"title":"Bring Muse to your watch","lead":"Send Muse one message and it moves into the goldfish on your watch.","none":"Type the six digits from your watch","go":"Copy and open Muse","copy":"Copy the message only","paste":"In Muse, paste it and send.","done":"Copied. Paste it in Muse and send.","wait":"Keep your phone near the watch. Within about 1 to 5 minutes it says “Paired with Muse!”","failed":"Could not copy. Select the message below and copy it yourself.","label":"Message for Muse","late":"The code works for 10 minutes. After that, hold the watch and scan the new one.","next":"Once you are paired","points":["Muse talks to you and asks you things on the watch face. The goldfish acts out its mood.","Hold an answer on the watch to pick it. Muse carries on from there."],"seal":"Muse installs a small tool and encrypts messages before they leave it. Our server cannot read them.","typed":" Scanning the QR code is the safer way: Muse then also checks the key of your watch.","own":"The message holds the pairing code of your watch. Use only a code from your own watch, and do not share it.","privacy":"Privacy","note":"Unofficial. Not affiliated with Meta or Garmin.","alt":"The goldfish watch face asking: coffee or tea first?","say":"Use Git to download Sidepal (update it if you already have it), follow its SKILL.md to pair with my Garmin watch, and set up the schedule that lets you talk to me there. My pairing code is {code}. It works for 10 minutes, so please pair right away.{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":" My time zone is {tz}.","server":"Server","watch":"Your watch","writes":"writes","locks":"encrypts","passes":"passes it on","opens":"opens it","kept":"Messages are encrypted when they reach our server. It keeps only the encrypted text, for 7 days. Nothing to install.","allow":"Muse may ask for your permission to connect to Sidepal. Allow it.","allows":"Muse asks you once for GitHub and once for Sidepal: choose to always allow the site. On a Mac it may also show a security warning.","other":"Want end-to-end encryption?","back":"Back to server encryption","link":"Please create a custom connector called Sidepal, so that you can talk to me on my Garmin watch. It is an MCP server at {url} and needs no sign-in. If you already have a Sidepal connector, use that one. Then run its connect tool right away with my pairing code {code}, which works for 10 minutes, and follow its guide tool to finish the setup, with the check every 60 seconds and the schedule three times a day.{zone} The address is only for my watch, so please do not share it."},"zh-Hant":{"title":"讓 Muse 住進你的手錶","lead":"傳一則訊息給 Muse，它就會住進手錶上的金魚。","none":"輸入手錶上的六位數字","go":"複製並打開 Muse","copy":"只複製訊息","paste":"到 Muse 貼上，送出就好。","done":"已複製。到 Muse 貼上，送出就好。","wait":"手機放在手錶旁邊。大約 1 到 5 分鐘內，錶面會說「配對好了！」","failed":"沒有複製成功。請選取下面的訊息自己複製。","label":"給 Muse 的訊息","late":"配對碼 10 分鐘內有效。過期了就在手錶上長按，再掃一次新的。","next":"配對好之後","points":["Muse 會在錶面上跟你說話、問你問題，心情由金魚演出來。","在手錶上長按答案就能回答，Muse 會接著聊。"],"seal":"Muse 會先裝一個小工具，訊息在離開 Muse 之前就加密，我們的伺服器讀不到。","typed":"掃 QR Code 更安全：Muse 還會核對你手錶的金鑰。","own":"訊息裡有你手錶的配對碼。只用自己手錶上的碼，也不要分享給別人。","privacy":"隱私說明","note":"非官方作品，與 Meta、Garmin 無關。","alt":"金魚錶面正在問：先喝咖啡還是茶？","say":"請用 Git 下載 Sidepal（已經有了就先更新），照裡面的 SKILL.md 和我的 Garmin 手錶配對，並設定排程，讓你能在手錶上跟我說話。配對碼是 {code}，10 分鐘內有效，請馬上配對。{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":"我的時區是 {tz}。","server":"伺服器","watch":"你的手錶","writes":"寫好訊息","locks":"加密","passes":"只轉送","opens":"解開來看","kept":"訊息傳到伺服器就加密，伺服器只存加密後的內容，7 天後刪除。不用安裝。","allow":"Muse 可能會請你授權連接 Sidepal，按同意就好。","allows":"Muse 第一次連 GitHub 和 Sidepal 時會各問你一次，選「這個網站一律允許」。Mac 版可能還會跳出安全警告。","other":"想要端對端加密？","back":"改回伺服器加密","link":"請幫我建立一個叫 Sidepal 的自訂連接器，讓你能在我的 Garmin 手錶上跟我說話。它是 MCP 伺服器，網址是 {url} ，不用登入。已經有 Sidepal 連接器就用原本的。建好後馬上用它的 connect 輸入配對碼 {code}（10 分鐘內有效），再照 guide 完成設定，包括每 60 秒的檢查和一天三次的排程。{zone}這個網址只給我的手錶用，請不要分享。"},"zh-Hans":{"title":"让 Muse 住进你的手表","lead":"发一条消息给 Muse，它就会住进手表上的金鱼。","none":"输入手表上的六位数字","go":"复制并打开 Muse","copy":"只复制消息","paste":"到 Muse 粘贴，发送就好。","done":"已复制。到 Muse 粘贴，发送就好。","wait":"手机放在手表旁边。大约 1 到 5 分钟内，表盘会说“配对好了！”","failed":"没有复制成功。请选中下面的消息自己复制。","label":"给 Muse 的消息","late":"配对码 10 分钟内有效。过期了就在手表上长按，再扫一次新的。","next":"配对好之后","points":["Muse 会在表盘上跟你说话、问你问题，心情由金鱼演出来。","在手表上长按答案就能回答，Muse 会接着聊。"],"seal":"Muse 会先装一个小工具，消息在离开 Muse 之前就加密，我们的服务器读不到。","typed":"扫 QR Code 更安全：Muse 还会核对你手表的密钥。","own":"消息里有你手表的配对码。只用自己手表上的码，也不要分享给别人。","privacy":"隐私说明","note":"非官方作品，与 Meta、Garmin 无关。","alt":"金鱼表盘正在问：先喝咖啡还是茶？","say":"请用 Git 下载 Sidepal（已经有了就先更新），照里面的 SKILL.md 和我的 Garmin 手表配对，并设置定时任务，让你能在手表上跟我说话。配对码是 {code}，10 分钟内有效，请马上配对。{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":"我的时区是 {tz}。","server":"服务器","watch":"你的手表","writes":"写好消息","locks":"加密","passes":"只转发","opens":"解开来看","kept":"消息传到服务器就加密，服务器只存加密后的内容，7 天后删除。不用安装。","allow":"Muse 可能会请你授权连接 Sidepal，点同意就好。","allows":"Muse 第一次连接 GitHub 和 Sidepal 时会各问你一次，选“始终允许此网站”。Mac 版可能还会弹出安全警告。","other":"想要端到端加密？","back":"改回服务器加密","link":"请帮我建立一个叫 Sidepal 的自定义连接器，让你能在我的 Garmin 手表上跟我说话。它是 MCP 服务器，网址是 {url} ，不用登录。已经有 Sidepal 连接器就用原来的。建好后马上用它的 connect 输入配对码 {code}（10 分钟内有效），再照 guide 完成设置，包括每 60 秒的检查和一天三次的定时任务。{zone}这个网址只给我的手表用，请不要分享。"},"ja":{"title":"Museをあなたの時計に","lead":"Museにメッセージを1通送ると、時計の金魚にMuseがやって来ます。","none":"時計に表示された6桁の数字を入力","go":"コピーしてMuseを開く","copy":"メッセージだけコピー","paste":"Museに貼り付けて送信してください。","done":"コピーしました。Museに貼り付けて送信してください。","wait":"スマホを時計の近くに置いてください。1〜5分ほどで時計に「ペアリング完了！」と表示されます。","failed":"コピーできませんでした。下のメッセージを選択してコピーしてください。","label":"Museへのメッセージ","late":"コードの有効時間は10分です。切れたら時計を長押しして、新しいコードを読み取ってください。","next":"ペアリングのあと","points":["Museが文字盤で話しかけたり、質問したりします。気分は金魚が演じます。","時計で答えを長押しすると返事ができ、Museが話を続けます。"],"seal":"Museが小さなツールをインストールし、送信する前にメッセージを暗号化します。私たちのサーバーは読めません。","typed":"QRコードを読み取ると、Museが時計の鍵も照合するので、より安全です。","own":"メッセージには時計のペアリングコードが入っています。自分の時計のコードだけを使い、他の人に教えないでください。","privacy":"プライバシー","note":"非公式です。Meta、Garminとは関係ありません。","alt":"金魚の文字盤がコーヒーと紅茶のどちらが先か聞いている","say":"GitでSidepalをダウンロードし（すでにある場合は更新し）、SKILL.mdに従って私のGarminウォッチとペアリングして、時計で私に話しかけられるように定期実行を設定してください。ペアリングコードは {code} です。有効時間は10分なので、すぐにペアリングしてください。{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":"私のタイムゾーンは {tz} です。","server":"サーバー","watch":"あなたの時計","writes":"書く","locks":"暗号化","passes":"渡すだけ","opens":"開いて表示","kept":"メッセージはサーバーに届いた時点で暗号化されます。サーバーには暗号化した内容だけを保存し、7日後に削除します。インストールは不要です。","allow":"MuseがSidepalへの接続の許可を求めることがあります。許可してください。","allows":"Museが初めてGitHubとSidepalに接続するとき、それぞれ1回確認されます。「このサイトを常に許可」を選んでください。Macではセキュリティの警告が出ることもあります。","other":"エンドツーエンド暗号化を使う","back":"サーバーでの暗号化に戻す","link":"Sidepalという名前のカスタムコネクターを作り、私のGarminウォッチで私に話しかけられるようにしてください。MCPサーバーで、アドレスは {url} 、ログインは不要です。Sidepalのコネクターがすでにある場合は、それを使ってください。作ったらすぐにconnectでペアリングコード {code}（有効時間は10分）を入力し、guideに従って、60秒ごとの確認と1日3回の定期実行も含めて設定を終えてください。{zone}このアドレスは私の時計専用なので、共有しないでください。"},"fr":{"title":"Muse arrive sur ta montre","lead":"Envoie un message à Muse et il s’installe dans le poisson rouge de ta montre.","none":"Saisis les six chiffres affichés sur la montre","go":"Copier et ouvrir Muse","copy":"Copier seulement le message","paste":"Dans Muse, colle-le et envoie.","done":"Copié. Colle-le dans Muse et envoie.","wait":"Garde le téléphone près de la montre. D’ici 1 à 5 minutes, elle affiche « Muse est associé ! »","failed":"La copie a échoué. Sélectionne le message ci-dessous et copie-le.","label":"Message pour Muse","late":"Le code est valable 10 minutes. Ensuite, appuie longuement sur la montre et scanne le nouveau.","next":"Une fois associé","points":["Muse te parle et te pose des questions sur le cadran. Le poisson rouge joue son humeur.","Appuie longuement sur une réponse pour la choisir. Muse continue la conversation."],"seal":"Muse installe un petit outil et chiffre les messages avant de les envoyer. Notre serveur ne peut pas les lire.","typed":" Scanner le QR code est plus sûr : Muse vérifie alors aussi la clé de ta montre.","own":"Le message contient le code de ta montre. N’utilise que le code de ta propre montre et ne le partage pas.","privacy":"Confidentialité","note":"Non officiel. Sans lien avec Meta ni Garmin.","alt":"Le cadran au poisson rouge demande : café ou thé d’abord ?","say":"Télécharge Sidepal avec Git (ou mets-le à jour si tu l’as déjà), suis son SKILL.md pour l’associer à ma montre Garmin et programme les vérifications qui te permettent de me parler sur la montre. Mon code est {code}. Il est valable 10 minutes, alors associe-la tout de suite.{zone} https://github.com/atomchung/sidepal-muse-garmin","zone":" Mon fuseau horaire est {tz}.","server":"Serveur","watch":"Ta montre","writes":"écrit","locks":"chiffre","passes":"transmet","opens":"ouvre","kept":"Les messages sont chiffrés dès leur arrivée sur notre serveur. Il ne garde que le texte chiffré, pendant 7 jours. Rien à installer.","allow":"Muse peut te demander l’autorisation de se connecter à Sidepal. Accepte.","allows":"Muse te demande ton accord une fois pour GitHub et une fois pour Sidepal : choisis de toujours autoriser le site. Sur Mac, un avertissement de sécurité peut aussi s’afficher.","other":"Tu veux le chiffrement de bout en bout ?","back":"Revenir au chiffrement sur le serveur","link":"Crée un connecteur personnalisé nommé Sidepal pour pouvoir me parler sur ma montre Garmin. C’est un serveur MCP à l’adresse {url} , sans connexion à un compte. Si tu as déjà un connecteur Sidepal, utilise-le. Lance ensuite tout de suite son outil connect avec mon code {code}, valable 10 minutes, puis suis son outil guide pour finir la configuration, avec la vérification toutes les 60 secondes et la programmation trois fois par jour.{zone} Cette adresse est réservée à ma montre, ne la partage pas."}},$=i=>document.getElementById(i),pick=()=>{for(const l of navigator.languages||[navigator.language]){const s=l.toLowerCase()
+<script>const T={
+"en":{
+  "title": "Bring Muse to your watch",
+  "lead": "Connect Sidepal, then send Muse one message to pair your watch.",
+  "none": "Type the six digits from your watch",
+  "go": "Copy and open Muse",
+  "copy": "Copy the message only",
+  "paste": "In Muse, paste it and send.",
+  "done": "Copied. Paste it in Muse and send.",
+  "wait": "Keep your phone near the watch. Within about 1 to 5 minutes it says “Paired with Muse!”",
+  "failed": "Could not copy. Select the message below and copy it yourself.",
+  "label": "Message for Muse",
+  "late": "The code works for 10 minutes. After that, hold the watch and scan the new one.",
+  "next": "Once you are paired",
+  "points": [
+    "Muse talks to you and asks you things on the watch face. The goldfish acts out its mood.",
+    "Hold an answer on the watch to pick it. Muse carries on from there."
+  ],
+  "seal": "Muse installs a small tool and encrypts messages before they leave it. Our server cannot read them.",
+  "typed": " Scanning the QR code is the safer way: Muse then also checks the key of your watch.",
+  "own": "The message holds the pairing code of your watch. Use only a code from your own watch, and do not share it.",
+  "privacy": "Privacy",
+  "note": "Unofficial. Not affiliated with Meta or Garmin.",
+  "alt": "The goldfish watch face asking: coffee or tea first?",
+  "say": "Use Git to download Sidepal (update it if you already have it), follow its SKILL.md to pair with my Garmin watch, and set up the schedule that lets you talk to me there. My pairing code is {code}. It works for 10 minutes, so please pair right away.{zone} https://github.com/atomchung/sidepal-muse-garmin",
+  "zone": " My time zone is {tz}.",
+  "server": "Server",
+  "watch": "Your watch",
+  "writes": "writes",
+  "locks": "encrypts",
+  "passes": "passes it on",
+  "opens": "opens it",
+  "kept": "Our server encrypts messages and notes on arrival and keeps them for 7 days.",
+  "allow": "To delete your pairing, ask Muse to run disconnect, then remove the schedule, hook and connector.",
+  "allows": "Review any requests to download the tool from GitHub and connect to Sidepal.",
+  "other": "Want end-to-end encryption?",
+  "back": "Back to server encryption",
+  "link": "Use Sidepal connect with {code} (10 min).{zone} Run turn, then update_watch with its turn_id and requestId \"hello\" for the first two-choice question. Defer during quiet hours. Save guide as the Sidepal skill. Set quiet hours and schedule per guide (3 times daily with the secure hook, otherwise check every 15 min outside quiet hours).",
+  "first": "1. Connect Sidepal to Muse",
+  "support": "Already set up? Reuse your connector and skip to step 2. Otherwise, add a remote MCP connector named Sidepal if Muse can store a secret header securely. If it can’t, choose end-to-end encryption above.",
+  "auth": "Set Authorization to Bearer followed by a space and the key below. If the credential field adds Bearer, paste just the key.",
+  "key": "Copy connector key",
+  "warning": "Each reload creates new keys on your device. Paste them only into secure credential fields. Keep them out of URLs and chat.",
+  "hook": "Optional · Check for replies every minute",
+  "when": "Only if a hook can keep its own Bearer credential secure, use the address below with the separate check key. Wake Muse only for {\"due\":true}. Otherwise skip this and use the schedule.",
+  "due": "Copy check key",
+  "copied": "Copied. Paste only into the secure credential field.",
+  "unavailable": "Could not copy the key. Use end-to-end encryption above.",
+  "second": "2. Send one message"
+},
+"zh-Hant":{
+  "title": "讓 Muse 住進你的手錶",
+  "lead": "連好 Sidepal，再傳一則訊息給 Muse，就能和手錶配對。",
+  "none": "輸入手錶上的六位數字",
+  "go": "複製並打開 Muse",
+  "copy": "只複製訊息",
+  "paste": "到 Muse 貼上，送出就好。",
+  "done": "已複製。到 Muse 貼上，送出就好。",
+  "wait": "手機放在手錶旁邊。大約 1 到 5 分鐘內，錶面會說「配對好了！」",
+  "failed": "沒有複製成功。請選取下面的訊息自己複製。",
+  "label": "給 Muse 的訊息",
+  "late": "配對碼 10 分鐘內有效。過期了就在手錶上長按，再掃一次新的。",
+  "next": "配對好之後",
+  "points": [
+    "Muse 會在錶面上跟你說話、問你問題，心情由金魚演出來。",
+    "在手錶上長按答案就能回答，Muse 會接著聊。"
+  ],
+  "seal": "Muse 會先裝一個小工具，訊息在離開 Muse 之前就加密，我們的伺服器讀不到。",
+  "typed": "掃 QR Code 更安全：Muse 還會核對你手錶的金鑰。",
+  "own": "訊息裡有你手錶的配對碼。只用自己手錶上的碼，也不要分享給別人。",
+  "privacy": "隱私說明",
+  "note": "非官方作品，與 Meta、Garmin 無關。",
+  "alt": "金魚錶面正在問：先喝咖啡還是茶？",
+  "say": "請用 Git 下載 Sidepal（已經有了就先更新），照裡面的 SKILL.md 和我的 Garmin 手錶配對，並設定排程，讓你能在手錶上跟我說話。配對碼是 {code}，10 分鐘內有效，請馬上配對。{zone} https://github.com/atomchung/sidepal-muse-garmin",
+  "zone": "我的時區是 {tz}。",
+  "server": "伺服器",
+  "watch": "你的手錶",
+  "writes": "寫好訊息",
+  "locks": "加密",
+  "passes": "只轉送",
+  "opens": "解開來看",
+  "kept": "訊息和筆記一到伺服器就加密，保存 7 天。",
+  "allow": "要刪除配對，請 Muse 執行 disconnect，再移除排程、hook 和連接器。",
+  "allows": "如果 Muse 要求從 GitHub 下載工具或連接 Sidepal，請先確認授權內容。",
+  "other": "想要端對端加密？",
+  "back": "改回伺服器加密",
+  "link": "請用 Sidepal 執行 connect，配對碼 {code}（10 分鐘內有效）。{zone}執行 turn，再用傳回的 turn_id 和 requestId「hello」執行 update_watch，送出第一題和兩個選項。安靜時段內請延後。將 guide 內容存為 Sidepal 技能，依指引設定安靜時段與排程。有安全 hook 就每天排程三次，否則在安靜時段外每 15 分鐘檢查。",
+  "first": "1. 讓 Muse 連上 Sidepal",
+  "support": "已設好連接器？沿用原本的，直接到第 2 步。第一次設定時，若 Muse 能安全保存驗證標頭，請新增名為 Sidepal 的遠端 MCP 連接器。若無法安全保存，請選上方的端對端加密。",
+  "auth": "Authorization 填入 Bearer、空格和下方金鑰。若安全憑證欄位會自動加上 Bearer，只貼金鑰。",
+  "key": "複製連接器金鑰",
+  "warning": "每次重新整理都會在你的裝置產生新金鑰。只貼到安全憑證欄位，別放進網址或對話。",
+  "hook": "選用 · 每分鐘檢查回覆",
+  "when": "若 hook 能安全保存獨立的 Bearer 憑證，請搭配下方網址和專用檢查金鑰。只有收到 {\"due\":true} 才喚醒 Muse。否則跳過這步，改用排程。",
+  "due": "複製檢查專用金鑰",
+  "copied": "已複製。請只貼到安全憑證欄位。",
+  "unavailable": "無法複製金鑰，請改用上方的端對端加密。",
+  "second": "2. 傳一則訊息給 Muse"
+},
+"zh-Hans":{
+  "title": "让 Muse 住进你的手表",
+  "lead": "连好 Sidepal，再发一条消息给 Muse，就能和手表配对。",
+  "none": "输入手表上的六位数字",
+  "go": "复制并打开 Muse",
+  "copy": "只复制消息",
+  "paste": "到 Muse 粘贴，发送就好。",
+  "done": "已复制。到 Muse 粘贴，发送就好。",
+  "wait": "手机放在手表旁边。大约 1 到 5 分钟内，表盘会说“配对好了！”",
+  "failed": "没有复制成功。请选中下面的消息自己复制。",
+  "label": "给 Muse 的消息",
+  "late": "配对码 10 分钟内有效。过期了就在手表上长按，再扫一次新的。",
+  "next": "配对好之后",
+  "points": [
+    "Muse 会在表盘上跟你说话、问你问题，心情由金鱼演出来。",
+    "在手表上长按答案就能回答，Muse 会接着聊。"
+  ],
+  "seal": "Muse 会先装一个小工具，消息在离开 Muse 之前就加密，我们的服务器读不到。",
+  "typed": "扫 QR Code 更安全：Muse 还会核对你手表的密钥。",
+  "own": "消息里有你手表的配对码。只用自己手表上的码，也不要分享给别人。",
+  "privacy": "隐私说明",
+  "note": "非官方作品，与 Meta、Garmin 无关。",
+  "alt": "金鱼表盘正在问：先喝咖啡还是茶？",
+  "say": "请用 Git 下载 Sidepal（已经有了就先更新），照里面的 SKILL.md 和我的 Garmin 手表配对，并设置定时任务，让你能在手表上跟我说话。配对码是 {code}，10 分钟内有效，请马上配对。{zone} https://github.com/atomchung/sidepal-muse-garmin",
+  "zone": "我的时区是 {tz}。",
+  "server": "服务器",
+  "watch": "你的手表",
+  "writes": "写好消息",
+  "locks": "加密",
+  "passes": "只转发",
+  "opens": "解开来看",
+  "kept": "消息和笔记一到服务器就加密，保存 7 天。",
+  "allow": "要删除配对，请 Muse 执行 disconnect，再移除定时任务、hook 和连接器。",
+  "allows": "如果 Muse 要求从 GitHub 下载工具或连接 Sidepal，请先确认授权内容。",
+  "other": "想要端到端加密？",
+  "back": "改回服务器加密",
+  "link": "请用 Sidepal 执行 connect，配对码 {code}（10 分钟内有效）。{zone}执行 turn，再用返回的 turn_id 和 requestId “hello” 执行 update_watch，发出第一题和两个选项。安静时段内请延后。将 guide 内容保存为 Sidepal 技能，按指引设置安静时段与定时任务。有安全 hook 就每天定时执行三次，否则在安静时段外每 15 分钟检查。",
+  "first": "1. 让 Muse 连上 Sidepal",
+  "support": "已设置连接器？沿用原来的，直接到第 2 步。初次设置时，若 Muse 能安全保存认证请求头，请添加名为 Sidepal 的远程 MCP 连接器。若无法安全保存，请选上方的端到端加密。",
+  "auth": "Authorization 填入 Bearer、空格和下方密钥。若安全凭据字段会自动加上 Bearer，只粘贴密钥。",
+  "key": "复制连接器密钥",
+  "warning": "每次刷新都会在你的设备上生成新密钥。只粘贴到安全凭据字段，别放进网址或聊天。",
+  "hook": "可选 · 每分钟检查回复",
+  "when": "若 hook 能安全保存独立的 Bearer 凭据，请搭配下方网址和专用检查密钥。只有收到 {\"due\":true} 才唤醒 Muse。否则跳过这步，改用定时任务。",
+  "due": "复制检查专用密钥",
+  "copied": "已复制。请只粘贴到安全凭据字段。",
+  "unavailable": "无法复制密钥，请改用上方的端到端加密。",
+  "second": "2. 发一条消息给 Muse"
+},
+"ja":{
+  "title": "Museをあなたの時計に",
+  "lead": "Sidepal を接続し、Muse にメッセージを1通送って時計とペアリングします。",
+  "none": "時計に表示された6桁の数字を入力",
+  "go": "コピーしてMuseを開く",
+  "copy": "メッセージだけコピー",
+  "paste": "Museに貼り付けて送信してください。",
+  "done": "コピーしました。Museに貼り付けて送信してください。",
+  "wait": "スマホを時計の近くに置いてください。1〜5分ほどで時計に「ペアリング完了！」と表示されます。",
+  "failed": "コピーできませんでした。下のメッセージを選択してコピーしてください。",
+  "label": "Museへのメッセージ",
+  "late": "コードの有効時間は10分です。切れたら時計を長押しして、新しいコードを読み取ってください。",
+  "next": "ペアリングのあと",
+  "points": [
+    "Museが文字盤で話しかけたり、質問したりします。気分は金魚が演じます。",
+    "時計で答えを長押しすると返事ができ、Museが話を続けます。"
+  ],
+  "seal": "Museが小さなツールをインストールし、送信する前にメッセージを暗号化します。私たちのサーバーは読めません。",
+  "typed": "QRコードを読み取ると、Museが時計の鍵も照合するので、より安全です。",
+  "own": "メッセージには時計のペアリングコードが入っています。自分の時計のコードだけを使い、他の人に教えないでください。",
+  "privacy": "プライバシー",
+  "note": "非公式です。Meta、Garminとは関係ありません。",
+  "alt": "金魚の文字盤がコーヒーと紅茶のどちらが先か聞いている",
+  "say": "GitでSidepalをダウンロードし（すでにある場合は更新し）、SKILL.mdに従って私のGarminウォッチとペアリングして、時計で私に話しかけられるように定期実行を設定してください。ペアリングコードは {code} です。有効時間は10分なので、すぐにペアリングしてください。{zone} https://github.com/atomchung/sidepal-muse-garmin",
+  "zone": "私のタイムゾーンは {tz} です。",
+  "server": "サーバー",
+  "watch": "あなたの時計",
+  "writes": "書く",
+  "locks": "暗号化",
+  "passes": "渡すだけ",
+  "opens": "開いて表示",
+  "kept": "メッセージとメモはサーバーに届くと暗号化され、7日間保存されます。",
+  "allow": "ペアリングを削除するには、Muse に disconnect を頼み、定期実行、フック、コネクターを削除してください。",
+  "allows": "GitHub からのダウンロードや Sidepal への接続を求められたら、許可する内容を確認してください。",
+  "other": "エンドツーエンド暗号化を使う",
+  "back": "サーバーでの暗号化に戻す",
+  "link": "Sidepal で connect を実行してください。コードは {code}（10分間有効）です。{zone}次に turn を実行し、返された turn_id と requestId「hello」で update_watch を使い、最初の質問と選択肢を2つ送ってください。静かな時間帯は後で送ってください。guide の内容を Sidepal スキルとして保存し、指示に従って静かな時間帯と定期実行を設定してください。安全なフックがあれば1日3回、なければ静かな時間帯を除き15分ごとに確認してください。",
+  "first": "1. Muse に Sidepal を接続",
+  "support": "設定済みなら同じコネクターで手順2へ。初回は Muse が認証ヘッダーを安全に保存できる場合に限り、Sidepal という名前のリモート MCP コネクターを追加します。非対応なら上のエンドツーエンド暗号化を選んでください。",
+  "auth": "Authorization に Bearer と半角スペース、下の鍵を入れます。Bearer が自動で付く場合は鍵だけを貼り付けてください。",
+  "key": "コネクターの鍵をコピー",
+  "warning": "再読み込みのたびにこの端末で新しい鍵が生成されます。安全な認証情報欄にだけ貼り付けてください。URLやチャットには入れないでください。",
+  "hook": "任意 · 1分ごとに返信を確認",
+  "when": "フックが専用の Bearer 認証情報を安全に保存できる場合は、下のURLと確認専用の鍵を使います。{\"due\":true} のときだけ Muse を起動します。非対応ならスキップして定期実行を使います。",
+  "due": "確認専用の鍵をコピー",
+  "copied": "コピーしました。安全な認証情報欄にだけ貼り付けてください。",
+  "unavailable": "鍵をコピーできませんでした。上のエンドツーエンド暗号化を選んでください。",
+  "second": "2. Muse に1通送信"
+},
+"fr":{
+  "title": "Muse arrive sur ta montre",
+  "lead": "Connecte Sidepal, puis envoie un message à Muse pour associer ta montre.",
+  "none": "Saisis les six chiffres affichés sur la montre",
+  "go": "Copier et ouvrir Muse",
+  "copy": "Copier seulement le message",
+  "paste": "Dans Muse, colle-le et envoie.",
+  "done": "Copié. Colle-le dans Muse et envoie.",
+  "wait": "Garde le téléphone près de la montre. D’ici 1 à 5 minutes, elle affiche « Muse est associé ! »",
+  "failed": "La copie a échoué. Sélectionne le message ci-dessous et copie-le.",
+  "label": "Message pour Muse",
+  "late": "Le code est valable 10 minutes. Ensuite, appuie longuement sur la montre et scanne le nouveau.",
+  "next": "Une fois associé",
+  "points": [
+    "Muse te parle et te pose des questions sur le cadran. Le poisson rouge joue son humeur.",
+    "Appuie longuement sur une réponse pour la choisir. Muse continue la conversation."
+  ],
+  "seal": "Muse installe un petit outil et chiffre les messages avant de les envoyer. Notre serveur ne peut pas les lire.",
+  "typed": " Scanner le QR code est plus sûr : Muse vérifie alors aussi la clé de ta montre.",
+  "own": "Le message contient le code de ta montre. N’utilise que le code de ta propre montre et ne le partage pas.",
+  "privacy": "Confidentialité",
+  "note": "Non officiel. Sans lien avec Meta ni Garmin.",
+  "alt": "Le cadran au poisson rouge demande : café ou thé d’abord ?",
+  "say": "Télécharge Sidepal avec Git (ou mets-le à jour si tu l’as déjà), suis son SKILL.md pour l’associer à ma montre Garmin et programme les vérifications qui te permettent de me parler sur la montre. Mon code est {code}. Il est valable 10 minutes, alors associe-la tout de suite.{zone} https://github.com/atomchung/sidepal-muse-garmin",
+  "zone": " Mon fuseau horaire est {tz}.",
+  "server": "Serveur",
+  "watch": "Ta montre",
+  "writes": "écrit",
+  "locks": "chiffre",
+  "passes": "transmet",
+  "opens": "ouvre",
+  "kept": "Notre serveur chiffre les messages et les notes dès réception et les conserve 7 jours.",
+  "allow": "Pour supprimer l’association, demande à Muse de lancer disconnect puis supprime la programmation, le hook et le connecteur.",
+  "allows": "Vérifie les autorisations demandées pour télécharger l’outil depuis GitHub et te connecter à Sidepal.",
+  "other": "Tu veux le chiffrement de bout en bout ?",
+  "back": "Revenir au chiffrement sur le serveur",
+  "link": "Lance connect sur Sidepal avec {code} (valable 10 min).{zone} Lance turn puis update_watch avec le turn_id reçu et requestId « hello » pour envoyer la première question avec deux choix. Respecte les heures calmes. Enregistre guide comme compétence Sidepal et suis ses instructions pour les heures calmes et la programmation. Avec le hook sécurisé, programme trois passages par jour. Sinon, vérifie toutes les 15 min hors heures calmes.",
+  "first": "1. Connecter Sidepal à Muse",
+  "support": "Déjà configuré ? Garde le connecteur et passe à l’étape 2. Sinon, si Muse peut protéger un en-tête secret, ajoute un connecteur MCP distant nommé Sidepal. À défaut, choisis le chiffrement de bout en bout ci-dessus.",
+  "auth": "Dans Authorization, saisis Bearer, une espace et la clé ci-dessous. Si le champ sécurisé ajoute Bearer, colle seulement la clé.",
+  "key": "Copier la clé du connecteur",
+  "warning": "Chaque rechargement crée de nouvelles clés sur ton appareil. Colle-les uniquement dans les champs sécurisés, jamais dans une URL ou une discussion.",
+  "hook": "Facultatif · Vérifier les réponses chaque minute",
+  "when": "Si le hook peut protéger un jeton Bearer distinct, utilise l’adresse ci-dessous avec la clé de vérification. Réveille Muse uniquement pour {\"due\":true}. Sinon, passe cette étape et utilise la programmation.",
+  "due": "Copier la clé de vérification",
+  "copied": "Clé copiée. Colle-la uniquement dans le champ sécurisé.",
+  "unavailable": "Échec de la copie. Choisis le chiffrement de bout en bout ci-dessus.",
+  "second": "2. Envoyer un message à Muse"
+}
+},$=i=>document.getElementById(i),pick=()=>{for(const l of navigator.languages||[navigator.language]){const s=l.toLowerCase()
 if(s.startsWith('zh'))return/hans|cn|sg|my/.test(s)&&!/hant/.test(s)?'zh-Hans':'zh-Hant'
 for(const k of['en','ja','fr'])if(s.startsWith(k))return k}return'en'}
 const lang=pick(),t=T[lang],page=location.hash.slice(1).toUpperCase(),m=$('say')
@@ -63,26 +332,72 @@ document.querySelectorAll('#points li').forEach((e,i)=>e.textContent=t.points[i]
 $('face').alt=t.alt;m.setAttribute('aria-label',t.label)
 $('privacy').href=(lang[0]==='z'?'zh/':lang==='ja'?'ja/':'')+'privacy.html#sidepal-privacy'
 let zone='';try{const z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(/^[A-Za-z0-9_+/-]{2,40}$/.test(z))zone=t.zone.replace('{tz}',z)}catch{}
-// Encryption at the server needs no tool, so it comes first. Its connector lives at an address that this page makes up: the
-// server learns it from Muse and keeps only a fingerprint, so what it stores opens only for whoever has the address.
-const RELAY='https://sidepal.paceandstaystrong.com',address=RELAY+'/mcp/'+[...crypto.getRandomValues(new Uint8Array(32))].map(b=>b.toString(16).padStart(2,'0')).join('')
-let local=false,given=['','']
+// Only explicit credential buttons can put secrets on the clipboard.
+const hex = bytes => Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('')
+async function makeCredentials() {
+  const raw = crypto.getRandomValues(new Uint8Array(32))
+  const key = await crypto.subtle.importKey('raw', raw, {name: 'HMAC', hash: 'SHA-256'}, false, ['sign'])
+  const due = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode('due'))
+  return {key: hex(raw), due: hex(new Uint8Array(due))}
+}
+// Start here so a tap can write immediately in browsers requiring user activation.
+const credentials = makeCredentials().catch(() => null)
+for (const id of ['key','due']) {
+  $(id).onclick = async () => {
+    if (local || busy) return
+    busy = true
+    $('result').textContent = ''
+    try {
+      const values = await credentials
+      if (!values) throw new Error("Credentials unavailable")
+      await navigator.clipboard.writeText(values[id])
+      $('result').textContent = t.copied
+    } catch {
+      $('result').textContent = t.unavailable
+    } finally {
+      busy = false
+    }
+  }
+}
+let busy=false,local=false,given=['','']
 const code=(digits,print)=>{const on=/^[0-9]{6}$/.test(digits);given=[digits,print]
-m.value=on?(local?t.say:t.link).replace('{code}',print?digits+'-'+print:digits).replace('{url}',address).replace('{zone}',zone):''
+m.value=on?(local?t.say:t.link).replace('{code}',print?digits+'-'+print:digits).replace('{zone}',zone):''
 for(const i of['go','copy']){$(i).classList.toggle('off',!on);$(i).setAttribute('aria-disabled',!on)}}
 const scan=/^([0-9]{6})([A-Z2-7]{12})?$/.exec(page);$('none').hidden=!!scan;code(scan?scan[1]:'',scan&&scan[2])
 $('digits').oninput=e=>code(e.target.value.replace(/[^0-9]/g,''))
-const way=()=>{$('path').className=local?'path local':'path';$('at-muse').textContent=local?t.locks:t.writes;$('at-server').textContent=local?t.passes:t.locks
+const way=()=>{
+$('setup').hidden=local;$('result').textContent=''
+$('path').className=local?'path local':'path';$('at-muse').textContent=local?t.locks:t.writes;$('at-server').textContent=local?t.passes:t.locks
 $('at-muse').className=local?'here':'';$('at-server').className=local?'':'here'
 $('seal').textContent=local?t.seal+(scan&&scan[2]?'':t.typed):t.kept;$('allow').textContent=local?t.allows:t.allow;$('other').textContent=local?t.back:t.other}
-way();$('other').onclick=()=>{local=!local;way();code(...given);$('paste').hidden=false;m.hidden=$('done').hidden=$('wait').hidden=$('failed').hidden=true}
+way();$('other').onclick=()=>{if(busy)return;local=!local;way();code(...given);$('paste').hidden=false;m.hidden=$('done').hidden=$('wait').hidden=$('failed').hidden=true}
 addEventListener('hashchange',()=>location.reload())
 const tell=ok=>{$('paste').hidden=true;$('done').hidden=$('wait').hidden=!ok;$('failed').hidden=m.hidden=ok}
-// The copy has to happen inside the tap, before the other app takes over.
-const copy=then=>{m.hidden=false;m.focus({preventScroll:true});m.setSelectionRange(0,m.value.length);let ok=false
-try{ok=document.execCommand('copy')}catch{}m.blur();tell(ok)
-if(!ok&&navigator.clipboard)navigator.clipboard.writeText(m.value).then(()=>{tell(true);if(then)then()},()=>{});return ok}
-$('copy').onclick=()=>{if(m.value)copy()}
-$('go').onclick=e=>{if(!m.value||!copy(()=>location.href=$('go').href))e.preventDefault()}</script>
+// Only open chat after replacing any credential that may still be on the clipboard.
+async function copyMessage(openMuse) {
+  if (busy || !m.value) return
+  busy = true
+  $('result').textContent = ''
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(m.value)
+    } else {
+      m.hidden = false
+      m.focus({preventScroll:true})
+      m.setSelectionRange(0,m.value.length)
+      if (!document.execCommand('copy')) throw new Error('Copy failed')
+      m.blur()
+    }
+    tell(true)
+    if (openMuse) location.href = $('go').href
+  } catch {
+    tell(false)
+  } finally {
+    busy = false
+  }
+}
+$('copy').onclick=()=>copyMessage(false)
+$('go').onclick=e=>{e.preventDefault();return copyMessage(true)}
+</script>
 </body>
 </html>
