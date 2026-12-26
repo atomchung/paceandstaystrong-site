@@ -63,7 +63,7 @@ for (const [locale, expected] of Object.entries(locales)) {
     assert.equal(clipboard.text, key);
     await elements.go.onclick({ preventDefault() {} });
     assert.equal(location.href, 'https://muse.ai/chat');
-    assert.match(clipboard.text, /connect.*012345-ABCDEF234567.*Asia\/Taipei.*turn.*update_watch.*guide.*15/);
+    assert.match(clipboard.text, /connect.*012345-ABCDEF234567.*Asia\/Taipei.*settings.*turn.*update_watch.*guide.*15/);
     assert.match(clipboard.text, /turn_id.*requestId.*hello/);
     assert.doesNotMatch(clipboard.text, /https?:|Bearer|[a-f0-9]{64}/i);
     elements.other.onclick();
