@@ -17,6 +17,7 @@ function pair(language, hash) {
       href: tag.match(/href="([^"]+)"/)?.[1],
     };
   }
+  elements.endpoint.textContent = html.match(/id="endpoint">([^<]+)</)[1];
   const location = { hash, href: 'https://example.org/pair.html' + hash };
   const clipboard = {
     async writeText(text) { this.text = text; },
@@ -65,7 +66,9 @@ for (const [locale, expected] of Object.entries(locales)) {
     assert.equal(location.href, 'https://muse.ai/chat');
     assert.match(clipboard.text, /connect.*012345-ABCDEF234567.*Asia\/Taipei.*settings.*turn.*update_watch.*guide.*15/);
     assert.match(clipboard.text, /turn_id.*requestId.*hello/);
-    assert.doesNotMatch(clipboard.text, /https?:|Bearer|[a-f0-9]{64}/i);
+    assert.deepEqual(clipboard.text.match(/https?:\/\/\S+/g), ['https://sidepal.paceandstaystrong.com/mcp']);
+    assert.ok(clipboard.text.includes('MCP') && clipboard.text.includes('Bearer'));
+    assert.doesNotMatch(clipboard.text, /[a-f0-9]{64}|\{endpoint\}/i);
     elements.other.onclick();
     assert.ok(elements.setup.hidden);
     await elements.copy.onclick();

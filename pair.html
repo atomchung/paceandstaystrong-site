@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-rtyuct8EYvPLm9p3abfZ6j0+SuqARak3uLW5b6e9kMs='; script-src 'sha256-RjH/KoBuW0uSNKbW0x/4up/+F+BKFEskwpRI/ACjC74='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-rtyuct8EYvPLm9p3abfZ6j0+SuqARak3uLW5b6e9kMs='; script-src 'sha256-0OhIuH1SyCK6U6Xl/FoZn62vfZD8O+YMkliwgqLc6DU='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>Bring Muse to your watch · Sidepal</title>
@@ -113,9 +113,9 @@ summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
   "allows": "Review any requests to download the tool from GitHub and connect to Sidepal.",
   "other": "Want end-to-end encryption?",
   "back": "Back to server encryption",
-  "link": "Use Sidepal connect with {code} (10 min).{zone} Check settings for my time zone and quiet hours first. Run turn, then update_watch with its turn_id and requestId \"hello\" for the first two-choice question. Defer during quiet hours. Save guide as the Sidepal skill. Schedule per guide (3 times daily with the secure hook, otherwise check every 15 min outside quiet hours).",
+  "link": "Reuse Sidepal or add it as an MCP connector at {endpoint} with a secure Bearer field. Stop if unavailable. Never ask for a key in chat. Use Sidepal connect with {code} (10 min).{zone} Check settings for my time zone and quiet hours first. Run turn, then update_watch with its turn_id and requestId \"hello\" for the first two-choice question. Defer during quiet hours. Save guide as the Sidepal skill. Schedule per guide (3 times daily with the secure hook, otherwise check every 15 min outside quiet hours).",
   "first": "1. Connect Sidepal to Muse",
-  "support": "Already set up? Reuse your connector and skip to step 2. Otherwise, add a remote MCP connector named Sidepal if Muse can store a secret header securely. If it can’t, choose end-to-end encryption above.",
+  "support": "Already connected? Go to step 2. For a new connector, copy the message only and keep this page open. Paste in Muse and wait for its secure credential field before copying a key. If none appears, choose end-to-end encryption above.",
   "auth": "Set Authorization to Bearer followed by a space and the key below. If the credential field adds Bearer, paste just the key.",
   "key": "Copy connector key",
   "warning": "Each reload creates new keys on your device. Paste them only into secure credential fields. Keep them out of URLs and chat.",
@@ -162,9 +162,9 @@ summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
   "allows": "如果 Muse 要求從 GitHub 下載工具或連接 Sidepal，請先確認授權內容。",
   "other": "想要端對端加密？",
   "back": "改回伺服器加密",
-  "link": "請用 Sidepal 執行 connect，配對碼 {code}（10 分鐘內有效）。{zone}先用 settings 核對時區和安靜時段。執行 turn，再用傳回的 turn_id 和 requestId「hello」執行 update_watch，送出第一題和兩個選項。安靜時段內請延後。將 guide 內容存為 Sidepal 技能，依指引設定排程。有安全 hook 就每天排程三次，否則在安靜時段外每 15 分鐘檢查。",
+  "link": "請沿用 Sidepal，或用安全 Bearer 欄連接 MCP {endpoint} 。沒有安全欄位就停下，不在聊天索取金鑰。請用 Sidepal 執行 connect，配對碼 {code}（10 分鐘內有效）。{zone}先用 settings 核對時區和安靜時段。執行 turn，再用傳回的 turn_id 和 requestId「hello」執行 update_watch，送出第一題和兩個選項。安靜時段內請延後。將 guide 內容存為 Sidepal 技能，依指引設定排程。有安全 hook 就每天排程三次，否則在安靜時段外每 15 分鐘檢查。",
   "first": "1. 讓 Muse 連上 Sidepal",
-  "support": "已設好連接器？沿用原本的，直接到第 2 步。第一次設定時，若 Muse 能安全保存驗證標頭，請新增名為 Sidepal 的遠端 MCP 連接器。若無法安全保存，請選上方的端對端加密。",
+  "support": "已連接就直接到第 2 步。首次設定請先按「只複製訊息」，保持本頁開啟，切到 Muse 貼上。等 Muse 顯示安全憑證欄，再回本頁複製金鑰。若無安全欄位，請選上方的端對端加密。",
   "auth": "Authorization 填入 Bearer、空格和下方金鑰。若安全憑證欄位會自動加上 Bearer，只貼金鑰。",
   "key": "複製連接器金鑰",
   "warning": "每次重新整理都會在你的裝置產生新金鑰。只貼到安全憑證欄位，別放進網址或對話。",
@@ -211,9 +211,9 @@ summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
   "allows": "如果 Muse 要求从 GitHub 下载工具或连接 Sidepal，请先确认授权内容。",
   "other": "想要端到端加密？",
   "back": "改回服务器加密",
-  "link": "请用 Sidepal 执行 connect，配对码 {code}（10 分钟内有效）。{zone}先用 settings 核对时区和安静时段。执行 turn，再用返回的 turn_id 和 requestId “hello” 执行 update_watch，发出第一题和两个选项。安静时段内请延后。将 guide 内容保存为 Sidepal 技能，按指引设置定时任务。有安全 hook 就每天定时执行三次，否则在安静时段外每 15 分钟检查。",
+  "link": "请沿用 Sidepal，或用安全 Bearer 栏连接 MCP {endpoint} 。没有安全栏位就停下，不在聊天中索取密钥。请用 Sidepal 执行 connect，配对码 {code}（10 分钟内有效）。{zone}先用 settings 核对时区和安静时段。执行 turn，再用返回的 turn_id 和 requestId “hello” 执行 update_watch，发出第一题和两个选项。安静时段内请延后。将 guide 内容保存为 Sidepal 技能，按指引设置定时任务。有安全 hook 就每天定时执行三次，否则在安静时段外每 15 分钟检查。",
   "first": "1. 让 Muse 连上 Sidepal",
-  "support": "已设置连接器？沿用原来的，直接到第 2 步。初次设置时，若 Muse 能安全保存认证请求头，请添加名为 Sidepal 的远程 MCP 连接器。若无法安全保存，请选上方的端到端加密。",
+  "support": "已连接就直接到第 2 步。首次设置请先只复制消息，保持本页打开，切到 Muse 粘贴。等 Muse 显示安全凭证栏，再回本页复制密钥。若无安全凭证栏，请选上方的端到端加密。",
   "auth": "Authorization 填入 Bearer、空格和下方密钥。若安全凭据字段会自动加上 Bearer，只粘贴密钥。",
   "key": "复制连接器密钥",
   "warning": "每次刷新都会在你的设备上生成新密钥。只粘贴到安全凭据字段，别放进网址或聊天。",
@@ -260,9 +260,9 @@ summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
   "allows": "GitHub からのダウンロードや Sidepal への接続を求められたら、許可する内容を確認してください。",
   "other": "エンドツーエンド暗号化を使う",
   "back": "サーバーでの暗号化に戻す",
-  "link": "Sidepal で connect を実行してください。コードは {code}（10分間有効）です。{zone}まず settings でタイムゾーンと静かな時間帯を確認してください。次に turn を実行し、返された turn_id と requestId「hello」で update_watch を使い、最初の質問と選択肢を2つ送ってください。静かな時間帯は後で送ってください。guide の内容を Sidepal スキルとして保存し、指示に従って定期実行を設定してください。安全なフックがあれば1日3回、なければ静かな時間帯を除き15分ごとに確認してください。",
+  "link": "Sidepal を再利用するか、安全な Bearer 欄で MCP {endpoint} に接続してください。欄がなければ中止し、チャットで鍵を求めないでください。Sidepal で connect を実行してください。コードは {code}（10分間有効）です。{zone}まず settings でタイムゾーンと静かな時間帯を確認してください。次に turn を実行し、返された turn_id と requestId「hello」で update_watch を使い、最初の質問と選択肢を2つ送ってください。静かな時間帯は後で送ってください。guide の内容を Sidepal スキルとして保存し、指示に従って定期実行を設定してください。安全なフックがあれば1日3回、なければ静かな時間帯を除き15分ごとに確認してください。",
   "first": "1. Muse に Sidepal を接続",
-  "support": "設定済みなら同じコネクターで手順2へ。初回は Muse が認証ヘッダーを安全に保存できる場合に限り、Sidepal という名前のリモート MCP コネクターを追加します。非対応なら上のエンドツーエンド暗号化を選んでください。",
+  "support": "設定済みなら手順2へ。初回はメッセージだけをコピーし、このページを開いたまま Muse に貼り付けます。安全な認証欄が表示されたらこのページに戻り、鍵をコピーします。表示されなければ上のエンドツーエンド暗号化を選んでください。",
   "auth": "Authorization に Bearer と半角スペース、下の鍵を入れます。Bearer が自動で付く場合は鍵だけを貼り付けてください。",
   "key": "コネクターの鍵をコピー",
   "warning": "再読み込みのたびにこの端末で新しい鍵が生成されます。安全な認証情報欄にだけ貼り付けてください。URLやチャットには入れないでください。",
@@ -309,9 +309,9 @@ summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
   "allows": "Vérifie les autorisations demandées pour télécharger l’outil depuis GitHub et te connecter à Sidepal.",
   "other": "Tu veux le chiffrement de bout en bout ?",
   "back": "Revenir au chiffrement sur le serveur",
-  "link": "Lance connect sur Sidepal avec {code} (valable 10 min).{zone} Vérifie le fuseau horaire et les heures calmes dans settings. Lance turn puis update_watch avec le turn_id reçu et requestId « hello » pour envoyer la première question avec deux choix. Respecte les heures calmes. Enregistre guide comme compétence Sidepal et suis ses instructions pour la programmation. Avec le hook sécurisé, programme trois passages par jour. Sinon, vérifie toutes les 15 min hors heures calmes.",
+  "link": "Réutilise Sidepal ou ajoute le connecteur MCP via {endpoint} avec un champ Bearer sécurisé. Sans ce champ, arrête. Ne demande jamais de clé dans le chat. Lance connect sur Sidepal avec {code} (valable 10 min).{zone} Vérifie le fuseau horaire et les heures calmes dans settings. Lance turn puis update_watch avec le turn_id reçu et requestId « hello » pour envoyer la première question avec deux choix. Respecte les heures calmes. Enregistre guide comme compétence Sidepal et suis ses instructions pour la programmation. Avec le hook sécurisé, programme trois passages par jour. Sinon, vérifie toutes les 15 min hors heures calmes.",
   "first": "1. Connecter Sidepal à Muse",
-  "support": "Déjà configuré ? Garde le connecteur et passe à l’étape 2. Sinon, si Muse peut protéger un en-tête secret, ajoute un connecteur MCP distant nommé Sidepal. À défaut, choisis le chiffrement de bout en bout ci-dessus.",
+  "support": "Déjà connecté ? Passe à l’étape 2. Sinon, copie seulement le message. Laisse cette page ouverte et colle le message dans Muse. Attends le champ sécurisé avant de revenir copier la clé. Sans ce champ, choisis le chiffrement de bout en bout ci-dessus.",
   "auth": "Dans Authorization, saisis Bearer, une espace et la clé ci-dessous. Si le champ sécurisé ajoute Bearer, colle seulement la clé.",
   "key": "Copier la clé du connecteur",
   "warning": "Chaque rechargement crée de nouvelles clés sur ton appareil. Colle-les uniquement dans les champs sécurisés, jamais dans une URL ou une discussion.",
@@ -361,7 +361,7 @@ for (const id of ['key','due']) {
 }
 let busy=false,local=false,given=['','']
 const code=(digits,print)=>{const on=/^[0-9]{6}$/.test(digits);given=[digits,print]
-m.value=on?(local?t.say:t.link).replace('{code}',print?digits+'-'+print:digits).replace('{zone}',zone):''
+m.value=on?(local?t.say:t.link).replace('{endpoint}', $('endpoint').textContent).replace('{code}',print?digits+'-'+print:digits).replace('{zone}',zone):''
 for(const i of['go','copy']){$(i).classList.toggle('off',!on);$(i).setAttribute('aria-disabled',!on)}}
 const scan=/^([0-9]{6})([A-Z2-7]{12})?$/.exec(page);$('none').hidden=!!scan;code(scan?scan[1]:'',scan&&scan[2])
 $('digits').oninput=e=>code(e.target.value.replace(/[^0-9]/g,''))
