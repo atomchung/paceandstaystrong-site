@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-r4cXVnxZUozA9Jf5V8WvJcDI2o/C3lvo4nWObBabGQE='; script-src 'sha256-4A2ORauCMtM0YZqOVMQhy0HzCQRa9drtbS0aEUpD0DI='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-r4cXVnxZUozA9Jf5V8WvJcDI2o/C3lvo4nWObBabGQE='; script-src 'sha256-WhshrOn7Y3WPv545DFSipD+tBe66oHMta39MugJH/xg='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>Bring Muse to your watch · Sidepal</title>
@@ -93,8 +93,9 @@ input{font-size:1.9rem;font-weight:800;letter-spacing:.12em;text-align:center;ma
   "allows": "Review any requests to download the tool from GitHub and connect to Sidepal.",
   "other": "Want end-to-end encryption?",
   "back": "Back to server encryption",
-  "link": "Please use your built-in connector feature to add a custom connector named Sidepal for the remote MCP server {endpoint} . Use OAuth sign-in. It needs no key, so do not ask me for one. Show me the Connect button. Once I have signed in, run its turn tool and follow what it returns, so that you can talk to me on my watch. Ask me before you schedule anything.",
-  "press": "Then press Connect and Allow. If no page opens, press Connect once more.",
+  "link": "Please pair Sidepal with my watch. If you already have the Sidepal connector, do not add another one. Run its connect tool with my pairing code, {code}, and keep its settings and schedule. If it is signed out, show me its Connect button. Only if you have no Sidepal connector, use your built-in connector feature to add a custom connector named Sidepal for the remote MCP server {endpoint} . Use OAuth sign-in. It needs no key, so do not ask me for one. Show me the Connect button. Once I have signed in, run its turn tool and follow what it returns, so that you can talk to me on my watch. Ask me before you schedule anything.",
+  "press": "The first time, press Connect and Allow next. If no page opens, press Connect once more.",
+  "ask": "the six digits on my watch (ask me for them)",
   "type": "The page asks for the six digits on your watch.",
   "remove": "To end it, ask Muse to disconnect Sidepal and remove its schedule."
 },
@@ -134,8 +135,9 @@ input{font-size:1.9rem;font-weight:800;letter-spacing:.12em;text-align:center;ma
   "allows": "如果 Muse 要求從 GitHub 下載工具或連接 Sidepal，請先確認授權內容。",
   "other": "想要端對端加密？",
   "back": "改回伺服器加密",
-  "link": "請用你內建的連接器功能新增自訂連接器，名稱是 Sidepal，遠端 MCP 網址是 {endpoint} ，用 OAuth 登入。它不需要密鑰，請不要向我要。請顯示連接按鈕讓我登入。登入後執行它的 turn 工具，照回傳的說明做，讓你能在我的手錶上跟我說話。排程前先問我。",
-  "press": "再按「連結」和「允許」。頁面沒打開，就再按一次「連結」。",
+  "link": "請把 Sidepal 和我的手錶配對。你已經有 Sidepal 連接器的話，不要再新增，直接用它的 connect 工具，配對碼是 {code}，設定和排程照舊。它要重新登入時，請顯示它的連接按鈕。完全沒有這個連接器，才用你內建的連接器功能新增自訂連接器，名稱是 Sidepal，遠端 MCP 網址是 {endpoint} ，用 OAuth 登入。它不需要密鑰，請不要向我要。請顯示連接按鈕讓我登入。登入後執行它的 turn 工具，照回傳的說明做，讓你能在我的手錶上跟我說話。排程前先問我。",
+  "press": "第一次連的話，再按「連結」和「允許」。頁面沒打開，就再按一次「連結」。",
+  "ask": "手錶上的六位數字（請向我要）",
   "type": "頁面會請你輸入手錶上的六位數字。",
   "remove": "想解除時，請 Muse 中斷 Sidepal 並移除排程。"
 },
@@ -175,8 +177,9 @@ input{font-size:1.9rem;font-weight:800;letter-spacing:.12em;text-align:center;ma
   "allows": "如果 Muse 要求从 GitHub 下载工具或连接 Sidepal，请先确认授权内容。",
   "other": "想要端到端加密？",
   "back": "改回服务器加密",
-  "link": "请用你内置的连接器功能新增自定义连接器，名称是 Sidepal，远程 MCP 网址是 {endpoint} ，用 OAuth 登录。它不需要密钥，请不要向我要。请显示连接按钮让我登录。登录后执行它的 turn 工具，按返回的说明做，让你能在我的手表上跟我说话。设定定时任务前先问我。",
-  "press": "再按“连接”和“允许”。页面没打开，就再按一次“连接”。",
+  "link": "请把 Sidepal 和我的手表配对。你已经有 Sidepal 连接器的话，不要再新增，直接用它的 connect 工具，配对码是 {code}，设置和定时任务照旧。它需要重新登录时，请显示它的连接按钮。完全没有这个连接器，才用你内置的连接器功能新增自定义连接器，名称是 Sidepal，远程 MCP 网址是 {endpoint} ，用 OAuth 登录。它不需要密钥，请不要向我要。请显示连接按钮让我登录。登录后执行它的 turn 工具，按返回的说明做，让你能在我的手表上跟我说话。设定定时任务前先问我。",
+  "press": "第一次连的话，再按“连接”和“允许”。页面没打开，就再按一次“连接”。",
+  "ask": "手表上的六位数字（请向我要）",
   "type": "页面会请你输入手表上的六位数字。",
   "remove": "想解除时，请 Muse 断开 Sidepal 并移除定时任务。"
 },
@@ -216,8 +219,9 @@ input{font-size:1.9rem;font-weight:800;letter-spacing:.12em;text-align:center;ma
   "allows": "GitHub からのダウンロードや Sidepal への接続を求められたら、許可する内容を確認してください。",
   "other": "エンドツーエンド暗号化を使う",
   "back": "サーバーでの暗号化に戻す",
-  "link": "内蔵のコネクター機能で、Sidepalという名前のカスタムコネクターを追加してください。リモートMCPのURLは {endpoint} で、OAuthでサインインします。キーは不要なので、私に求めないでください。接続ボタンを表示してください。サインインが終わったら turn ツールを実行し、返ってきた説明に従って、時計で私に話しかけられるようにしてください。定期実行を設定する前に確認してください。",
-  "press": "続けて「接続」と「許可」を押します。ページが開かないときは、「接続」をもう一度押してください。",
+  "link": "Sidepalを私の時計とペアリングしてください。すでにSidepalのコネクターがあれば、新しく追加せず、その connect ツールを使ってください。ペアリングコードは{code}です。設定と定期実行はそのまま残してください。サインインし直す必要があれば、その接続ボタンを表示してください。Sidepalのコネクターがまったくない場合だけ、内蔵のコネクター機能で、Sidepalという名前のカスタムコネクターを追加してください。リモートMCPのURLは {endpoint} で、OAuthでサインインします。キーは不要なので、私に求めないでください。接続ボタンを表示してください。サインインが終わったら turn ツールを実行し、返ってきた説明に従って、時計で私に話しかけられるようにしてください。定期実行を設定する前に確認してください。",
+  "press": "初めてのときは、続けて「接続」と「許可」を押します。ページが開かないときは、「接続」をもう一度押してください。",
+  "ask": "時計に出ている6桁の数字（私に聞いてください）",
   "type": "ページで時計の6桁の数字を入力します。",
   "remove": "解除するには、MuseにSidepalの切断と定期実行の削除を頼んでください。"
 },
@@ -257,8 +261,9 @@ input{font-size:1.9rem;font-weight:800;letter-spacing:.12em;text-align:center;ma
   "allows": "Vérifie les autorisations demandées pour télécharger l’outil depuis GitHub et te connecter à Sidepal.",
   "other": "Tu veux le chiffrement de bout en bout ?",
   "back": "Revenir au chiffrement sur le serveur",
-  "link": "Utilise ta fonction de connecteurs intégrée pour ajouter un connecteur personnalisé nommé Sidepal, avec le serveur MCP distant {endpoint} . Connexion par OAuth. Il n’a besoin d’aucune clé, ne m’en demande pas. Affiche le bouton de connexion. Une fois que je suis connecté, lance son outil turn et suis ce qu’il renvoie, pour pouvoir me parler sur ma montre. Demande-moi avant de planifier quoi que ce soit.",
-  "press": "Appuie ensuite sur Connecter et Autoriser. Si aucune page ne s’ouvre, appuie encore une fois sur Connecter.",
+  "link": "Associe Sidepal à ma montre. Si tu as déjà le connecteur Sidepal, n’en ajoute pas un autre : lance son outil connect avec mon code d’association, {code}, et garde ses réglages et sa planification. S’il est déconnecté, affiche son bouton de connexion. Seulement si tu n’as aucun connecteur Sidepal, utilise ta fonction de connecteurs intégrée pour ajouter un connecteur personnalisé nommé Sidepal, avec le serveur MCP distant {endpoint} . Connexion par OAuth. Il n’a besoin d’aucune clé, ne m’en demande pas. Affiche le bouton de connexion. Une fois que je suis connecté, lance son outil turn et suis ce qu’il renvoie, pour pouvoir me parler sur ma montre. Demande-moi avant de planifier quoi que ce soit.",
+  "press": "La première fois, appuie ensuite sur Connecter et Autoriser. Si aucune page ne s’ouvre, appuie encore une fois sur Connecter.",
+  "ask": "les six chiffres affichés sur ma montre (demande-les-moi)",
   "type": "La page demande les six chiffres affichés sur la montre.",
   "remove": "Pour arrêter, demande à Muse de déconnecter Sidepal et de supprimer sa planification."
 }
@@ -277,7 +282,7 @@ const code=(digits,print)=>{let on=/^[0-9]{6}$/.test(digits);given=[digits,print
 on=on||!local // Without a scan the page of the server asks for the digits.
 // The scanned code and its minute go into the address, so the server can fill them in when Muse opens its page.
 const at=$('none').parentElement.dataset.endpoint+(digits&&print?`/${digits}-${print}-${String(Math.floor(Date.now()/60000)).padStart(8,'0')}`:'')
-m.value=on?(local?t.say:t.link).replace('{endpoint}',at).replace('{code}',print?digits+'-'+print:digits).replace('{zone}',zone):''
+m.value=on?(local?t.say:t.link).replace('{endpoint}',at).replace('{code}',print?digits+'-'+print:digits||t.ask).replace('{zone}',zone):''
 for(const i of['go','copy']){$(i).classList.toggle('off',!on);$(i).setAttribute('aria-disabled',!on)}}
 const scan=/^([0-9]{6})([A-Z2-7]{12})?$/.exec(page);code(scan?scan[1]:'',scan&&scan[2])
 $('digits').oninput=e=>code(e.target.value.replace(/[^0-9]/g,''))

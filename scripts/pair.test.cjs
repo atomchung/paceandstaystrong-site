@@ -59,6 +59,8 @@ for (const [locale, expected] of Object.entries(locales)) {
     assert.deepEqual(clipboard.text.match(/https?:\/\/\S+/g),
       ['https://sidepal.paceandstaystrong.com/mcp/012345-ABCDEF234567-29972321']);
     assert.match(clipboard.text, /MCP.*OAuth.*turn/);
+    // A Muse that has the connector pairs the new code with it, so that messages, notes and settings stay.
+    assert.match(clipboard.text, /Sidepal.*connect.*012345-ABCDEF234567.*MCP/);
     assert.doesNotMatch(clipboard.text, /Bearer|[a-f0-9]{64}|\{(endpoint|code|zone)\}/i);
     assert.ok(elements.press.textContent && elements.allow.textContent);
     assert.doesNotMatch(elements.press.textContent, /undefined/);
@@ -75,6 +77,8 @@ for (const [locale, expected] of Object.entries(locales)) {
     assert.notEqual(typed.elements.press.textContent, scanned);
     await typed.elements.go.onclick({ preventDefault() {} });
     assert.deepEqual(typed.clipboard.text.match(/https?:\/\/\S+/g), ['https://sidepal.paceandstaystrong.com/mcp']);
+    assert.match(typed.clipboard.text, /connect.*[(（].*[)）].*MCP/);
+    assert.doesNotMatch(typed.clipboard.text, /undefined|\{code\}/);
   });
 }
 
